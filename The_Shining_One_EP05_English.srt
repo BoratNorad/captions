@@ -1,0 +1,6891 @@
+1
+00:00:15,000 --> 00:00:19,000
+{\an8}[The Shining One [show title]]
+
+2
+00:00:20,700 --> 00:00:22,680
+Ma Dong: Hello everyone, welcome to Jiangsu TV's
+
+3
+00:00:22,700 --> 00:00:27,280
+first workplace reality show about
+young people in the finance industry,
+
+4
+00:00:27,300 --> 00:00:28,680
+"The Shining One"!
+
+5
+00:00:28,700 --> 00:00:33,580
+Narrator: This programme is specially presented by OGAWA,
+the massage master setting the industry's smart standards.
+
+6
+00:00:33,600 --> 00:00:39,300
+Professionals all look it up! Sponsored
+by Qichacha, the business search app.
+
+7
+00:00:39,900 --> 00:00:41,080
+Ma Dong: Since the show started airing,
+
+8
+00:00:41,100 --> 00:00:45,480
+we've seen viewers calling it a survival
+bible for anyone new to the workplace.
+
+9
+00:00:45,500 --> 00:00:46,880
+We're not that amazing!
+
+10
+00:00:46,900 --> 00:00:49,259
+I mean, we're excellent too, but...
+
+11
+00:00:49,000 --> 00:00:51,500
+{\an8}[But we should stay humble]
+
+12
+00:00:51,300 --> 00:00:52,680
+After these few episodes,
+
+13
+00:00:52,700 --> 00:00:56,280
+we've all learned something new about the securities business, right?
+
+14
+00:00:56,300 --> 00:01:01,800
+Ren Jialun: For me, it's how much
+professional skill and knowledge they need.
+
+15
+00:01:02,300 --> 00:01:05,480
+It's really not as easy as we imagined.
+
+16
+00:01:05,500 --> 00:01:09,080
+And the pressure they face, with a different project every day
+
+17
+00:01:09,100 --> 00:01:12,280
+and new challenges coming at them,
+isn't something just anyone could take.
+
+18
+00:01:12,300 --> 00:01:15,000
+I think they have it really tough.
+
+19
+00:01:15,900 --> 00:01:20,880
+Ma Dong: It may look like the six of us are just
+sitting here chatting about these kids at work,
+
+20
+00:01:20,900 --> 00:01:22,680
+but it also helps people understand
+
+21
+00:01:22,700 --> 00:01:24,080
+the profession they've joined,
+
+22
+00:01:24,100 --> 00:01:27,280
+and the shining companies behind it, one after another.
+
+23
+00:01:27,300 --> 00:01:30,080
+Investment banks, securities firms...
+
+24
+00:01:30,100 --> 00:01:33,680
+What do they actually do for the progress of society?
+
+25
+00:01:33,700 --> 00:01:35,880
+There are many industries and many technologies
+
+26
+00:01:35,900 --> 00:01:38,480
+that don't make money for a very long time.
+
+27
+00:01:38,500 --> 00:01:41,080
+But capital is there behind them,
+
+28
+00:01:41,100 --> 00:01:43,880
+supporting them until the day they mature.
+
+29
+00:01:43,900 --> 00:01:46,680
+So in the long run, that's how the capital market
+
+30
+00:01:46,700 --> 00:01:51,000
+gives vital support to the progress of society as a whole.
+
+31
+00:01:52,300 --> 00:01:57,080
+So which new area of finance are we unlocking next? It'll test us all.
+
+32
+00:01:57,100 --> 00:01:59,680
+Hu Lan: Time for the OGAWA Shining Moment.
+
+33
+00:01:59,700 --> 00:02:01,280
+Less fatigue, double the shine!
+
+34
+00:02:01,300 --> 00:02:03,280
+OGAWA protects your health with technology.
+
+35
+00:02:03,300 --> 00:02:04,776
+Let's keep watching.
+
+36
+00:02:08,300 --> 00:02:14,300
+Narrator: [Channel promos: Lizhi News app, Sina Entertainment]
+
+37
+00:02:17,700 --> 00:02:19,200
+Xie Zhen: Got it.
+
+38
+00:02:19,000 --> 00:02:22,000
+{\an8}[You've got mail: new assessment]
+
+39
+00:02:20,500 --> 00:02:21,600
+Lin Zijian: Got it.
+
+40
+00:02:21,900 --> 00:02:25,280
+Yimulan: "You each have 100 million yuan in starting capital.
+
+41
+00:02:23,000 --> 00:02:29,500
+{\an8}[Zhang Qing's email: trade three chosen bonds, reach 300 million in volume, log every trade. Be there at 8:50 tomorrow.]
+
+42
+00:02:25,300 --> 00:02:29,200
+Please go immediately and find desk head Li Ning."
+
+43
+00:02:29,500 --> 00:02:32,000
+{\an8}[Duly notified]
+
+44
+00:02:31,100 --> 00:02:32,680
+Xie Zhen: "Go to the simulated trading room."
+
+45
+00:02:32,700 --> 00:02:33,680
+Cai Shijie: So we go right now?
+
+46
+00:02:33,700 --> 00:02:34,800
+Xie Zhen: Yes.
+
+47
+00:02:35,000 --> 00:02:37,500
+{\an8}[Eager]
+
+48
+00:02:35,500 --> 00:02:37,282
+Xie Zhen: Let's go.
+Shen Zihao: Come on, hurry.
+
+49
+00:02:37,500 --> 00:02:40,000
+{\an8}[A bit...]
+
+50
+00:02:41,300 --> 00:02:44,480
+Lin Yinggu: I've never set foot in a trading room in my life.
+
+51
+00:02:43,000 --> 00:02:46,000
+{\an8}[Brimming with anticipation]
+
+52
+00:02:44,500 --> 00:02:45,800
+Ren Jialun: Neither have I.
+
+53
+00:02:49,000 --> 00:02:53,500
+{\an8}[Li Ning, Fixed Income Department]
+
+54
+00:02:49,700 --> 00:02:53,480
+Li Ning: Good morning, everyone. I'm Li Ning,
+from the FICC line. [bonds, forex, commodities]
+
+55
+00:02:53,500 --> 00:02:58,080
+I'm honoured to be showing you around our trading room today.
+
+56
+00:02:58,100 --> 00:03:01,080
+Before we go in, a few reminders.
+
+57
+00:03:01,100 --> 00:03:04,680
+Phones, or watches that can make calls,
+must be left in the designated place.
+
+58
+00:03:03,000 --> 00:03:11,000
+{\an8}[Phone storage box]
+
+59
+00:03:04,700 --> 00:03:07,880
+No personal communication devices are allowed in the trading room.
+
+60
+00:03:07,900 --> 00:03:11,141
+So please put your phones in the designated place.
+
+61
+00:03:11,000 --> 00:03:21,000
+{\an8}[Phone storage box: all handed in]
+
+62
+00:03:11,700 --> 00:03:14,553
+Ma Dong: They have to have discipline.
+Hu Lan: Right.
+
+63
+00:03:17,700 --> 00:03:20,035
+Yimulan: Do we lock it?
+Li Ning: Close it and lock it.
+
+64
+00:03:20,300 --> 00:03:21,680
+Chen Zhuoxuan: They even get locked up!
+
+65
+00:03:21,700 --> 00:03:23,412
+Li Ning: OK, everyone, follow me.
+
+66
+00:03:25,200 --> 00:03:26,880
+Two screens are nowhere near enough.
+
+67
+00:03:26,900 --> 00:03:30,280
+Some of you may have noticed this. It's called a BOX.
+
+68
+00:03:30,300 --> 00:03:33,280
+With it, I can chat instantly with all the brokers,
+
+69
+00:03:33,300 --> 00:03:35,800
+or send out price quotes.
+
+70
+00:03:36,700 --> 00:03:41,000
+Next, I'd like to walk you briefly through a trader's day.
+
+71
+00:03:39,000 --> 00:03:43,500
+{\an8}[A trader's day]
+
+72
+00:03:41,500 --> 00:03:45,280
+We have to be at our desks by around 7:30 every morning.
+
+73
+00:03:43,500 --> 00:03:51,500
+{\an8}[07:30: arrive at desk, sort through key news]
+
+74
+00:03:45,300 --> 00:03:51,400
+We go through all the overnight news from the European and US markets.
+
+75
+00:03:51,700 --> 00:03:55,080
+Then at about 7:45 we hold a morning meeting
+
+76
+00:03:53,000 --> 00:03:57,500
+{\an8}[07:45: morning meeting]
+
+77
+00:03:55,100 --> 00:03:57,871
+to discuss the day's investment decisions.
+
+78
+00:03:58,300 --> 00:04:01,280
+After that comes pre-market preparation.
+
+79
+00:04:01,300 --> 00:04:03,800
+You can sing something motivational,
+
+80
+00:04:04,100 --> 00:04:06,282
+or yell "Let's go!" three times.
+
+81
+00:04:05,000 --> 00:04:08,000
+{\an8}[What a novel approach]
+
+82
+00:04:07,100 --> 00:04:09,080
+Then once trading officially starts,
+
+83
+00:04:09,100 --> 00:04:15,600
+there'll be releases of economic, financial
+and inflation data, scheduled or not,
+
+84
+00:04:11,000 --> 00:04:15,500
+{\an8}[Economic data / Financial data / Inflation data]
+
+85
+00:04:15,900 --> 00:04:18,480
+so you have to keep your eyes glued to the screen.
+
+86
+00:04:18,500 --> 00:04:21,480
+Around noon you get a break of about an hour.
+
+87
+00:04:21,500 --> 00:04:23,480
+The market reopens at 1 p.m.
+
+88
+00:04:23,500 --> 00:04:27,480
+After 5, most of the trading is more or less wrapped up.
+
+89
+00:04:27,000 --> 00:04:31,500
+{\an8}[17:00: review meeting]
+
+90
+00:04:27,500 --> 00:04:29,480
+Then we hold a review meeting
+
+91
+00:04:29,500 --> 00:04:32,280
+to sum up how the whole market moved that day
+
+92
+00:04:32,300 --> 00:04:36,280
+and how your own trades went.
+
+93
+00:04:36,300 --> 00:04:39,480
+That's roughly what a trader's day looks like.
+
+94
+00:04:39,500 --> 00:04:41,280
+Li Hao: A trader's job is so cool.
+
+95
+00:04:41,300 --> 00:04:45,480
+Li Ning: Next, let me introduce a truly
+excellent colleague, Luan Ziqiao.
+
+96
+00:04:45,000 --> 00:04:47,500
+{\an8}[Luan Ziqiao, Fixed Income Department]
+
+97
+00:04:45,500 --> 00:04:49,129
+Luan Ziqiao: Hello, everyone. I'm Luan
+Ziqiao, a trader on the FICC line.
+
+98
+00:04:50,300 --> 00:04:52,680
+Li Ning: Now, let's split into two groups.
+
+99
+00:04:52,700 --> 00:04:55,880
+I'll give you a quick rundown of how to use the systems and so on.
+
+100
+00:04:55,900 --> 00:04:58,480
+The five on this side, come with me.
+
+101
+00:04:58,500 --> 00:05:00,200
+Luan Ziqiao: You four, come with me.
+
+102
+00:05:03,900 --> 00:05:06,080
+There are a few programs we'll be using.
+
+103
+00:05:06,100 --> 00:05:08,680
+First, let me show you this one. It's called Qeubee.
+
+104
+00:05:08,700 --> 00:05:12,880
+It covers all the securities and products in the fixed-income market.
+
+105
+00:05:09,000 --> 00:05:14,000
+{\an8}[STEP 1: Look up the bond's quotes and details]
+
+106
+00:05:12,900 --> 00:05:15,680
+Click into this, and you can see
+
+107
+00:05:14,000 --> 00:05:17,500
+{\an8}[Click the bond's name for details]
+
+108
+00:05:15,700 --> 00:05:18,680
+the quotes for the most actively traded rates bond at each maturity.
+
+109
+00:05:18,700 --> 00:05:20,680
+All the quotes here move in real time.
+
+110
+00:05:20,700 --> 00:05:23,529
+And this is the curve of trades done today.
+
+111
+00:05:25,000 --> 00:05:29,000
+{\an8}[Bond used in the assessment: 016]
+
+112
+00:05:25,700 --> 00:05:28,680
+Li Ning: You'll be trading three securities. The first is 016,
+
+113
+00:05:28,700 --> 00:05:30,080
+a ten-year government bond.
+
+114
+00:05:29,000 --> 00:05:33,000
+{\an8}[Live quotes from buyers and sellers]
+
+115
+00:05:30,100 --> 00:05:34,200
+This area shows the bond's two-way quote at this very moment.
+
+116
+00:05:33,000 --> 00:05:36,000
+{\an8}[A bit complicated]
+
+117
+00:05:37,100 --> 00:05:39,480
+Say you want to buy this bond right now.
+
+118
+00:05:39,500 --> 00:05:41,880
+You call the broker and tell them.
+
+119
+00:05:41,000 --> 00:05:45,000
+{\an8}[STEP 2: Confirm the trade details and ask the broker for a price]
+
+120
+00:05:41,900 --> 00:05:44,480
+First, you have to say what you want to trade,
+
+121
+00:05:44,500 --> 00:05:47,880
+whether you're buying or selling, how much, and at what price.
+
+122
+00:05:45,000 --> 00:05:49,500
+{\an8}[WHAT TO SAY: 1. Bond / 2. Buy or sell / 3. Amount / 4. Price]
+
+123
+00:05:47,900 --> 00:05:51,480
+Then, depending on how the market is
+moving, they'll tell you it's done,
+
+124
+00:05:51,500 --> 00:05:54,565
+or that the price is gone, and there's no deal.
+
+125
+00:05:54,900 --> 00:05:57,680
+Lin Yinggu: So if 3.24 shows up and I quote 3.245,
+
+126
+00:05:55,000 --> 00:05:59,000
+{\an8}[Lin Yinggu raises a question]
+
+127
+00:05:57,700 --> 00:06:00,280
+I should be able to snap up the 3.24.
+
+128
+00:05:59,000 --> 00:06:01,500
+{\an8}[Yield and bond price move in opposite directions]
+
+129
+00:06:00,300 --> 00:06:02,482
+Yimulan: That's the yield, not the price.
+
+130
+00:06:01,500 --> 00:06:04,000
+{\an8}[I got it wrong?]
+
+131
+00:06:02,900 --> 00:06:04,280
+Li Ning: You must remember it's inverted.
+
+132
+00:06:04,300 --> 00:06:07,600
+3.24 is actually more expensive than 3.245.
+
+133
+00:06:07,900 --> 00:06:10,280
+Ma Dong: You have to be very sensitive to numbers.
+
+134
+00:06:09,000 --> 00:06:12,000
+{\an8}[Tricky point: noted down at once]
+
+135
+00:06:10,300 --> 00:06:13,880
+Chen Ming: Yes.
+Han Binwei: So when the line goes up, the price is actually going down?
+
+136
+00:06:13,900 --> 00:06:16,680
+Luan Ziqiao: Right. When the yield goes up, the price falls.
+
+137
+00:06:16,700 --> 00:06:19,080
+Han Binwei: So this chart is actually upside down too?
+
+138
+00:06:19,000 --> 00:06:23,000
+{\an8}[So complicated?]
+
+139
+00:06:19,100 --> 00:06:20,880
+Luan Ziqiao: Yes, you can see it that way.
+
+140
+00:06:20,900 --> 00:06:22,280
+Chen Ming: Does it have to be this intense?
+
+141
+00:06:22,300 --> 00:06:23,280
+Li Ning: One more thing.
+
+142
+00:06:23,300 --> 00:06:25,880
+The volume available at any moment is limited,
+
+143
+00:06:25,000 --> 00:06:29,000
+{\an8}[Every quote has limited volume]
+
+144
+00:06:25,900 --> 00:06:28,080
+so when you want to trade, you must be decisive.
+
+145
+00:06:28,100 --> 00:06:31,680
+Luan Ziqiao: When you want to buy,
+pick up the phone and call the broker.
+
+146
+00:06:30,000 --> 00:06:35,000
+{\an8}[STEP 2: Confirm the trade details and ask the broker for a price]
+
+147
+00:06:31,700 --> 00:06:35,471
+But with nine of you, someone may well be hogging the line.
+
+148
+00:06:35,000 --> 00:06:44,000
+{\an8}[The back office can only take one call at a time]
+
+149
+00:06:36,300 --> 00:06:37,880
+Cai Shijie: OK, understood.
+Luan Ziqiao: And your trade may fail,
+
+150
+00:06:37,900 --> 00:06:39,480
+and the price could be gone in a flash.
+
+151
+00:06:39,500 --> 00:06:40,680
+So be quick.
+
+152
+00:06:40,700 --> 00:06:43,080
+Chen Ming: They're racing the clock too.
+
+153
+00:06:43,100 --> 00:06:44,080
+Li Ning: And once the trade is done,
+
+154
+00:06:44,100 --> 00:06:46,480
+you have to book it in this system.
+
+155
+00:06:45,000 --> 00:06:53,000
+{\an8}[STEP 3: Book the trade]
+
+156
+00:06:46,500 --> 00:06:49,080
+The back office will then receive the details of your trade
+
+157
+00:06:49,100 --> 00:06:51,480
+and calculate your profit and loss in real time.
+
+158
+00:06:51,500 --> 00:06:54,680
+Zhao Fengnan: Is there somewhere we can see, in real time, our current...
+Li Ning: Profit and loss?
+
+159
+00:06:54,700 --> 00:06:58,280
+Zhao Fengnan: Yes.
+Li Ning: It may go up on the big screen every so often.
+
+160
+00:06:55,000 --> 00:07:00,000
+{\an8}[Personal profit and loss shown on the big screen from time to time]
+
+161
+00:06:58,300 --> 00:07:00,306
+Zhao Fengnan: That's way too much pressure!
+
+162
+00:07:00,700 --> 00:07:02,235
+Lin Yinggu: This is so thrilling.
+
+163
+00:07:02,500 --> 00:07:05,480
+Luan Ziqiao: Once you fill this in, everyone's trades show up here.
+
+164
+00:07:05,500 --> 00:07:10,447
+If you mix up buy and sell, it makes a
+huge difference to your profit and loss.
+
+165
+00:07:09,000 --> 00:07:12,000
+{\an8}[Booking: no room for mistakes]
+
+166
+00:07:11,500 --> 00:07:13,880
+This is your other piece of software, Wind.
+
+167
+00:07:13,900 --> 00:07:15,480
+You'll mainly use it for news.
+
+168
+00:07:15,500 --> 00:07:18,880
+In China, tomorrow brings the CPI and PPI releases.
+
+169
+00:07:17,000 --> 00:07:22,000
+{\an8}[CPI: Consumer Price Index / PPI: Producer Price Index]
+
+170
+00:07:18,900 --> 00:07:25,280
+Li Ning: Inflation data is one of the key
+things that will move the market tomorrow.
+
+171
+00:07:23,000 --> 00:07:31,000
+{\an8}[HOW NEWS AFFECTS THE MARKET: inflation data, new rates bonds, equities, the yuan]
+
+172
+00:07:25,300 --> 00:07:27,080
+Then which rates bonds are being issued,
+
+173
+00:07:27,100 --> 00:07:29,680
+how equities are doing, where the yuan is heading...
+
+174
+00:07:29,700 --> 00:07:32,080
+These all affect the market a great deal,
+
+175
+00:07:32,100 --> 00:07:35,080
+so you'll need to do some homework.
+
+176
+00:07:35,100 --> 00:07:37,200
+Yimulan: Will the effect be obvious?
+
+177
+00:07:38,100 --> 00:07:40,680
+Li Ning: How much each factor matters is changing all the time.
+
+178
+00:07:40,700 --> 00:07:42,647
+So there are no fixed rules.
+
+179
+00:07:41,000 --> 00:07:44,000
+{\an8}[The market is ever-changing]
+
+180
+00:07:43,900 --> 00:07:47,680
+Luan Ziqiao: If we have the energy, we can
+chase every scrap of information in the market.
+
+181
+00:07:47,700 --> 00:07:51,200
+But it won't necessarily help your trade.
+
+182
+00:07:51,000 --> 00:07:54,000
+{\an8}[It tests your judgement of information]
+
+183
+00:07:52,700 --> 00:07:57,080
+It's that very uncertainty that deepens our respect for the market.
+
+184
+00:07:57,100 --> 00:07:59,280
+That's the fascination of it.
+
+185
+00:07:59,300 --> 00:08:00,680
+Cai Shijie: This is so complicated.
+
+186
+00:08:00,700 --> 00:08:01,800
+Yimulan: So hard.
+
+187
+00:08:01,000 --> 00:08:04,000
+{\an8}[The pressure hits]
+
+188
+00:08:04,300 --> 00:08:06,280
+Chen Zhuoxuan: It's a bit too complicated.
+
+189
+00:08:06,300 --> 00:08:07,680
+Hu Lan: Don't worry, they'll trade soon.
+
+190
+00:08:07,700 --> 00:08:09,280
+And trading is really thrilling.
+
+191
+00:08:09,300 --> 00:08:10,280
+Chen Ming: Yeah.
+
+192
+00:08:10,300 --> 00:08:13,080
+Cai Shijie: So tomorrow isn't a simulation? It's real?
+
+193
+00:08:13,000 --> 00:08:18,000
+{\an8}[Real market, virtual money]
+
+194
+00:08:13,100 --> 00:08:17,480
+Luan Ziqiao: All the prices and news tomorrow will definitely be...
+Han Binwei: Real.
+
+195
+00:08:17,500 --> 00:08:19,080
+It's just the money that's fake.
+
+196
+00:08:19,100 --> 00:08:22,680
+Luan Ziqiao: Right. We can't give you real money. What if you lost it?
+
+197
+00:08:22,700 --> 00:08:23,600
+Cai Shijie: Of course.
+
+198
+00:08:24,900 --> 00:08:29,318
+Shen Zihao: Will we use any strategies
+within one day? Like butterflies and so on?
+
+199
+00:08:29,000 --> 00:08:32,000
+{\an8}[Showing off again]
+
+200
+00:08:29,700 --> 00:08:33,471
+If futures aren't involved, I guess you wouldn't need them.
+
+201
+00:08:34,300 --> 00:08:35,600
+Han Binwei: Disappointed?
+
+202
+00:08:35,900 --> 00:08:36,788
+Shen Zihao: It's fine.
+
+203
+00:08:37,100 --> 00:08:39,694
+Cai Shijie: You can always use your own real money.
+
+204
+00:08:41,900 --> 00:08:44,680
+Li Ning: All right, that's the end of this morning's training.
+Yimulan: Thank you, sir.
+
+205
+00:08:44,700 --> 00:08:46,480
+Li Ning: I hope you all do well tomorrow.
+
+206
+00:08:46,500 --> 00:08:47,682
+Yimulan: Thank you, sir.
+
+207
+00:08:49,000 --> 00:08:54,000
+{\an8}[Can the interns withstand the pressure and complete the simulated trading?]
+
+208
+00:08:53,300 --> 00:08:55,080
+Chen Zhuoxuan: This is so hard!
+
+209
+00:08:55,100 --> 00:08:57,480
+Ma Dong: I'm already breaking out in a sweat.
+
+210
+00:08:57,500 --> 00:09:01,680
+You can feel the pre-battle mode kicking in.
+
+211
+00:09:01,700 --> 00:09:04,680
+What's a bond? What's the bond rates market?
+
+212
+00:09:04,700 --> 00:09:07,280
+Hu Lan: A government bond is a type of bond with basically zero risk,
+
+213
+00:09:05,000 --> 00:09:11,000
+{\an8}[Bond: government bond = low risk]
+
+214
+00:09:07,300 --> 00:09:10,080
+because it's the country borrowing money from you.
+
+215
+00:09:10,100 --> 00:09:14,680
+Then there are corporate bonds, where a company borrows from people.
+
+216
+00:09:11,000 --> 00:09:21,000
+{\an8}[Government bond: low risk / Corporate bond: higher interest, higher risk]
+
+217
+00:09:14,700 --> 00:09:16,480
+It costs them more to borrow, so rates are higher,
+
+218
+00:09:16,500 --> 00:09:21,080
+because a company's credit is never as rock-solid as a country's.
+
+219
+00:09:21,100 --> 00:09:24,280
+Chen Ming: So debt is borrowed money, and a bond is the IOU.
+
+220
+00:09:24,300 --> 00:09:29,080
+Hu Lan: Right. If you buy a company's bond,
+at maturity it pays you back with interest.
+
+221
+00:09:29,100 --> 00:09:31,680
+We were also told that, in terms of how this is set up,
+
+222
+00:09:31,700 --> 00:09:34,880
+trading by phone is only for the simulation.
+
+223
+00:09:34,900 --> 00:09:39,280
+Hu Lan: In reality, it's all done on a computer.
+Li Hao: On an electronic platform.
+
+224
+00:09:35,000 --> 00:09:38,000
+{\an8}[Normally, trading is still electronic]
+
+225
+00:09:39,300 --> 00:09:42,080
+I'd be so worried about hitting the wrong key.
+
+226
+00:09:42,100 --> 00:09:46,080
+Ma Dong: I'm sure they have other tools to guard against that.
+
+227
+00:09:43,000 --> 00:09:48,000
+{\an8}[TIPS: The industry has many effective controls to reduce operational risk]
+
+228
+00:09:46,100 --> 00:09:49,600
+Hu Lan: They do. And speaking of smart tools,
+
+229
+00:09:49,900 --> 00:09:53,680
+OGAWA's Big White massage chair, on Huawei HiLink, is a great one!
+
+230
+00:09:53,700 --> 00:09:57,080
+And on June 18, it's cheaper on Tmall and JD.com.
+
+231
+00:09:57,100 --> 00:10:00,480
+Good looks, real strength, and brilliant at easing fatigue.
+
+232
+00:10:00,500 --> 00:10:04,280
+Ma Dong: Spend more time in your OGAWA and keep a clear head,
+
+233
+00:10:04,300 --> 00:10:06,880
+so your golden fingers don't hit the wrong key.
+
+234
+00:10:06,900 --> 00:10:09,480
+And the interns can't bring phones into the trading room.
+
+235
+00:10:09,000 --> 00:10:13,000
+{\an8}[Traders can't bring phones or other devices into the trading room]
+
+236
+00:10:09,500 --> 00:10:11,080
+I think we can all see why.
+
+237
+00:10:11,100 --> 00:10:16,200
+What if you texted your mum, "Buy this one, buy that one"?
+
+238
+00:10:15,000 --> 00:10:18,000
+{\an8}[That won't do!]
+
+239
+00:10:16,900 --> 00:10:19,880
+People get caught for insider trading every year.
+
+240
+00:10:19,900 --> 00:10:23,880
+And they say the checks are extremely strict now,
+
+241
+00:10:23,900 --> 00:10:27,680
+because there's too much money and too much at stake.
+
+242
+00:10:27,700 --> 00:10:29,880
+Hu Lan: Yes, they must be using big data now.
+
+243
+00:10:29,900 --> 00:10:33,080
+Chen Ming: The net of data is vast, and nothing slips through.
+
+244
+00:10:31,000 --> 00:10:34,000
+{\an8}[The net of data is vast, and nothing slips through]
+
+245
+00:10:33,100 --> 00:10:38,480
+Ma Dong: Once you're in this industry,
+you can be a great trader and earn your bonus.
+
+246
+00:10:38,500 --> 00:10:40,080
+Just don't try to get rich on insider trading.
+
+247
+00:10:40,100 --> 00:10:46,280
+Otherwise, a lifetime ban is only the entry-level punishment.
+
+248
+00:10:46,300 --> 00:10:48,835
+Criminal charges come right behind it.
+
+249
+00:10:50,100 --> 00:10:51,080
+Come on, let's...
+
+250
+00:10:51,100 --> 00:10:52,080
+Li Hao: Let's move on.
+
+251
+00:10:52,100 --> 00:10:53,000
+Hu Lan: Let's go.
+
+252
+00:10:59,000 --> 00:11:02,500
+{\an8}[BOND TRADING SIMULATION: TIME TO TRADE]
+
+253
+00:11:02,500 --> 00:11:03,680
+Zhao Fengnan: I'm so scared.
+
+254
+00:11:03,700 --> 00:11:05,680
+If I panic later, can you comfort me a bit?
+
+255
+00:11:05,700 --> 00:11:07,000
+Shen Zihao: It's no big deal.
+
+256
+00:11:07,900 --> 00:11:09,280
+Su Junxin: He's going for first place today.
+
+257
+00:11:09,300 --> 00:11:11,776
+Lin Yinggu: In life, you've got to be number one.
+
+258
+00:11:12,100 --> 00:11:14,000
+Chen Ming: Yinggu!
+Chen Zhuoxuan: Ambitious.
+
+259
+00:11:15,100 --> 00:11:16,080
+Shen Zihao: So cool!
+
+260
+00:11:16,100 --> 00:11:18,480
+My battlefield. I'll either come first or dead last.
+
+261
+00:11:18,500 --> 00:11:19,480
+I'm saying it here and now.
+
+262
+00:11:19,500 --> 00:11:20,680
+Chen Ming: That's Zihao for you.
+
+263
+00:11:20,700 --> 00:11:22,235
+Li Hao: Winner takes all, eh?
+
+264
+00:11:27,900 --> 00:11:29,612
+Shen Zihao: How do you turn this on?
+
+265
+00:11:33,300 --> 00:11:34,600
+Chen Ming: One desk each.
+
+266
+00:11:38,300 --> 00:11:44,680
+Lin Zijian: We don't have the experience
+yet to work out how much it'll move,
+
+267
+00:11:44,700 --> 00:11:46,080
+so let's play it safe.
+
+268
+00:11:46,100 --> 00:11:47,800
+Su Junxin: Got it.
+
+269
+00:11:51,000 --> 00:11:54,000
+{\an8}[Something's up]
+
+270
+00:11:56,300 --> 00:11:57,953
+Zhang Qing: Good morning, everyone.
+
+271
+00:11:58,900 --> 00:12:01,788
+I'm Zhang Qing, from the FICC business line.
+
+272
+00:12:01,000 --> 00:12:07,500
+{\an8}[Zhang Qing: finance MBA, over 10 years in the fixed-income market]
+
+273
+00:12:03,300 --> 00:12:07,680
+As of this moment, you are trainee bond traders.
+
+274
+00:12:07,700 --> 00:12:10,480
+You'll each have 100 million in capital
+
+275
+00:12:09,000 --> 00:12:14,000
+{\an8}[SIMULATION RULES: 100 million in capital each / 300 million in volume within the day]
+
+276
+00:12:10,500 --> 00:12:13,506
+and must trade at least 300 million in volume.
+
+277
+00:12:16,100 --> 00:12:17,576
+Li Hao: So 100 million each.
+
+278
+00:12:18,700 --> 00:12:22,680
+Zhang Qing: Trading hours today are 9:00 to 11:50 in the morning
+
+279
+00:12:19,000 --> 00:12:27,000
+{\an8}[TRADING HOURS: 09:00-11:50 and 13:00-15:30]
+
+280
+00:12:22,700 --> 00:12:25,200
+and 1:00 to 3:30 in the afternoon.
+
+281
+00:12:25,700 --> 00:12:28,080
+There are also three key moments.
+
+282
+00:12:28,100 --> 00:12:33,080
+First, at 9:00, the central bank announces its open market operations.
+
+283
+00:12:33,100 --> 00:12:37,280
+Second, at 9:30, the CPI and PPI data come out.
+
+284
+00:12:35,000 --> 00:12:45,500
+{\an8}[09:00 Central bank operations / 09:30 CPI and PPI data / 11:35 Government bond auction closes]
+
+285
+00:12:37,300 --> 00:12:41,280
+And third, at 11:35, the bond auction
+closes and the results are announced.
+
+286
+00:12:41,300 --> 00:12:46,880
+Whenever a key event like that hits, the market swings the most.
+
+287
+00:12:46,900 --> 00:12:51,480
+I hope you'll seize those chances and trade your way to good results.
+
+288
+00:12:51,500 --> 00:12:53,480
+Now please return to your trading desks at once.
+
+289
+00:12:53,500 --> 00:12:55,280
+Finally, good luck, everyone. Go for it!
+
+290
+00:12:55,300 --> 00:12:57,000
+Yimulan: Thank you, sir.
+
+291
+00:12:57,000 --> 00:13:00,000
+{\an8}[THE BOND TRADING SIMULATION BEGINS]
+
+292
+00:13:03,000 --> 00:13:05,600
+{\an8}[09:00 Central bank operations: 10 billion yuan injected, 10 billion maturing]
+
+293
+00:13:07,000 --> 00:13:17,000
+{\an8}[TIPS: This is a simulation. It doesn't represent any institution's views or investment advice]
+
+294
+00:13:17,000 --> 00:13:19,500
+{\an8}[He even prepared sticky notes]
+
+295
+00:13:18,300 --> 00:13:20,280
+Su Junxin: 013 is the five-year, right?
+
+296
+00:13:19,500 --> 00:13:21,500
+{\an8}[Detailed notes]
+
+297
+00:13:20,300 --> 00:13:21,280
+Lin Zijian: Yes, I wrote it down.
+
+298
+00:13:21,300 --> 00:13:22,718
+I'll stick it here.
+
+299
+00:13:25,000 --> 00:13:27,500
+{\an8}[A decisive move]
+
+300
+00:13:25,300 --> 00:13:27,080
+Chen Ming: He's already on the phone. Zihao, of course.
+
+301
+00:13:27,100 --> 00:13:31,880
+Broker: Hello.
+Shen Zihao: 20 million of the ten-year. Can I get 3.245?
+
+302
+00:13:27,500 --> 00:13:29,500
+{\an8}[Shen Zihao is the first to trade with the broker]
+
+303
+00:13:29,500 --> 00:13:33,000
+{\an8}[Trading's begun?]
+
+304
+00:13:31,900 --> 00:13:34,788
+Broker: Not available. The best price now is 3.2425.
+
+305
+00:13:35,000 --> 00:13:38,000
+{\an8}[016: buying 20 million in face value]
+
+306
+00:13:37,300 --> 00:13:38,400
+Shen Zihao: OK, bye.
+
+307
+00:13:39,100 --> 00:13:40,880
+Lin Zijian: Can we trade now?
+
+308
+00:13:40,900 --> 00:13:42,600
+Lin Yinggu: Yes, we can.
+
+309
+00:13:45,100 --> 00:13:48,000
+Lin Zijian: 018, buy 10 million.
+
+310
+00:13:48,700 --> 00:13:51,880
+Su Junxin: Hello. Buying 10 million.
+
+311
+00:13:49,000 --> 00:13:51,300
+{\an8}[Trading begins]
+
+312
+00:13:51,300 --> 00:13:54,000
+{\an8}[Everyone rushes to buy]
+
+313
+00:13:51,900 --> 00:13:53,000
+Zhao Fengnan: Hello.
+
+314
+00:13:54,100 --> 00:13:55,280
+I'll take 10 million.
+
+315
+00:13:55,300 --> 00:13:56,200
+Broker: OK, done.
+
+316
+00:13:57,900 --> 00:13:58,880
+Cai Shijie: I'd like 20 million.
+
+317
+00:13:58,900 --> 00:14:03,680
+Xie Zhen: 06 at 3.2425. Can I buy it now?
+Broker: OK.
+
+318
+00:14:03,700 --> 00:14:06,824
+Hu Lan: They have to get their volume up to 300 million.
+
+319
+00:14:07,500 --> 00:14:10,680
+Yimulan: Which side is buy and which
+is sell? I can't make sense of it.
+
+320
+00:14:10,700 --> 00:14:14,680
+If I want to buy, do I look at the yield on the left or on the right?
+
+321
+00:14:14,700 --> 00:14:16,080
+Xie Zhen: Work it out yourself. Hang on.
+
+322
+00:14:16,100 --> 00:14:19,812
+Let me fill this in first. I'm scared of getting it wrong.
+
+323
+00:14:17,000 --> 00:14:20,000
+{\an8}[Sorry to bother you]
+
+324
+00:14:20,500 --> 00:14:21,680
+Broker: Hello, go ahead.
+
+325
+00:14:21,700 --> 00:14:26,680
+Han Binwei: Hi. Is there 20 million of 013 at 3.07?
+
+326
+00:14:26,700 --> 00:14:28,680
+Broker: Can't get that. Do you want it at 3.065?
+
+327
+00:14:28,700 --> 00:14:30,480
+Chen Ming: Yinggu seems...
+
+328
+00:14:29,000 --> 00:14:34,000
+{\an8}[Wait and see]
+
+329
+00:14:30,500 --> 00:14:33,080
+Chen Zhuoxuan: ...a bit cocky, I think.
+
+330
+00:14:33,100 --> 00:14:38,280
+Han Binwei: 20 million... It's losing all the way.
+
+331
+00:14:35,000 --> 00:14:38,000
+{\an8}[Market prices fall]
+
+332
+00:14:38,300 --> 00:14:40,680
+Lin Yinggu: Everyone who's bought so far is losing.
+
+333
+00:14:40,700 --> 00:14:41,880
+Han Binwei: Yeah.
+
+334
+00:14:41,900 --> 00:14:43,280
+So you're right not to move.
+
+335
+00:14:43,000 --> 00:14:48,000
+{\an8}[Good thing I had the foresight]
+
+336
+00:14:43,300 --> 00:14:45,080
+Chen Ming: Yinggu plans first, then acts.
+
+337
+00:14:45,100 --> 00:14:48,224
+Look, nearly everyone who's made a move is down.
+
+338
+00:14:50,100 --> 00:14:51,480
+Xie Zhen: This is terrifying.
+
+339
+00:14:51,500 --> 00:14:52,680
+Lin Yinggu: Right, I'm off to get breakfast.
+
+340
+00:14:52,700 --> 00:14:54,000
+Han Binwei: Off you go, then.
+
+341
+00:14:55,500 --> 00:14:57,280
+I'll tell you when the CPI comes out.
+
+342
+00:14:57,300 --> 00:15:00,680
+Lin Yinggu: I doubt we'll need to trade this morning.
+
+343
+00:15:00,700 --> 00:15:02,080
+Chen Ming: Eating breakfast?
+
+344
+00:15:02,100 --> 00:15:04,680
+Chen Zhuoxuan: So cocky! He's off to have breakfast.
+
+345
+00:15:04,700 --> 00:15:06,480
+Lin Zijian: He really went to eat?
+
+346
+00:15:06,500 --> 00:15:07,480
+Yimulan: He's left.
+
+347
+00:15:07,500 --> 00:15:10,094
+How will he make 300 million in volume?
+
+348
+00:15:11,000 --> 00:15:14,000
+{\an8}[Eating comes first]
+
+349
+00:15:11,500 --> 00:15:12,880
+Li Hao: Busy or not, you've got to eat.
+
+350
+00:15:12,900 --> 00:15:14,800
+I quite like that attitude.
+
+351
+00:15:15,900 --> 00:15:18,680
+Xie Zhen: I'm so hungry. Do we really not get breakfast?
+
+352
+00:15:18,700 --> 00:15:20,294
+Yimulan: We get nothing at all.
+
+353
+00:15:25,000 --> 00:15:28,000
+{\an8}[Getting ready to cut his losses]
+
+354
+00:15:25,700 --> 00:15:27,765
+Lin Zijian: Should I be selling? I'm down.
+
+355
+00:15:28,100 --> 00:15:29,480
+Su Junxin: Don't do any more of this one.
+
+356
+00:15:29,500 --> 00:15:33,680
+I just worked it out. I did one five-year and one ten-year.
+
+357
+00:15:31,000 --> 00:15:34,000
+{\an8}[Helping Zijian analyse the market rationally]
+
+358
+00:15:33,700 --> 00:15:38,080
+For the same move, the price per unit is off by a few tenths,
+
+359
+00:15:38,100 --> 00:15:41,080
+and this one only lost 0.02.
+
+360
+00:15:41,100 --> 00:15:43,080
+So however much you make on this side,
+
+361
+00:15:43,100 --> 00:15:46,080
+they only need to get lucky once
+
+362
+00:15:46,100 --> 00:15:48,480
+Su Junxin: with one big trade on that side.
+Lin Zijian: I know, right.
+
+363
+00:15:48,500 --> 00:15:49,480
+Su Junxin: Yeah.
+Lin Zijian: So I was thinking...
+
+364
+00:15:49,500 --> 00:15:51,271
+Su Junxin: Time you traded this one.
+
+365
+00:15:51,000 --> 00:15:54,000
+{\an8}[Yinggu returns from breakfast]
+
+366
+00:15:55,000 --> 00:15:58,000
+{\an8}[Mr Zhang Qing suddenly arrives]
+
+367
+00:15:59,700 --> 00:16:00,880
+Zhang Qing: Everyone, your attention please.
+
+368
+00:16:00,900 --> 00:16:05,000
+I have a few things to say to you.
+
+369
+00:16:05,700 --> 00:16:09,280
+While we're trading, and especially
+
+370
+00:16:09,300 --> 00:16:13,480
+when key data is about to be released, you must be at your desks.
+
+371
+00:16:13,500 --> 00:16:16,680
+Because every one of you is holding positions right now.
+
+372
+00:16:15,000 --> 00:16:23,500
+{\an8}[Position: the amount of a security, commodity or currency a person or institution holds]
+
+373
+00:16:16,700 --> 00:16:23,800
+Walking away mid-session is a deeply
+irresponsible way to treat your position.
+
+374
+00:16:25,500 --> 00:16:27,680
+Ma Dong: Well said.
+Chen Ming: See?
+
+375
+00:16:27,700 --> 00:16:32,880
+Zhang Qing: Today, at just past 9:30,
+I found Number 3 downstairs eating.
+
+376
+00:16:32,900 --> 00:16:35,880
+He hadn't had breakfast.
+
+377
+00:16:33,000 --> 00:16:36,000
+{\an8}[Caught eating breakfast]
+
+378
+00:16:35,900 --> 00:16:42,480
+Right around a major data release like
+this, you were somewhere else entirely,
+
+379
+00:16:42,500 --> 00:16:47,080
+far from your trading desk, doing
+something seriously against the rules.
+
+380
+00:16:47,100 --> 00:16:51,000
+In any trading room, that is strictly forbidden.
+
+381
+00:16:51,500 --> 00:16:53,080
+Ren Jialun: It's just blind confidence.
+
+382
+00:16:53,100 --> 00:16:55,480
+Chen Zhuoxuan: Yes, he got cocky.
+
+383
+00:16:55,500 --> 00:16:58,480
+Zhang Qing: I have every right to ask you to leave this trading room.
+
+384
+00:16:58,500 --> 00:16:59,400
+All right.
+
+385
+00:17:02,100 --> 00:17:03,480
+Chen Ming: That was really stern.
+
+386
+00:17:03,500 --> 00:17:06,280
+It's like you said, his attitude was getting a bit cocky.
+
+387
+00:17:06,300 --> 00:17:08,280
+Ma Dong: Too full of himself.
+
+388
+00:17:08,300 --> 00:17:10,800
+Chen Zhuoxuan: But he needed a tumble like this.
+
+389
+00:17:13,500 --> 00:17:17,200
+Han Binwei: Friends, the data's about to come out.
+
+390
+00:17:17,000 --> 00:17:35,000
+{\an8}[09:30 DATA RELEASE: CPI = Consumer Price Index / PPI = Producer Price Index]
+
+391
+00:17:20,900 --> 00:17:22,480
+Su Junxin: Look.
+
+392
+00:17:22,500 --> 00:17:23,880
+"Forecast: down 0.5."
+
+393
+00:17:23,900 --> 00:17:25,680
+Yimulan: "CPI down 0.2% year on year,
+
+394
+00:17:25,700 --> 00:17:28,680
+forecast down 0.5, previous down 0.3.
+
+395
+00:17:28,700 --> 00:17:30,680
+PPI up 1.7% year on year,
+
+396
+00:17:30,700 --> 00:17:34,080
+forecast up 1.5, previous up 0.3."
+
+397
+00:17:34,100 --> 00:17:35,480
+So PPI's higher.
+
+398
+00:17:35,500 --> 00:17:37,800
+So they've both improved.
+
+399
+00:17:37,000 --> 00:17:40,000
+{\an8}[The market shifts slightly. Little impact overall]
+
+400
+00:17:41,100 --> 00:17:42,341
+Cai Shijie: I've made money!
+
+401
+00:17:45,000 --> 00:17:47,500
+{\an8}[An epiphany]
+
+402
+00:17:45,100 --> 00:17:46,880
+Wait, no...
+
+403
+00:17:46,900 --> 00:17:49,871
+Yimulan: If it's higher, you've lost money, bro.
+Cai Shijie: Oh, yes.
+
+404
+00:17:47,500 --> 00:17:50,000
+{\an8}[He can't resist setting him straight]
+
+405
+00:17:50,300 --> 00:17:52,659
+My brain can't quite flip it round.
+
+406
+00:17:53,900 --> 00:17:55,600
+Han Binwei: This 016 isn't bad.
+
+407
+00:17:59,000 --> 00:18:02,000
+{\an8}[Time to buy]
+
+408
+00:18:01,100 --> 00:18:03,280
+Lin Yinggu: 016, 20 million, at 3.245.
+
+409
+00:18:03,300 --> 00:18:07,880
+Buy 30 million, then buy me another 50 million.
+
+410
+00:18:05,000 --> 00:18:08,000
+{\an8}[Several calls, buying in batches]
+
+411
+00:18:07,900 --> 00:18:09,480
+Ma Dong: This move of Yinggu's...
+
+412
+00:18:09,500 --> 00:18:10,480
+Chen Ming: Here comes the big one.
+
+413
+00:18:10,500 --> 00:18:11,680
+Chen Zhuoxuan: Strategy.
+
+414
+00:18:11,700 --> 00:18:13,600
+Su Junxin: 016, buying 30 million.
+
+415
+00:18:14,100 --> 00:18:15,880
+Zhao Fengnan: 3.2425, 30 million.
+
+416
+00:18:15,900 --> 00:18:18,680
+Yimulan: 016 at 3.245, 20 million.
+
+417
+00:18:18,700 --> 00:18:22,400
+Lin Zijian: Hello, 016, buying 20 million.
+
+418
+00:18:24,100 --> 00:18:27,200
+Shen Zihao: The turnaround's coming!
+
+419
+00:18:27,000 --> 00:18:30,000
+{\an8}[013 is already up 0.5 BP today]
+
+420
+00:18:29,500 --> 00:18:31,600
+Lin Zijian: You can sell it off now.
+
+421
+00:18:33,000 --> 00:18:37,000
+{\an8}[Everyone takes their profits]
+
+422
+00:18:37,700 --> 00:18:38,680
+Broker: Hello.
+
+423
+00:18:38,700 --> 00:18:42,480
+Shen Zihao: Government bond 013 at 3.065, sell 10 million.
+Broker: OK, done.
+
+424
+00:18:39,000 --> 00:18:43,000
+{\an8}[Shen Zihao is the first to ask the broker for a price]
+
+425
+00:18:42,500 --> 00:18:43,741
+Hello, go ahead.
+
+426
+00:18:44,700 --> 00:18:46,680
+Su Junxin: Selling 20 million.
+
+427
+00:18:46,700 --> 00:18:50,680
+Xie Zhen: 016 at 3.2475. Can I buy 20 million?
+
+428
+00:18:47,000 --> 00:18:52,000
+{\an8}[Some seize the chance to switch: buying 016]
+
+429
+00:18:50,700 --> 00:18:55,480
+Broker: OK, done.
+Han Binwei: Hello, 016 again. Can I sell 40 million at 3.245?
+
+430
+00:18:55,000 --> 00:18:57,500
+{\an8}[Selling 10 million of 016]
+
+431
+00:18:55,500 --> 00:18:57,682
+Broker: OK, selling 10 million at 3.245.
+
+432
+00:18:57,500 --> 00:18:59,500
+{\an8}[016 is already up 0.5 BP today]
+
+433
+00:18:59,500 --> 00:19:02,000
+{\an8}[Sold too early]
+
+434
+00:19:01,100 --> 00:19:02,282
+Han Binwei: Sold too early.
+
+435
+00:19:04,900 --> 00:19:05,680
+Broker: Hello, go ahead.
+
+436
+00:19:05,700 --> 00:19:12,080
+Lin Yinggu: That 016 of mine just now:
+I'll sell the whole 50 million at 3.245.
+
+437
+00:19:07,000 --> 00:19:09,500
+{\an8}[Lin Yinggu is the first to ask the broker for a price]
+
+438
+00:19:09,500 --> 00:19:11,500
+{\an8}[Taking profits on 016]
+
+439
+00:19:11,500 --> 00:19:14,000
+{\an8}[He sells / You buy]
+
+440
+00:19:12,100 --> 00:19:14,200
+Su Junxin: He's selling, so you buy.
+
+441
+00:19:15,000 --> 00:19:18,000
+{\an8}[LINE BUSY]
+
+442
+00:19:16,500 --> 00:19:18,880
+Ren Jialun: Shen Zihao's always a beat behind.
+
+443
+00:19:18,900 --> 00:19:22,880
+Broker: Hello, go ahead.
+Lin Zijian: Hello, is there still 016 at 3.245? To buy.
+
+444
+00:19:22,900 --> 00:19:26,480
+Broker: None to buy at the moment. The best price to buy is 3.2425.
+
+445
+00:19:26,500 --> 00:19:27,480
+Lin Zijian: 3.2425?
+
+446
+00:19:27,500 --> 00:19:28,480
+Broker: 60 million at 3.2425.
+
+447
+00:19:28,500 --> 00:19:30,880
+Su Junxin: 3.2425, look.
+
+448
+00:19:30,900 --> 00:19:32,906
+You can buy. Hang up for now.
+
+449
+00:19:35,000 --> 00:19:40,000
+{\an8}[BUSY AGAIN]
+
+450
+00:19:39,900 --> 00:19:42,280
+Ren Jialun: Mr Shen Zihao...
+Chen Ming: He can't get through.
+
+451
+00:19:41,000 --> 00:19:44,000
+{\an8}[Lin Yinggu buys again and again]
+
+452
+00:19:42,300 --> 00:19:44,280
+Broker: Buying 100 million at 3.2425, yes?
+
+453
+00:19:44,300 --> 00:19:48,400
+Lin Yinggu: Yes.
+Broker: OK, confirmed. Anything else?
+
+454
+00:19:45,000 --> 00:19:48,000
+{\an8}[What's going on?]
+
+455
+00:19:48,900 --> 00:19:51,080
+Lin Yinggu: Sorry, sell 100 million.
+Yimulan: Selling 100 million!
+
+456
+00:19:51,000 --> 00:19:54,000
+{\an8}[You can make several trades in one call]
+
+457
+00:19:51,100 --> 00:19:54,165
+Broker: There's no 3.2425 now. The best price is 3.245.
+
+458
+00:19:54,900 --> 00:19:58,906
+Lin Yinggu: But wasn't it there just now,
+when I said I'd sell 100 million?
+
+459
+00:19:59,500 --> 00:20:01,388
+Yimulan: Why are they having a chat?
+
+460
+00:20:01,000 --> 00:20:04,000
+{\an8}[Anxious]
+
+461
+00:20:01,900 --> 00:20:03,080
+Shen Zihao: Bro, make it quick!
+
+462
+00:20:03,100 --> 00:20:05,280
+Broker: Not any more. There's only 10 million now.
+
+463
+00:20:05,300 --> 00:20:08,080
+Lin Yinggu: Then... sell 10 million.
+
+464
+00:20:08,100 --> 00:20:09,800
+Oh, it's back again.
+
+465
+00:20:09,000 --> 00:20:11,500
+{\an8}[Everyone waiting in the queue]
+
+466
+00:20:11,100 --> 00:20:14,680
+Su Junxin: You may as well chat about the market with him all morning.
+
+467
+00:20:11,500 --> 00:20:14,000
+{\an8}[Public outrage]
+
+468
+00:20:14,700 --> 00:20:16,235
+Chen Ming: He's getting anxious.
+
+469
+00:20:17,300 --> 00:20:19,880
+Lin Yinggu: Check the price. If I sell right now, what is it?
+
+470
+00:20:19,900 --> 00:20:22,880
+Broker: The best quotes now are 3.245 and 3.2425.
+
+471
+00:20:22,900 --> 00:20:24,880
+If you're selling, the best is 3.245.
+
+472
+00:20:24,900 --> 00:20:27,280
+Xie Zhen: Could you let us have a go?
+Broker: 3.2425 is gone.
+
+473
+00:20:27,300 --> 00:20:28,280
+Lin Yinggu: OK, I'll hang up.
+
+474
+00:20:28,300 --> 00:20:30,071
+Let the others buy a bit.
+
+475
+00:20:30,900 --> 00:20:32,200
+Zhao Fengnan: Outrageous.
+
+476
+00:20:33,500 --> 00:20:34,480
+Lin Yinggu: Making money's a breeze.
+
+477
+00:20:34,500 --> 00:20:37,600
+Han Binwei: You're so annoying! Why are you so annoying?
+
+478
+00:20:38,500 --> 00:20:40,480
+Su Junxin: Trading makes people irritable.
+
+479
+00:20:39,000 --> 00:20:43,500
+{\an8}[A science guy's self-reflection]
+
+480
+00:20:40,500 --> 00:20:42,035
+Chen Zhuoxuan: Xiao Su is very calm.
+
+481
+00:20:43,100 --> 00:20:46,680
+Chen Ming: Trying very hard to be calm.
+You can tell. That counts as calm.
+
+482
+00:20:46,700 --> 00:20:51,400
+Su Junxin: Lin Yinggu was hogging the
+phone and made me miss a perfect moment.
+
+483
+00:20:53,300 --> 00:20:55,400
+Xie Zhen: This stupid phone, honestly.
+
+484
+00:20:56,500 --> 00:20:58,153
+There goes 100 million.
+
+485
+00:20:59,900 --> 00:21:01,680
+Luan Ziqiao: Everyone, stay in your seats.
+
+486
+00:21:01,700 --> 00:21:03,480
+We're about to announce the P&L rankings.
+
+487
+00:21:03,500 --> 00:21:06,400
+You can look at the screen behind you.
+
+488
+00:21:17,500 --> 00:21:20,200
+{\an8}[P&L RANKING 1 (yuan): 1 Lin Yinggu +27,297 / 2 Shen Zihao +5,496 / 3 Xie Zhen +2,531 / 4 Yimulan +2,382]
+
+489
+00:21:20,200 --> 00:21:24,800
+{\an8}[5 Su Junxin -1,962 / 6 Cai Shijie -2,376 / 7 Han Binwei -6,195 / 8 Zhao Fengnan -11,435 / 9 Lin Zijian -22,074]
+
+490
+00:21:21,900 --> 00:21:23,400
+Chen Zhuoxuan: He's way ahead.
+
+491
+00:21:24,500 --> 00:21:27,480
+Xie Zhen: Lin Yinggu really is miles ahead.
+
+492
+00:21:27,500 --> 00:21:28,480
+Lin Yinggu: Why did I win?
+
+493
+00:21:28,500 --> 00:21:31,480
+Because I went and had breakfast first this morning.
+
+494
+00:21:31,000 --> 00:21:34,000
+{\an8}[A bit green]
+
+495
+00:21:31,500 --> 00:21:33,800
+I look so silly in that photo.
+
+496
+00:21:34,500 --> 00:21:36,480
+Shen Zihao: What's your volume so far?
+
+497
+00:21:36,500 --> 00:21:39,680
+Lin Yinggu: Nearly 200 million,
+I think. I've already done 200 million.
+
+498
+00:21:39,700 --> 00:21:40,680
+Shen Zihao: I've done 120 million.
+
+499
+00:21:40,700 --> 00:21:43,480
+Zhao Fengnan: Getting to 300 million is just impossible.
+
+500
+00:21:43,500 --> 00:21:45,565
+Yimulan: I've already done 300 million.
+
+501
+00:21:45,000 --> 00:21:48,000
+{\an8}[How did he do it?]
+
+502
+00:21:47,300 --> 00:21:48,480
+Zhao Fengnan: Buying and selling at one price?
+
+503
+00:21:48,500 --> 00:21:53,624
+Xie Zhen: He just keeps phoning up and saying,
+"I want to buy, I want to sell," all at once.
+
+504
+00:21:49,000 --> 00:21:52,000
+{\an8}[Answers live]
+
+505
+00:21:53,000 --> 00:21:57,000
+{\an8}[Constantly buying and selling at the same price]
+
+506
+00:21:57,000 --> 00:22:01,500
+{\an8}["MY FIRST TIME TRADING: Same Price In, Same Price Out" / Starring Yimulan. Guest star: the broker]
+
+507
+00:22:01,500 --> 00:22:15,000
+{\an8}[TIPS: Buy and sell show the same price, but the settlement dates actually differ.]
+
+508
+00:22:01,700 --> 00:22:05,280
+Broker: Buying 30 million of 018 at 2.8375.
+Yimulan: Yes.
+
+509
+00:22:05,300 --> 00:22:11,880
+Then selling. Also 018, at 2.8375, 30 million.
+
+510
+00:22:11,900 --> 00:22:16,080
+Hello. 016 at 3.2475, buying 30 million.
+
+511
+00:22:15,000 --> 00:22:29,000
+{\an8}[To keep things simple, interns can trade at the price the software shows.]
+
+512
+00:22:16,100 --> 00:22:17,280
+Then selling it again.
+
+513
+00:22:17,300 --> 00:22:20,680
+Hello. 016 at 3.245, buying 20 million.
+
+514
+00:22:20,700 --> 00:22:25,280
+Then selling again. Hello, is there 016 at 3.245? Buying 30 million.
+
+515
+00:22:25,300 --> 00:22:29,280
+Broker: OK, done.
+Yimulan: Can I now sell 016 at 3.245?
+
+516
+00:22:29,000 --> 00:22:34,000
+{\an8}[TIPS: In the real market, trades must reflect genuine need. Fake trades to pad volume are banned.]
+
+517
+00:22:29,300 --> 00:22:30,541
+Broker: Yes, 30 million.
+
+518
+00:22:31,500 --> 00:22:32,480
+Yimulan: It's allowed, isn't it?
+
+519
+00:22:32,500 --> 00:22:34,480
+Everyone else does it too. Yeah.
+
+520
+00:22:34,500 --> 00:22:36,280
+Ma Dong: Buying and selling at the same price.
+
+521
+00:22:36,300 --> 00:22:37,480
+Hu Lan: He's bound to lose money.
+
+522
+00:22:37,500 --> 00:22:38,680
+Ma Dong: There are costs.
+
+523
+00:22:38,700 --> 00:22:40,880
+Hu Lan: Yes.
+Ma Dong: That's KPI logic, is it?
+
+524
+00:22:40,900 --> 00:22:46,480
+Chen Zhuoxuan: Yes. In every assignment,
+he puts the task itself first,
+
+525
+00:22:43,000 --> 00:22:46,000
+{\an8}[I see right through it]
+
+526
+00:22:46,500 --> 00:22:47,680
+Ma Dong: not the purpose behind it.
+
+527
+00:22:47,700 --> 00:22:49,080
+Chen Zhuoxuan: Right.
+
+528
+00:22:49,100 --> 00:22:50,080
+Lin Yinggu: You need more volume.
+
+529
+00:22:50,100 --> 00:22:56,680
+I suggest you buy 30 million and sell 30
+million. Then you'll be done for today.
+
+530
+00:22:51,000 --> 00:22:54,000
+{\an8}[Trading too often: many of them have this problem]
+
+531
+00:22:56,700 --> 00:22:59,080
+Cai Shijie: Hello, what's the lowest price to buy 016 now?
+
+532
+00:22:59,100 --> 00:23:00,880
+Broker: 3.245.
+
+533
+00:23:00,900 --> 00:23:03,080
+Cai Shijie: OK, I'll buy 30 million at 3.2475.
+
+534
+00:23:03,000 --> 00:23:11,500
+{\an8}[QUOTE: 3.2475 / 3.245. Reality: SELL / BUY. How Cai Shijie reads it: BUY / SELL]
+
+535
+00:23:03,100 --> 00:23:06,080
+Broker: The two-way quote is 3.2475 and 3.245.
+
+536
+00:23:06,100 --> 00:23:09,635
+So if you're buying, the best quote right now is 3.245.
+
+537
+00:23:10,100 --> 00:23:11,000
+Cai Shijie: Oh, I see.
+
+538
+00:23:12,300 --> 00:23:13,880
+What about buying 013?
+
+539
+00:23:13,900 --> 00:23:16,480
+Broker: 3.07 and 3.0675.
+
+540
+00:23:15,000 --> 00:23:18,000
+{\an8}[Best quote]
+
+541
+00:23:16,500 --> 00:23:18,280
+Cai Shijie: Then I'll take 3.07.
+
+542
+00:23:18,300 --> 00:23:19,480
+Broker: Selling?
+
+543
+00:23:19,500 --> 00:23:20,480
+Cai Shijie: Buying.
+
+544
+00:23:19,500 --> 00:23:23,000
+{\an8}[QUOTE: 3.07 / 3.0675. Reality: SELL / BUY. How Cai Shijie reads it: BUY / SELL]
+
+545
+00:23:20,500 --> 00:23:21,880
+Broker: To buy, it's 3.0675.
+
+546
+00:23:21,900 --> 00:23:23,847
+Cai Shijie: So I can only buy at 3.0675?
+
+547
+00:23:24,700 --> 00:23:26,647
+OK, I won't buy yet. Thanks.
+
+548
+00:23:27,100 --> 00:23:31,635
+Broker: There's still someone who can't
+tell the two sides of a quote? Number 9.
+
+549
+00:23:31,000 --> 00:23:43,000
+{\an8}[TIPS: A two-way quote openly gives both the price and the amount at which you're willing to buy and to sell]
+
+550
+00:23:31,900 --> 00:23:32,847
+Shen Zihao: Cai Shijie.
+
+551
+00:23:35,100 --> 00:23:39,080
+Cai Shijie: What am I doing? I'm buying, aren't I?
+
+552
+00:23:39,100 --> 00:23:41,880
+Shen Zihao: A two-way quote, and then what are you doing?
+
+553
+00:23:41,900 --> 00:23:43,600
+Cai Shijie: I'm not doing anything.
+
+554
+00:23:44,900 --> 00:23:51,680
+Yimulan: It's out! The two-year came in at 2.819.
+
+555
+00:23:47,000 --> 00:23:51,000
+{\an8}[11:35 AUCTION RESULTS ANNOUNCED]
+
+556
+00:23:51,700 --> 00:23:54,880
+Xie Zhen: 2.819? That's low. Quick, buy.
+
+557
+00:23:54,900 --> 00:23:58,200
+Yimulan: If you want to pad your volume, go and look at 018.
+
+558
+00:23:58,700 --> 00:24:00,880
+Xie Zhen: 2.8375, 20 million.
+
+559
+00:23:59,000 --> 00:24:02,000
+{\an8}[The new bonds came out expensive, so everyone buys existing ones]
+
+560
+00:24:00,900 --> 00:24:02,680
+Broker: OK, buying 20 million of 018 at 2.8375.
+
+561
+00:24:02,700 --> 00:24:04,080
+Zhao Fengnan: I want 10 million.
+
+562
+00:24:04,100 --> 00:24:06,680
+Broker: OK, buying 10 million of 018 at 2.8375.
+
+563
+00:24:06,700 --> 00:24:09,280
+Lin Zijian: Then I'll buy 30 million.
+
+564
+00:24:09,300 --> 00:24:12,680
+Broker: OK, confirmed.
+Su Junxin: Can I take all 40 million?
+
+565
+00:24:12,700 --> 00:24:15,280
+Broker: OK, buying 40 million of 018 at 2.8375.
+
+566
+00:24:15,300 --> 00:24:19,080
+Han Binwei: Can I sell 018 at 2.8375? The 50 million from before.
+Broker: Done.
+
+567
+00:24:19,100 --> 00:24:20,880
+Han Binwei: I'll just buy 20 million.
+
+568
+00:24:20,900 --> 00:24:22,080
+Broker: OK, buying 20 million.
+
+569
+00:24:22,100 --> 00:24:23,680
+OK, selling 30 million at 3.065.
+
+570
+00:24:23,700 --> 00:24:25,880
+Buying 20 million of 018 at 2.8375.
+
+571
+00:24:25,900 --> 00:24:27,880
+Shen Zihao: 016 at 3.245, buy 30 million.
+
+572
+00:24:27,900 --> 00:24:29,880
+Broker: Selling 10 million of 013 at 3.06.
+
+573
+00:24:29,900 --> 00:24:33,280
+OK, buying 30 million at 3.245, correct? OK, confirmed.
+
+574
+00:24:33,300 --> 00:24:35,880
+Luan Ziqiao: OK, everyone, that's the end of morning trading.
+
+575
+00:24:35,900 --> 00:24:38,800
+You can head to the break room for lunch.
+
+576
+00:24:37,000 --> 00:24:40,000
+{\an8}[Time to breathe]
+
+577
+00:24:44,000 --> 00:24:49,980
+Narrator: Follow the show's official Weibo to
+watch episodes and chat about its shining stories.
+
+578
+00:24:50,000 --> 00:24:56,200
+You can also join in on the show's hashtag
+page and win a workplace treasure book.
+
+579
+00:24:57,900 --> 00:25:03,080
+Ma Dong: Even though it's a simulation, it's the first time we've seen
+
+580
+00:25:03,100 --> 00:25:06,480
+how live trading in the capital market
+actually works, and what it's like.
+
+581
+00:25:06,500 --> 00:25:11,080
+Chen Ming: No wonder traders need a drink after work to unwind.
+
+582
+00:25:11,100 --> 00:25:14,680
+All those numbers whirling round your head... The pressure's enormous.
+
+583
+00:25:14,700 --> 00:25:16,280
+Lin Yinggu: I don't think I'll be first this afternoon.
+
+584
+00:25:16,300 --> 00:25:18,482
+I need to do something about it.
+
+585
+00:25:17,000 --> 00:25:20,000
+{\an8}[A sense of crisis from the man in first place]
+
+586
+00:25:19,700 --> 00:25:22,880
+Xie Zhen: Quick, give me some more advice. What should I do?
+
+587
+00:25:21,000 --> 00:25:23,000
+{\an8}[Anxious]
+
+588
+00:25:22,900 --> 00:25:24,680
+Lin Yinggu: Su Junxin might make a lot this afternoon.
+
+589
+00:25:23,000 --> 00:25:26,000
+{\an8}[Backing Xiao Su's trades]
+
+590
+00:25:24,700 --> 00:25:26,280
+Xie Zhen: Why?
+
+591
+00:25:26,300 --> 00:25:28,680
+Lin Yinggu: He'll be holding a lot of five-years.
+
+592
+00:25:28,700 --> 00:25:29,880
+What if they go up later?
+
+593
+00:25:29,900 --> 00:25:33,080
+Xie Zhen: But how do you know they'll go up? Have you heard something?
+
+594
+00:25:33,100 --> 00:25:37,929
+Lin Yinggu: That's why, once I've finished eating,
+I'm going back up to check the market.
+
+595
+00:25:37,000 --> 00:25:41,000
+{\an8}[Lunch: problem quickly solved]
+
+596
+00:25:38,300 --> 00:25:39,680
+Yimulan: Coming, Xie Zhen?
+
+597
+00:25:39,700 --> 00:25:40,800
+Xie Zhen: Let's go.
+
+598
+00:25:41,000 --> 00:25:43,500
+{\an8}[Xie Zhen and Yimulan are the first back in the trading room]
+
+599
+00:25:42,900 --> 00:25:44,376
+Yimulan: How is it at 86 now?
+
+600
+00:25:43,500 --> 00:25:46,000
+{\an8}[Lin Yinggu follows close behind]
+
+601
+00:25:46,500 --> 00:25:48,800
+Bro, I'm done for.
+
+602
+00:25:49,500 --> 00:25:51,880
+Lin Yinggu: Look at the five-year market.
+There could be an opening there.
+
+603
+00:25:51,900 --> 00:25:53,880
+Luan Ziqiao: Everyone, the midday rankings are out.
+
+604
+00:25:53,900 --> 00:25:56,600
+Take a look at the screen behind you.
+
+605
+00:25:57,000 --> 00:26:00,000
+{\an8}[The midday rankings are out]
+
+606
+00:26:01,000 --> 00:26:04,000
+{\an8}[Mr Zhang Qing arrives in the trading room]
+
+607
+00:26:05,100 --> 00:26:08,080
+Xie Zhen: The teacher's here.
+Zhang Qing: I need just a moment of your time.
+
+608
+00:26:08,100 --> 00:26:11,400
+We have an urgent rule to announce.
+
+609
+00:26:12,700 --> 00:26:16,059
+This afternoon, we're adding something new to trade.
+
+610
+00:26:17,900 --> 00:26:21,400
+You'll be able to trade T06.
+
+611
+00:26:21,000 --> 00:26:25,500
+{\an8}[NEW: FUTURES TRADING]
+
+612
+00:26:22,500 --> 00:26:24,894
+Ma Dong: Futures.
+Chen Ming: They've added futures!
+
+613
+00:26:25,700 --> 00:26:27,480
+Zhang Qing: Each lot represents 1 million.
+
+614
+00:26:27,000 --> 00:26:32,000
+{\an8}[1 lot = 1 million / Minimum order: 10 lots]
+
+615
+00:26:27,500 --> 00:26:32,680
+You place orders in multiples of 10. Ten lots, ten lots, and so on.
+
+616
+00:26:32,700 --> 00:26:34,880
+No single order can exceed 50 lots.
+
+617
+00:26:33,000 --> 00:26:37,500
+{\an8}[Per order: 10 to 50 lots]
+
+618
+00:26:34,900 --> 00:26:37,480
+That is, no more than 50 million.
+
+619
+00:26:37,500 --> 00:26:41,080
+Lin Yinggu: But if the price jumps
+as we place the order, does it fail?
+
+620
+00:26:39,000 --> 00:26:42,500
+{\an8}[The data keeps moving, making it hard to place an order]
+
+621
+00:26:41,100 --> 00:26:45,900
+Like, I'm about to hit "buy" and it jumps,
+and I have to change the price again.
+
+622
+00:26:43,000 --> 00:26:46,000
+{\an8}[Wild swings in the data]
+
+623
+00:26:47,100 --> 00:26:51,480
+Zhang Qing: Once you've entered a price, keep the
+mouse on "buy", wait for your price, and click.
+
+624
+00:26:51,500 --> 00:26:52,680
+Lin Yinggu: OK.
+Zhang Qing: All right?
+
+625
+00:26:52,700 --> 00:26:54,680
+Lin Yinggu: So we don't need to tell the broker, we just...
+
+626
+00:26:54,700 --> 00:26:56,480
+Zhang Qing: No need. You order directly on the bidding platform.
+
+627
+00:26:55,000 --> 00:26:58,000
+{\an8}[No broker needed: trade directly online]
+
+628
+00:26:56,500 --> 00:26:58,280
+This is an exchange-traded product.
+
+629
+00:26:58,300 --> 00:27:00,480
+Ma Dong: So now they're trading directly?
+
+630
+00:26:59,000 --> 00:27:01,500
+{\an8}[Quickly noting the key points]
+
+631
+00:27:00,500 --> 00:27:02,280
+Hu Lan: Yes, this is direct trading.
+
+632
+00:27:01,500 --> 00:27:10,500
+{\an8}[TIPS: Futures are leveraged and can bring huge losses. Assess your risk tolerance. Invest with caution]
+
+633
+00:27:02,300 --> 00:27:08,280
+Zhang Qing: This afternoon, this product
+will very likely decide who wins today.
+
+634
+00:27:08,300 --> 00:27:13,600
+But by 3:15, you must close out your futures positions.
+
+635
+00:27:11,000 --> 00:27:14,000
+{\an8}[Futures trading must end by 3:15]
+
+636
+00:27:15,700 --> 00:27:17,280
+Ma Dong: The morning was a warm-up.
+
+637
+00:27:17,300 --> 00:27:20,680
+Li Hao: New rules for the second half.
+Hu Lan: Well, it's futures. For one, they swing a lot.
+
+638
+00:27:20,700 --> 00:27:22,880
+And they give you more ways to play it.
+
+639
+00:27:22,900 --> 00:27:24,280
+Lin Zijian: Are you going to trade futures?
+
+640
+00:27:24,300 --> 00:27:27,480
+Su Junxin: No. We need to close out these positions first.
+
+641
+00:27:25,000 --> 00:27:27,500
+{\an8}[A calm analysis: preparing to close his bond positions]
+
+642
+00:27:27,500 --> 00:27:28,680
+If you're in profit, sell.
+
+643
+00:27:27,500 --> 00:27:32,000
+{\an8}[Eyeing futures, which may pay more]
+
+644
+00:27:28,700 --> 00:27:31,480
+The bulk of it is here. Lock in the morning's trades first.
+
+645
+00:27:31,500 --> 00:27:33,080
+Ma Dong: Xiao Su is so smart.
+
+646
+00:27:33,100 --> 00:27:34,341
+Broker: Hello, go ahead.
+
+647
+00:27:35,500 --> 00:27:40,080
+Su Junxin: Could you help me...
+I don't want any more of my 016 position.
+
+648
+00:27:39,000 --> 00:27:41,500
+{\an8}[Position: how much of an investor's capital is actually invested]
+
+649
+00:27:40,100 --> 00:27:43,680
+Su Junxin: I don't actually know how much I'm holding right now.
+Broker: You're a trader.
+
+650
+00:27:41,500 --> 00:27:46,000
+{\an8}[He forgot his own position]
+
+651
+00:27:43,700 --> 00:27:46,294
+How can you not know your own position?
+
+652
+00:27:52,100 --> 00:27:54,680
+Su Junxin: Right. Could you tell me the price?
+
+653
+00:27:53,000 --> 00:27:58,000
+{\an8}[Trying hard to work it out]
+
+654
+00:27:54,700 --> 00:27:56,400
+Broker: 3.2425.
+
+655
+00:27:57,500 --> 00:28:00,480
+Su Junxin: I want to sell 40 million.
+
+656
+00:28:00,500 --> 00:28:02,880
+Sorry, 30 million. I want to sell 30 million.
+
+657
+00:28:02,900 --> 00:28:06,880
+Broker: OK, confirmed. Selling 30 million of 016 at 3.2425.
+Su Junxin: Thank you.
+
+658
+00:28:06,900 --> 00:28:08,800
+Broker: No problem. Bye.
+Su Junxin: Bye.
+
+659
+00:28:10,500 --> 00:28:14,080
+He asked me, "You're a trader, how can you not know your position?"
+
+660
+00:28:13,000 --> 00:28:16,000
+{\an8}[Hit the nail on the head]
+
+661
+00:28:14,100 --> 00:28:16,400
+And I think he's absolutely right.
+
+662
+00:28:20,100 --> 00:28:21,880
+Chen Ming: He's really good at controlling his emotions.
+
+663
+00:28:21,900 --> 00:28:23,612
+Xiao Su's got something.
+
+664
+00:28:24,900 --> 00:28:26,400
+Shijie...
+
+665
+00:28:27,000 --> 00:28:30,000
+{\an8}[Cai Shijie asks for help]
+
+666
+00:28:28,700 --> 00:28:30,880
+Shijie always helps everyone else.
+
+667
+00:28:30,900 --> 00:28:35,800
+But this time, will anyone help him?
+
+668
+00:28:31,000 --> 00:28:34,000
+{\an8}[Where's the teacher?]
+
+669
+00:28:37,000 --> 00:28:39,500
+{\an8}[CALM TRADING ZONE]
+
+670
+00:28:39,500 --> 00:28:42,000
+{\an8}[ANXIOUS TRADING ZONE]
+
+671
+00:28:41,700 --> 00:28:43,480
+Chen Zhuoxuan: There's just no time to help him.
+
+672
+00:28:43,000 --> 00:28:48,000
+{\an8}[At last, he's spotted a teacher]
+
+673
+00:28:43,500 --> 00:28:47,565
+Chen Ming: True, with time this tight,
+nobody can be in two places at once.
+
+674
+00:28:47,900 --> 00:28:50,680
+Cai Shijie: Sir, the price won't change.
+
+675
+00:28:50,700 --> 00:28:54,680
+I want to open a short position, but it keeps showing 97.105.
+
+676
+00:28:54,700 --> 00:28:57,412
+Luan Ziqiao: Why are you typing it into the YIELD box?
+
+677
+00:28:57,000 --> 00:29:01,500
+{\an8}[He'd typed it in wrong]
+
+678
+00:28:58,500 --> 00:28:59,800
+Cai Shijie: OK, thanks.
+
+679
+00:29:01,700 --> 00:29:04,280
+Chen Ming: Even now, he's still typing in the wrong place.
+
+680
+00:29:04,300 --> 00:29:06,680
+Hu Lan: But they're probably all new to that software.
+
+681
+00:29:06,700 --> 00:29:08,480
+Hu Lan: You don't use it unless you trade.
+Chen Ming: Right.
+
+682
+00:29:08,500 --> 00:29:09,880
+Hu Lan: You wouldn't know how.
+
+683
+00:29:09,000 --> 00:29:12,000
+{\an8}[Zhao Fengnan]
+
+684
+00:29:09,900 --> 00:29:12,200
+Zhao Fengnan: Mr Ziqiao, could you help me?
+
+685
+00:29:13,700 --> 00:29:16,000
+Sorry, isn't it this one?
+
+686
+00:29:15,000 --> 00:29:18,000
+{\an8}[Wrong code entered]
+
+687
+00:29:17,100 --> 00:29:19,480
+Luan Ziqiao: Didn't he tell you? T06.CE.
+
+688
+00:29:19,500 --> 00:29:21,800
+Zhao Fengnan: And is this where we trade it?
+
+689
+00:29:22,900 --> 00:29:24,553
+Luan Ziqiao: You still don't get it?
+
+690
+00:29:25,100 --> 00:29:26,680
+Zhao Fengnan: No, I didn't quite follow what he said.
+
+691
+00:29:26,700 --> 00:29:29,706
+Luan Ziqiao: Then how come others have already made trades?
+
+692
+00:29:31,000 --> 00:29:34,000
+{\an8}[The person next to her has already traded]
+
+693
+00:29:31,300 --> 00:29:34,080
+Li Hao: And so begins the crushing of intellects.
+
+694
+00:29:34,100 --> 00:29:38,480
+Zhao Fengnan: I see. What was the quantity again? Is a lot 50, or 10?
+
+695
+00:29:35,000 --> 00:29:37,500
+{\an8}[Asking for the third time]
+
+696
+00:29:37,500 --> 00:29:40,000
+{\an8}[Refuses to answer]
+
+697
+00:29:38,500 --> 00:29:40,480
+Luan Ziqiao: Ask the person next to you.
+Zhao Fengnan: Is it lots of ten?
+
+698
+00:29:40,500 --> 00:29:41,600
+Shen Zihao: Yes.
+
+699
+00:29:41,000 --> 00:29:44,000
+{\an8}[Zhao Fengnan starts trading futures]
+
+700
+00:29:44,500 --> 00:29:49,680
+Sir, there really was a key just now. It crashed, and I...
+
+701
+00:29:45,000 --> 00:29:48,000
+{\an8}[Shen Zihao raises a problem too]
+
+702
+00:29:49,700 --> 00:29:51,480
+Luan Ziqiao: Which key?
+Shen Zihao: Could I delete that one?
+
+703
+00:29:51,500 --> 00:29:56,000
+Because I'd sold at a high point, and then something went wrong.
+
+704
+00:29:53,000 --> 00:29:56,000
+{\an8}[Bought and sold at the same price]
+
+705
+00:29:57,000 --> 00:30:00,000
+{\an8}[Typed it wrong?]
+
+706
+00:29:57,500 --> 00:29:58,480
+Luan Ziqiao: What do you mean?
+
+707
+00:29:58,500 --> 00:30:01,080
+Shen Zihao: I typed it in wrong. I sold high and bought low,
+
+708
+00:30:01,100 --> 00:30:05,680
+but it just... I think it crashed.
+
+709
+00:30:03,000 --> 00:30:06,000
+{\an8}[Boom!]
+
+710
+00:30:05,700 --> 00:30:08,680
+Luan Ziqiao: So was it your own typing
+error, or a problem with the keyboard?
+
+711
+00:30:08,700 --> 00:30:10,880
+Shen Zihao: Sorry.
+
+712
+00:30:10,900 --> 00:30:13,800
+Li Hao: When Ziqiao tells someone off, he's savage.
+
+713
+00:30:14,300 --> 00:30:15,680
+Chen Ming: There's nothing you can say back.
+
+714
+00:30:15,700 --> 00:30:20,080
+Ma Dong: Right. With top talent,
+there's no need to tiptoe around feelings.
+
+715
+00:30:20,100 --> 00:30:22,480
+Yimulan: What's the most futures we can sell?
+
+716
+00:30:21,000 --> 00:30:24,000
+{\an8}[50 lots = 50 million]
+
+717
+00:30:22,500 --> 00:30:24,000
+Xie Zhen: 50 lots, 50 million.
+
+718
+00:30:31,000 --> 00:30:35,500
+{\an8}[She seems to have remembered something]
+
+719
+00:30:33,100 --> 00:30:34,200
+Wait.
+
+720
+00:30:37,700 --> 00:30:38,880
+I'm a bit confused.
+
+721
+00:30:38,900 --> 00:30:42,318
+I want to buy futures. How do I fill in the quantity?
+
+722
+00:30:41,000 --> 00:30:44,000
+{\an8}[Same question here]
+
+723
+00:30:43,700 --> 00:30:47,680
+Yimulan: Say you want 10 million... The max
+is 50 million. I just bought 50 million.
+
+724
+00:30:47,700 --> 00:30:49,280
+Xie Zhen: That's not right, he just told me...
+
+725
+00:30:49,300 --> 00:30:53,365
+Shen Zihao: I honestly think that thing
+he added at the end is really weird.
+
+726
+00:30:53,000 --> 00:30:59,500
+{\an8}[Starting a "futures" discussion]
+
+727
+00:30:54,100 --> 00:30:56,080
+Xie Zhen: Have you bought futures?
+Lin Yinggu: Yes.
+
+728
+00:30:56,100 --> 00:31:00,080
+Xie Zhen: So here you fill in how many
+lots you're buying, right? Like 30 lots.
+
+729
+00:30:59,500 --> 00:31:03,000
+{\an8}[Disturbing Lin Yinggu's trading]
+
+730
+00:31:00,100 --> 00:31:02,880
+Lin Yinggu: Yes.
+Xie Zhen: But mine... the problem is...
+
+731
+00:31:02,900 --> 00:31:05,280
+...your price is different, and the lots you sell and buy...
+
+732
+00:31:03,000 --> 00:31:05,500
+{\an8}[She presses on]
+
+733
+00:31:05,300 --> 00:31:09,080
+Chen Ming: Just now Yinggu literally nudged her away.
+Chen Zhuoxuan: "Go away."
+
+734
+00:31:05,500 --> 00:31:09,000
+{\an8}[Ignored]
+
+735
+00:31:09,100 --> 00:31:10,812
+Lin Yinggu: Just leave it like that.
+
+736
+00:31:12,100 --> 00:31:15,282
+Xie Zhen: I think this number needs to be worked out again.
+
+737
+00:31:16,700 --> 00:31:18,680
+Su Junxin: Is that "10K" money, or...
+
+738
+00:31:17,000 --> 00:31:19,500
+{\an8}[Su Junxin has questions about futures too]
+
+739
+00:31:18,700 --> 00:31:19,880
+Xie Zhen: I just asked the teacher.
+
+740
+00:31:19,500 --> 00:31:23,500
+{\an8}["Futures" discussion, round 2]
+
+741
+00:31:19,900 --> 00:31:21,680
+He said you enter how many lots you're buying.
+
+742
+00:31:21,700 --> 00:31:24,680
+The minimum is 10 lots, so you just write 10 there.
+
+743
+00:31:24,700 --> 00:31:26,480
+Yimulan: Didn't you just say the quantity was 10,000?
+
+744
+00:31:26,500 --> 00:31:27,680
+Xie Zhen: Yes, but he's not...
+
+745
+00:31:27,000 --> 00:31:30,000
+{\an8}[Giving out shaky information, disrupting others' trades]
+
+746
+00:31:27,700 --> 00:31:28,680
+Yimulan: So 10 million is 1,000?
+
+747
+00:31:28,700 --> 00:31:30,600
+Xie Zhen: Well, I wrote 10.
+
+748
+00:31:31,500 --> 00:31:34,280
+Zhao Fengnan: Wait, so what does the 10 up there stand for?
+
+749
+00:31:33,500 --> 00:31:37,500
+{\an8}[1 lot = 1 million]
+
+750
+00:31:34,300 --> 00:31:36,080
+Zhang Qing: Each lot represents 1 million.
+
+751
+00:31:36,100 --> 00:31:39,280
+You place orders in multiples of 10.
+
+752
+00:31:37,500 --> 00:31:40,000
+{\an8}[Minimum order: 10 lots]
+
+753
+00:31:39,300 --> 00:31:41,880
+Shen Zihao: 10 is 10 million.
+
+754
+00:31:41,900 --> 00:31:44,600
+You're at several billion right now.
+
+755
+00:31:43,000 --> 00:31:45,500
+{\an8}[5,000 lots = 5 billion]
+
+756
+00:31:45,500 --> 00:31:49,500
+{\an8}[TIPS: The industry has many effective controls to reduce operational risk]
+
+757
+00:31:49,900 --> 00:31:52,880
+Shen Zihao: Let's not do that last part. I think we need to...
+Su Junxin: We have to do it.
+
+758
+00:31:51,000 --> 00:31:54,000
+{\an8}[Suggests skipping futures]
+
+759
+00:31:52,900 --> 00:31:54,080
+Doing it means the part before...
+
+760
+00:31:54,100 --> 00:31:57,400
+Shen Zihao: No, we do have to do it. But everyone's having problems.
+
+761
+00:31:55,000 --> 00:31:58,000
+{\an8}[Anxious trader / Calm trader]
+
+762
+00:31:58,300 --> 00:32:02,080
+Chen Ming: Moments like this show huge
+differences in mindset and character.
+
+763
+00:32:02,100 --> 00:32:03,480
+Ma Dong: Yes.
+
+764
+00:32:03,500 --> 00:32:06,080
+Yimulan: I still don't get how to trade this.
+
+765
+00:32:06,100 --> 00:32:07,880
+Luan Ziqiao: Are you still confused about the quantities?
+
+766
+00:32:07,900 --> 00:32:09,080
+All: Yes!
+
+767
+00:32:09,100 --> 00:32:11,480
+Luan Ziqiao: Then what were you all
+doing when Mr Zhang Qing was explaining?
+
+768
+00:32:11,500 --> 00:32:12,880
+Yimulan: We didn't understand.
+Zhao Fengnan: Right.
+
+769
+00:32:12,900 --> 00:32:14,280
+Xie Zhen: I think we've all got different versions.
+
+770
+00:32:14,300 --> 00:32:16,480
+Luan Ziqiao: So you need him to come and explain it all again?
+
+771
+00:32:16,500 --> 00:32:17,880
+Yimulan: Either don't add futures,
+
+772
+00:32:17,900 --> 00:32:21,080
+or explain the quantities to us properly.
+
+773
+00:32:21,100 --> 00:32:22,680
+Zhao Fengnan: Yes, could you go over it again, please?
+
+774
+00:32:22,700 --> 00:32:25,880
+Shen Zihao: It's not about that. I think there's
+really something wrong with how this works.
+
+775
+00:32:25,900 --> 00:32:29,376
+Hu Lan: He's got an attitude now. They're all getting stroppy.
+
+776
+00:32:29,000 --> 00:32:32,000
+{\an8}[Mr Zhang Qing comes back to the trading room]
+
+777
+00:32:33,100 --> 00:32:35,480
+Zhang Qing: Could I have everyone's attention, please?
+
+778
+00:32:35,000 --> 00:32:39,500
+{\an8}[Severe criticism]
+
+779
+00:32:35,500 --> 00:32:37,080
+First, some very serious criticism.
+
+780
+00:32:37,100 --> 00:32:40,880
+When I was explaining the rules just now, very important rules,
+
+781
+00:32:40,900 --> 00:32:44,880
+Numbers 6 and 7, you were still on the phone.
+
+782
+00:32:44,900 --> 00:32:47,280
+You weren't listening to me at all.
+
+783
+00:32:47,000 --> 00:32:51,000
+{\an8}[FLASHBACK: The first time Mr Zhang Qing explained the rules]
+
+784
+00:32:47,300 --> 00:32:50,880
+"No single order can exceed 50 lots. That is, 50 million."
+
+785
+00:32:50,900 --> 00:32:52,965
+Zhao Fengnan: "Hello, I'd like to sell 016."
+
+786
+00:32:53,500 --> 00:32:55,280
+Chen Zhuoxuan: Yes, he did say it!
+
+787
+00:32:55,300 --> 00:32:57,880
+One lot is 1 million. One lot is 1 million!
+
+788
+00:32:57,900 --> 00:33:00,259
+Zhang Qing: I also want to single out Number 1.
+
+789
+00:33:01,900 --> 00:33:05,376
+When you phoned in, you didn't know your own position.
+
+790
+00:33:05,900 --> 00:33:09,080
+How much you'd opened, how much you'd closed: you had no idea.
+
+791
+00:33:09,100 --> 00:33:12,871
+Muddleheads are absolutely not welcome in our trading room.
+
+792
+00:33:13,500 --> 00:33:14,388
+Ma Dong: Well said.
+
+793
+00:33:15,700 --> 00:33:18,235
+I think this is what it's really like.
+
+794
+00:33:18,900 --> 00:33:20,680
+Zhang Qing: Now, let me go over a few things.
+
+795
+00:33:20,700 --> 00:33:23,800
+T06.CE is the exact code.
+
+796
+00:33:23,000 --> 00:33:26,000
+{\an8}[Quickly noted down]
+
+797
+00:33:25,300 --> 00:33:27,894
+Don't enter it under any other product.
+
+798
+00:33:28,500 --> 00:33:30,680
+Also, for each lot,
+
+799
+00:33:30,700 --> 00:33:33,765
+every one-cent move means a change of 100 yuan.
+
+800
+00:33:33,000 --> 00:33:37,000
+{\an8}[Every 0.01 move in the futures price = 100 yuan per lot]
+
+801
+00:33:34,900 --> 00:33:38,480
+Say you enter 10 lots, and it goes from 97.12 to 97.13.
+
+802
+00:33:37,000 --> 00:33:41,500
+{\an8}[Entering 10 lots means an order of 10 million]
+
+803
+00:33:38,500 --> 00:33:42,400
+That one-cent move is worth 1,000 yuan.
+
+804
+00:33:45,300 --> 00:33:47,680
+Yimulan: But... if we want to do quick in-and-out trades,
+
+805
+00:33:47,700 --> 00:33:50,680
+say we want to catch the trend, so we buy here and sell there,
+
+806
+00:33:50,700 --> 00:33:53,280
+and then I see the price is about to drop and rush to do it,
+
+807
+00:33:53,300 --> 00:33:55,880
+the gap between the two may be too short to make it.
+
+808
+00:33:55,900 --> 00:33:58,880
+Zhang Qing: If your hands can't keep up with your brain,
+
+809
+00:33:58,900 --> 00:34:02,280
+Zhang Qing: then don't do that kind of trade. Understand?
+Ma Dong: So brutal.
+
+810
+00:34:02,300 --> 00:34:03,680
+Chen Ming: Hands slower than the mind.
+
+811
+00:34:03,700 --> 00:34:05,680
+Zhang Qing: All right, I hope you'll all rise to it.
+
+812
+00:34:05,700 --> 00:34:06,880
+Go for it, everyone.
+
+813
+00:34:06,900 --> 00:34:09,412
+Shen Zihao: Got it. Now give me another one.
+
+814
+00:34:07,000 --> 00:34:10,000
+{\an8}[Futures rules: now clear]
+
+815
+00:34:11,000 --> 00:34:14,000
+{\an8}[They start to focus on trading]
+
+816
+00:34:13,900 --> 00:34:15,880
+Lin Zijian: Do we have to trade futures?
+
+817
+00:34:15,900 --> 00:34:17,280
+Su Junxin: Let me tell you, we absolutely must.
+
+818
+00:34:17,300 --> 00:34:18,480
+Just catch any one swing.
+
+819
+00:34:18,500 --> 00:34:20,680
+As long as you get the direction right, you make money.
+
+820
+00:34:20,700 --> 00:34:23,824
+Throw in 100 million once, and you're in profit.
+
+821
+00:34:21,000 --> 00:34:24,000
+{\an8}[Helping Zijian work out how futures trade]
+
+822
+00:34:24,300 --> 00:34:25,680
+Lin Zijian: It's gone up!
+
+823
+00:34:25,700 --> 00:34:26,800
+Su Junxin: Yeah!
+
+824
+00:34:27,000 --> 00:34:31,000
+{\an8}[One by one, they start trading futures]
+
+825
+00:34:31,000 --> 00:34:35,500
+{\an8}[Yimulan sticks with bonds]
+
+826
+00:34:31,100 --> 00:34:35,080
+Yimulan: 018, selling 30 million at 2.8375. 30 million.
+
+827
+00:34:35,100 --> 00:34:41,280
+Li Hao: This surprise futures trading has really thrown them off.
+
+828
+00:34:41,300 --> 00:34:42,480
+Nobody saw it coming.
+
+829
+00:34:42,500 --> 00:34:44,280
+Lin Yinggu: I've closed my position.
+
+830
+00:34:44,300 --> 00:34:45,880
+Han Binwei: You've closed it?
+
+831
+00:34:45,900 --> 00:34:49,080
+From .16 to .11, 50 lots?
+
+832
+00:34:49,100 --> 00:34:50,871
+Lin Yinggu: From .16 to .10.
+Han Binwei: 50 lots?
+
+833
+00:34:51,300 --> 00:34:52,280
+Lin Yinggu: Yes.
+
+834
+00:34:52,300 --> 00:34:54,000
+Han Binwei: You're amazing!
+
+835
+00:34:53,000 --> 00:34:57,500
+{\an8}[Made a killing]
+
+836
+00:34:57,700 --> 00:35:03,080
+Su Junxin: Now at most you're... happy!
+
+837
+00:35:03,100 --> 00:35:04,680
+Lin Zijian: Not yet.
+
+838
+00:35:04,700 --> 00:35:05,880
+So I'm in profit now.
+
+839
+00:35:05,900 --> 00:35:07,600
+Su Junxin: You're raking it in!
+
+840
+00:35:07,000 --> 00:35:09,500
+{\an8}[Raking it in?]
+
+841
+00:35:09,100 --> 00:35:10,165
+Chen Zhuoxuan: Lin Yinggu...
+
+842
+00:35:09,500 --> 00:35:13,500
+{\an8}[BACK TO THE BATTLEFIELD]
+
+843
+00:35:11,500 --> 00:35:13,880
+Lin Yinggu is so, so competitive.
+
+844
+00:35:13,500 --> 00:35:17,500
+{\an8}["Futures" discussion, round 3]
+
+845
+00:35:13,900 --> 00:35:17,280
+Xie Zhen: I just opened a short in futures.
+
+846
+00:35:17,300 --> 00:35:22,600
+I bought at 97.11, then sold at 97.075.
+
+847
+00:35:17,500 --> 00:35:21,500
+{\an8}[A small profit of 3,500 yuan]
+
+848
+00:35:23,000 --> 00:35:26,000
+{\an8}[Everyone seems to be making a tidy profit]
+
+849
+00:35:27,000 --> 00:35:31,500
+{\an8}[Yimulan joins the futures trading]
+
+850
+00:35:31,100 --> 00:35:33,165
+Yimulan: It's perfect for shorting now.
+
+851
+00:35:31,500 --> 00:35:41,000
+{\an8}[After going short: the harder it falls, the more you earn]
+
+852
+00:35:34,300 --> 00:35:36,680
+Is the max 10 lots, or 50?
+
+853
+00:35:36,700 --> 00:35:39,080
+Xie Zhen: 50 lots. 50 at most.
+
+854
+00:35:39,100 --> 00:35:42,400
+Chen Zhuoxuan: 50 lots! Even I remember that.
+
+855
+00:35:41,000 --> 00:35:44,000
+{\an8}[Straight to all in]
+
+856
+00:35:43,700 --> 00:35:46,080
+Lin Yinggu: Fall! Go on, fall!
+
+857
+00:35:44,000 --> 00:35:49,000
+{\an8}[After going short: the harder it falls, the more you earn]
+
+858
+00:35:46,100 --> 00:35:49,880
+Han Binwei: Please, I'm begging you, fall!
+
+859
+00:35:49,000 --> 00:35:53,500
+{\an8}[Quietly waiting for the market to go their way]
+
+860
+00:35:49,900 --> 00:35:54,600
+Chen Ming: They all go short, and it shoots right up. Wails all round.
+
+861
+00:35:57,700 --> 00:35:58,600
+Xie Zhen: It's over.
+
+862
+00:35:59,900 --> 00:36:01,800
+I'm bleeding money!
+
+863
+00:36:03,000 --> 00:36:06,000
+{\an8}[FUTURES SUDDENLY SURGE]
+
+864
+00:36:09,700 --> 00:36:11,882
+Chen Ming: Oh no. See, what did I tell you?
+
+865
+00:36:13,000 --> 00:36:17,500
+{\an8}[Han Binwei: losing on futures]
+
+866
+00:36:14,500 --> 00:36:16,880
+Han Binwei: I've lost so much I needn't bother going home.
+
+867
+00:36:16,900 --> 00:36:17,880
+Lin Zijian: Have you lost money?
+
+868
+00:36:17,900 --> 00:36:19,680
+Han Binwei: Loads. Look how much it's gone up.
+
+869
+00:36:19,700 --> 00:36:20,880
+I can't take it.
+
+870
+00:36:20,900 --> 00:36:23,847
+I'm going to close this out and stop looking.
+
+871
+00:36:24,500 --> 00:36:25,880
+Yimulan: It's back to .125 again, this thing!
+
+872
+00:36:25,900 --> 00:36:27,800
+I'm finished!
+
+873
+00:36:30,500 --> 00:36:32,094
+Xie Zhen: I don't care any more.
+
+874
+00:36:32,700 --> 00:36:33,680
+Lin Yinggu: I've lost a fortune.
+
+875
+00:36:33,000 --> 00:36:36,000
+{\an8}[Lin Yinggu: losing on futures]
+
+876
+00:36:33,700 --> 00:36:35,471
+I'm not playing any more.
+
+877
+00:36:36,500 --> 00:36:39,800
+Chen Ming: See? What did I say? What did I say?
+
+878
+00:36:41,000 --> 00:36:43,500
+{\an8}[Su Junxin wants to give up too]
+
+879
+00:36:41,500 --> 00:36:43,680
+Su Junxin: I don't want to look.
+
+880
+00:36:43,500 --> 00:36:47,000
+{\an8}[A little showing off]
+
+881
+00:36:43,700 --> 00:36:45,480
+Xie Zhen: At least I made a bit.
+
+882
+00:36:45,500 --> 00:36:46,480
+Yes, futures made me money.
+
+883
+00:36:46,500 --> 00:36:47,680
+I hardly did anything before.
+
+884
+00:36:47,000 --> 00:36:51,000
+{\an8}[Yimulan: huge losses]
+
+885
+00:36:47,700 --> 00:36:49,588
+I only made 4,000 in total.
+
+886
+00:36:51,000 --> 00:36:54,000
+{\an8}[Checking the rankings again]
+
+887
+00:36:54,000 --> 00:36:57,500
+{\an8}[MIDDAY: 1 Lin Yinggu +27,298 / 2 Shen Zihao +14,726. The gap isn't big]
+
+888
+00:36:59,000 --> 00:37:03,500
+{\an8}[Seizing the chance, he looks up masses of data]
+
+889
+00:37:03,900 --> 00:37:04,880
+Chen Ming: Checking the data.
+
+890
+00:37:04,900 --> 00:37:06,480
+Chen Zhuoxuan: You can't give up.
+
+891
+00:37:05,000 --> 00:37:07,500
+{\an8}[He's recorded masses of data]
+
+892
+00:37:06,500 --> 00:37:09,600
+Chen Ming: Zihao's been calculating the whole time.
+
+893
+00:37:07,500 --> 00:37:11,500
+{\an8}[Trading futures again]
+
+894
+00:37:10,700 --> 00:37:16,680
+Luan Ziqiao: Everyone, we'll shortly announce
+the profit and loss rankings as of 3:00.
+
+895
+00:37:16,700 --> 00:37:18,680
+There are 15 minutes left.
+
+896
+00:37:18,700 --> 00:37:20,294
+Make the most of them.
+
+897
+00:37:19,200 --> 00:37:21,600
+{\an8}[P&L RANKING 3 (yuan): 1 Shen Zihao +63,874 / 2 Lin Yinggu +55,297 / 3 Cai Shijie +44,378 / 4 Zhao Fengnan +42,351]
+
+898
+00:37:21,600 --> 00:37:25,000
+{\an8}[5 Su Junxin +21,645 / 6 Xie Zhen +13,344 / 7 Han Binwei -12,324 / 8 Lin Zijian -25,691 / 9 Yimulan -58,910]
+
+899
+00:37:23,700 --> 00:37:25,280
+Ma Dong: Who's gone up? Shen Zihao has!
+
+900
+00:37:25,000 --> 00:37:29,500
+{\an8}[Shen Zihao: first for now / Zhao Fengnan: fourth for now]
+
+901
+00:37:25,300 --> 00:37:27,880
+Chen Ming: Yinggu... Zihao's overtaken him.
+
+902
+00:37:27,900 --> 00:37:28,880
+And Fengnan's climbed too.
+
+903
+00:37:28,900 --> 00:37:30,318
+Li Hao: He's overtaken him!
+
+904
+00:37:29,500 --> 00:37:31,800
+{\an8}[Lin Yinggu: overtaken, second for now]
+
+905
+00:37:31,800 --> 00:37:34,000
+{\an8}[Yimulan slides to ninth]
+
+906
+00:37:34,700 --> 00:37:37,080
+Yimulan: Let me do one more quick in-and-out trade.
+
+907
+00:37:37,100 --> 00:37:38,680
+Do you think it can go up?
+
+908
+00:37:38,700 --> 00:37:40,471
+Xie Zhen: I think it's about there.
+
+909
+00:37:39,000 --> 00:37:44,000
+{\an8}[Yimulan makes one last effort]
+
+910
+00:37:45,700 --> 00:37:46,880
+Zhao Fengnan: Congratulations.
+
+911
+00:37:46,900 --> 00:37:49,280
+Shen Zihao: I think there might be a problem.
+Zhao Fengnan: Why?
+
+912
+00:37:49,300 --> 00:37:51,080
+Shen Zihao: It may not be right.
+
+913
+00:37:51,100 --> 00:37:54,047
+I think there was a mistake at the beginning.
+
+914
+00:37:53,000 --> 00:37:56,000
+{\an8}[Making the final trades]
+
+915
+00:37:55,700 --> 00:37:59,480
+Lin Yinggu: In other projects,
+I wasn't that bothered about coming first.
+
+916
+00:37:59,500 --> 00:38:01,880
+So why did this one bring out my competitive side?
+
+917
+00:38:01,900 --> 00:38:04,080
+Because they announced this morning that I was first,
+
+918
+00:38:04,100 --> 00:38:06,080
+and I wanted to hold on to that.
+
+919
+00:38:06,100 --> 00:38:07,480
+Chen Ming: You just want to be first!
+
+920
+00:38:07,000 --> 00:38:12,000
+{\an8}[He starts his final trades too]
+
+921
+00:38:07,500 --> 00:38:10,800
+What's announcing it got to do with it? Honestly.
+
+922
+00:38:17,000 --> 00:38:22,000
+{\an8}[TRADING OVER. How will the final ranking change?]
+
+923
+00:38:23,200 --> 00:38:28,500
+Narrator: Search "The Shining One" on Zhihu to
+discuss the show and pick up workplace tips.
+
+924
+00:38:30,100 --> 00:38:32,200
+Hu Lan: It's over.
+
+925
+00:38:32,500 --> 00:38:33,880
+Li Hao: That must be a real thrill for them.
+
+926
+00:38:33,900 --> 00:38:36,835
+Ma Dong: Following the live market. It really is thrilling.
+Hu Lan: Yes.
+
+927
+00:38:37,900 --> 00:38:40,080
+Ma Dong: Of the six of us, who'd make a good trader?
+
+928
+00:38:40,100 --> 00:38:41,680
+Li Hao: Not me, that's for sure.
+
+929
+00:38:41,700 --> 00:38:42,680
+Chen Ming: Why not?
+
+930
+00:38:42,700 --> 00:38:43,880
+Li Hao: Way too much pressure.
+
+931
+00:38:43,000 --> 00:38:46,000
+{\an8}[Pressure like a mountain]
+
+932
+00:38:43,900 --> 00:38:45,280
+Chen Ming: Coping under pressure.
+
+933
+00:38:45,300 --> 00:38:46,880
+Ma Dong: I think she'd be good at it.
+
+934
+00:38:46,900 --> 00:38:48,480
+Chen Zhuoxuan: Why me?
+
+935
+00:38:48,500 --> 00:38:52,080
+Ma Dong: Look, every time we choose who gets the crown...
+Hu Lan: She's lucky.
+
+936
+00:38:52,100 --> 00:38:54,480
+Ma Dong: ...you go against all of us. But...
+
+937
+00:38:54,500 --> 00:38:55,800
+Chen Ming: She sticks to it.
+
+938
+00:38:56,300 --> 00:38:57,480
+Ma Dong: She sticks to her own view.
+
+939
+00:38:57,500 --> 00:38:59,080
+Chen Ming: I agree with Mr Ma.
+
+940
+00:38:59,100 --> 00:39:00,280
+Zhuoxuan gives nothing away.
+
+941
+00:39:00,300 --> 00:39:02,480
+Everyone chats, and when we've all said who we'd pick,
+
+942
+00:39:02,500 --> 00:39:04,680
+she goes quiet and holds her ground,
+
+943
+00:39:04,700 --> 00:39:06,080
+then shoots out like an arrow.
+
+944
+00:39:06,100 --> 00:39:07,080
+It's a great quality.
+
+945
+00:39:07,100 --> 00:39:08,680
+Whereas I'm a bit indecisive.
+
+946
+00:39:08,700 --> 00:39:12,480
+Hu Lan: If it were me, I wouldn't be
+great at this kind of day trading.
+
+947
+00:39:12,500 --> 00:39:14,280
+I'd probably be a bit better long-term.
+
+948
+00:39:14,300 --> 00:39:15,880
+Chen Ming: Value investing.
+
+949
+00:39:15,900 --> 00:39:17,680
+Hu Lan: But day trading is a thrill. It really is.
+
+950
+00:39:17,700 --> 00:39:19,480
+Ren Jialun: I absolutely love it.
+Ma Dong: Do you?
+
+951
+00:39:19,500 --> 00:39:22,880
+Ren Jialun: Yes, because ever since I was
+little, I've loved maths and physics.
+
+952
+00:39:22,900 --> 00:39:25,280
+I'd spread my maths paper out on the desk
+
+953
+00:39:25,300 --> 00:39:27,480
+in Chinese class. Sorry, teacher!
+
+954
+00:39:27,500 --> 00:39:29,080
+My Chinese book would be out on the desk,
+
+955
+00:39:29,100 --> 00:39:30,880
+and I'd be reading my maths paper underneath.
+
+956
+00:39:30,900 --> 00:39:32,080
+Ma Dong: You're sensitive to numbers.
+
+957
+00:39:32,100 --> 00:39:33,680
+Ren Jialun: I do like them.
+
+958
+00:39:33,700 --> 00:39:35,480
+But after watching this, I really felt...
+
+959
+00:39:35,500 --> 00:39:37,080
+Hu Lan: Now we know why you don't buy funds.
+
+960
+00:39:37,100 --> 00:39:42,280
+They're too slow for you. Not thrilling enough.
+
+961
+00:39:42,300 --> 00:39:44,880
+Ren Jialun: Watching this was so satisfying.
+
+962
+00:39:44,900 --> 00:39:47,480
+Hu Lan: He's found his calling: trading futures.
+
+963
+00:39:47,500 --> 00:39:49,480
+Ren Jialun: Is there a simulation game? I want to download one.
+
+964
+00:39:49,500 --> 00:39:51,280
+Ma Dong: I'd like to tell Jialun's fans
+
+965
+00:39:51,300 --> 00:39:53,247
+that he may never act again,
+
+966
+00:39:54,700 --> 00:39:57,480
+but you'll find him in some trading market.
+
+967
+00:39:57,500 --> 00:40:00,600
+Ren Jialun: I hope you'll all support me then too.
+
+968
+00:40:01,300 --> 00:40:04,000
+Ma Dong: Who was the most endearing in all that?
+
+969
+00:40:06,100 --> 00:40:07,480
+Chen Ming: The ones who stood out for me...
+
+970
+00:40:07,500 --> 00:40:08,480
+One is definitely Yinggu.
+
+971
+00:40:08,500 --> 00:40:10,680
+First thing in the morning, off he went to have breakfast.
+
+972
+00:40:10,700 --> 00:40:11,880
+Chen Zhuoxuan: Off for breakfast.
+
+973
+00:40:11,900 --> 00:40:15,680
+Ma Dong: But when he fell behind in the afternoon, he wasn't so calm.
+
+974
+00:40:15,700 --> 00:40:19,680
+In the morning, though, he had to act as if victory was in the bag.
+
+975
+00:40:19,700 --> 00:40:23,080
+Chen Ming: He doesn't just want to win, he wants it to look effortless.
+Ma Dong: Yes.
+
+976
+00:40:23,100 --> 00:40:24,400
+Chen Ming: He wants that...
+
+977
+00:40:25,300 --> 00:40:26,953
+Ren Jialun: I still like Su Junxin.
+
+978
+00:40:28,300 --> 00:40:30,480
+Whether or not this is an individual contest,
+
+979
+00:40:30,500 --> 00:40:33,080
+he was still sharing his ideas the whole time,
+
+980
+00:40:33,100 --> 00:40:34,680
+and helping Zijian.
+
+981
+00:40:34,700 --> 00:40:35,680
+I think that's really good.
+
+982
+00:40:35,700 --> 00:40:37,880
+Ren Jialun: He and Lin Yinggu are actually a...
+Chen Zhuoxuan: Total opposites.
+
+983
+00:40:37,900 --> 00:40:39,080
+Ren Jialun: A pretty stark contrast.
+
+984
+00:40:39,100 --> 00:40:41,480
+Lin Yinggu won't tell you what he's up to.
+
+985
+00:40:41,500 --> 00:40:44,035
+Chen Zhuoxuan: "We're competing. Don't look at mine."
+
+986
+00:40:43,000 --> 00:40:46,000
+{\an8}[A strong desire to win]
+
+987
+00:40:44,700 --> 00:40:46,480
+Ma Dong: Lin Yinggu really, really wants to win.
+
+988
+00:40:46,500 --> 00:40:47,480
+Chen Ming: Yes.
+
+989
+00:40:47,500 --> 00:40:51,680
+Ma Dong: Being competitive is a good thing here, right? It is.
+
+990
+00:40:51,700 --> 00:40:52,880
+Chen Ming: Absolutely. It's a must.
+
+991
+00:40:52,900 --> 00:40:55,680
+Hu Lan: I doubt there's a trader who isn't competitive.
+Chen Ming: Right.
+
+992
+00:40:55,700 --> 00:41:00,480
+Li Hao: It's a good thing in any industry, if you're a professional.
+
+993
+00:41:00,500 --> 00:41:01,680
+Ren Jialun: I'm actually pretty competitive.
+
+994
+00:41:01,700 --> 00:41:03,280
+Ma Dong: Are you?
+Ren Jialun: Very, I'd say.
+
+995
+00:41:03,300 --> 00:41:05,080
+Ma Dong: You were an athlete. Of course you are.
+
+996
+00:41:05,100 --> 00:41:06,680
+Ren Jialun: Back then, I wouldn't let myself lose.
+
+997
+00:41:06,700 --> 00:41:10,480
+Every time I went up a place, my level really went up with it.
+
+998
+00:41:10,500 --> 00:41:13,480
+My ability followed my mindset.
+
+999
+00:41:13,500 --> 00:41:17,880
+Then after I quit and put down all that weight and pressure,
+
+1000
+00:41:17,900 --> 00:41:21,080
+I found I could beat people I never used to beat.
+
+1001
+00:41:21,100 --> 00:41:23,880
+Chen Ming: I'm not that keen to win. I just don't want to lose.
+
+1002
+00:41:23,900 --> 00:41:26,082
+Ma Dong: Mate, isn't that the same thing?
+
+1003
+00:41:26,900 --> 00:41:28,880
+Chen Ming: It's a bit different. How can I put it?
+
+1004
+00:41:28,900 --> 00:41:30,680
+Winning doesn't make me that happy,
+
+1005
+00:41:30,700 --> 00:41:34,680
+but I couldn't bear to go through the pain of losing again.
+
+1006
+00:41:34,700 --> 00:41:36,480
+Ma Dong: Let's predict the rankings.
+
+1007
+00:41:36,500 --> 00:41:40,880
+Lin Yinggu looks like the tight-aggressive type of card player.
+
+1008
+00:41:40,900 --> 00:41:44,280
+Chen Zhuoxuan: He is.
+Ma Dong: He picks his direction, then bets big.
+
+1009
+00:41:44,300 --> 00:41:46,080
+He wins big or loses big.
+
+1010
+00:41:46,100 --> 00:41:49,880
+Chen Zhuoxuan: A really important thing
+about traders is that when they're working,
+
+1011
+00:41:49,900 --> 00:41:53,080
+they're all poker-faced and very calm.
+
+1012
+00:41:53,100 --> 00:41:56,080
+But although Lin Yinggu's calls were all very accurate,
+
+1013
+00:41:56,100 --> 00:41:57,694
+he's a bit aggressive.
+
+1014
+00:41:57,000 --> 00:42:00,000
+{\an8}[Not steady enough]
+
+1015
+00:41:58,300 --> 00:41:59,480
+Chen Ming: He got carried away.
+
+1016
+00:41:59,500 --> 00:42:02,480
+Li Hao: If it's all done individually, I think
+
+1017
+00:42:02,500 --> 00:42:04,880
+the high-IQ club should come in handy.
+
+1018
+00:42:04,900 --> 00:42:08,680
+Chen Zhuoxuan: Yes. But I think he's actually calmer than Lin Yinggu.
+
+1019
+00:42:08,700 --> 00:42:11,280
+Chen Ming: Zihao's calmer still. He's a bit calmer than Lin Yinggu.
+
+1020
+00:42:11,300 --> 00:42:12,480
+Ma Dong: Shen Zihao is quick.
+
+1021
+00:42:12,500 --> 00:42:13,480
+Chen Zhuoxuan: Yes.
+
+1022
+00:42:13,500 --> 00:42:17,480
+Ma Dong: First place will definitely be Shen Zihao or Lin Yinggu.
+
+1023
+00:42:17,500 --> 00:42:20,480
+Li Hao: Shen Zihao. That's my feeling too.
+
+1024
+00:42:20,500 --> 00:42:23,480
+Chen Zhuoxuan: Because midway through, when most people were losing,
+
+1025
+00:42:23,500 --> 00:42:25,480
+everyone's composure collapsed and they all gave up.
+
+1026
+00:42:25,500 --> 00:42:27,680
+Only Shen Zihao kept...
+
+1027
+00:42:27,700 --> 00:42:30,480
+Ma Dong: While the market was still moving...
+
+1028
+00:42:30,500 --> 00:42:32,880
+Ma Dong: Right, he stuck with it to the very end.
+Chen Zhuoxuan: Yes.
+
+1029
+00:42:32,900 --> 00:42:35,280
+Li Hao: Shen Zihao.
+Chen Zhuoxuan: But Lin Yinggu's still really strong.
+
+1030
+00:42:35,300 --> 00:42:36,880
+Li Hao: It's about time he wore a crown.
+
+1031
+00:42:36,900 --> 00:42:38,480
+Chen Zhuoxuan: He's finally turned it around.
+
+1032
+00:42:38,500 --> 00:42:43,400
+Ma Dong: Shall we see how they did in the end?
+
+1033
+00:42:45,700 --> 00:42:46,680
+Zhang Qing: Well done, everyone.
+
+1034
+00:42:46,700 --> 00:42:49,000
+Zhao Fengnan: Hello, teachers.
+
+1035
+00:43:02,900 --> 00:43:04,480
+Zhang Qing: You've all worked hard today.
+
+1036
+00:43:04,500 --> 00:43:08,880
+Why do we work so hard to grow the bond
+market and build up market makers?
+
+1037
+00:43:08,900 --> 00:43:13,680
+Because only when secondary-market bond trading is truly active
+
+1038
+00:43:13,700 --> 00:43:19,280
+can all the fundraising in the primary market run more smoothly.
+
+1039
+00:43:15,000 --> 00:43:20,000
+{\an8}[Bonds are vital to the capital market]
+
+1040
+00:43:19,300 --> 00:43:21,880
+So, during this whole process,
+
+1041
+00:43:21,900 --> 00:43:24,280
+you may have felt there were a lot of twists and turns.
+
+1042
+00:43:24,300 --> 00:43:28,080
+Many of you even felt you were being tormented.
+
+1043
+00:43:28,100 --> 00:43:30,518
+I heard an awful lot of complaining.
+
+1044
+00:43:30,900 --> 00:43:31,880
+That's all normal.
+
+1045
+00:43:31,900 --> 00:43:36,553
+Because in ordinary times, how would
+you ever really get to know yourself?
+
+1046
+00:43:37,100 --> 00:43:40,680
+Only under pressure, only in pain, do you discover another self.
+
+1047
+00:43:40,700 --> 00:43:42,080
+Chen Ming: A philosopher!
+
+1048
+00:43:42,100 --> 00:43:45,080
+Ma Dong: Well said.
+Zhang Qing: As for our own impressions of you,
+
+1049
+00:43:45,100 --> 00:43:48,880
+we just saw that unusual side of you from the outside.
+
+1050
+00:43:48,900 --> 00:43:52,280
+Perhaps you know the self you used to be.
+
+1051
+00:43:52,300 --> 00:43:56,480
+I hope, through trading, you'll come to know yourself. Good.
+
+1052
+00:43:53,000 --> 00:43:56,000
+{\an8}[Know yourself through trading]
+
+1053
+00:43:56,500 --> 00:44:01,200
+I'd still like to ask how you all felt about today.
+
+1054
+00:44:05,100 --> 00:44:07,680
+Han Binwei: It really got my heart racing.
+
+1055
+00:44:07,700 --> 00:44:09,880
+It was quite a big challenge for me.
+
+1056
+00:44:09,900 --> 00:44:11,000
+Zhang Qing: OK.
+
+1057
+00:44:12,100 --> 00:44:14,341
+Zhao Fengnan, what did you think?
+
+1058
+00:44:15,300 --> 00:44:18,600
+Zhao Fengnan: I think today I sort of half turned things around.
+
+1059
+00:44:17,000 --> 00:44:20,000
+{\an8}[Half a turnaround?]
+
+1060
+00:44:19,700 --> 00:44:22,280
+When I came in this morning, I lost terribly.
+
+1061
+00:44:21,000 --> 00:44:26,000
+{\an8}[A poor start]
+
+1062
+00:44:22,300 --> 00:44:25,680
+So I got up and went to the bathroom
+
+1063
+00:44:25,700 --> 00:44:27,480
+to reset my mood.
+
+1064
+00:44:27,000 --> 00:44:30,000
+{\an8}[Resetting in time]
+
+1065
+00:44:27,500 --> 00:44:29,880
+Then when I came back, I adjusted my strategy,
+
+1066
+00:44:29,900 --> 00:44:32,880
+and I definitely did much better than in the morning.
+
+1067
+00:44:32,900 --> 00:44:34,788
+Hu Lan: So she did have a strategy.
+
+1068
+00:44:35,000 --> 00:44:38,000
+{\an8}[That's our Fengnan!]
+
+1069
+00:44:37,500 --> 00:44:40,880
+Zhang Qing: Today, when I gave out that
+surprise task, what were you doing?
+
+1070
+00:44:40,900 --> 00:44:41,965
+Chen Ming: On the phone.
+
+1071
+00:44:42,300 --> 00:44:44,080
+Zhang Qing: "That is, no more than 50 million."
+
+1072
+00:44:44,100 --> 00:44:46,200
+Zhao Fengnan: "Hello, I'd like to sell 016."
+
+1073
+00:44:49,900 --> 00:44:51,880
+I know you mean me being on the phone.
+
+1074
+00:44:51,000 --> 00:44:54,000
+{\an8}[On the phone?]
+
+1075
+00:44:51,900 --> 00:44:54,880
+Actually, I'd like to ask you something.
+
+1076
+00:44:54,900 --> 00:44:59,280
+If a trader is in the middle of a fairly important trade,
+
+1077
+00:44:59,300 --> 00:45:01,680
+and an important boss walks in at the same time,
+
+1078
+00:45:01,700 --> 00:45:04,680
+do you attend to the boss first,
+
+1079
+00:45:03,000 --> 00:45:08,000
+{\an8}[Answering a question with a question]
+
+1080
+00:45:04,700 --> 00:45:07,412
+or do you finish the trade in hand first?
+
+1081
+00:45:07,900 --> 00:45:09,400
+Chen Ming: Impressive.
+
+1082
+00:45:14,100 --> 00:45:15,529
+Chen Ming: She's stumped him.
+Chen Zhuoxuan: Nice one.
+
+1083
+00:45:16,100 --> 00:45:18,518
+Luan Ziqiao: Mr Zhang Qing, let me add something.
+
+1084
+00:45:19,900 --> 00:45:23,671
+As a trader, I often get urgent instructions like that too.
+
+1085
+00:45:24,100 --> 00:45:28,880
+You're comparing an urgent trade with receiving a boss.
+
+1086
+00:45:28,900 --> 00:45:31,880
+But what does Mr Zhang Qing walking in actually mean?
+
+1087
+00:45:31,900 --> 00:45:37,680
+I told you this morning when important information would be released.
+
+1088
+00:45:37,700 --> 00:45:39,880
+Ma Dong: He represents the biggest thing: a change in the market.
+
+1089
+00:45:39,900 --> 00:45:41,080
+Ren Jialun: Yes.
+
+1090
+00:45:41,100 --> 00:45:43,880
+Luan Ziqiao: If an immediate instruction from your trading supervisor
+
+1091
+00:45:43,900 --> 00:45:46,880
+still can't outweigh the job in your hands,
+
+1092
+00:45:46,900 --> 00:45:48,480
+Chen Ming: Beautiful.
+
+1093
+00:45:48,500 --> 00:45:51,480
+Luan Ziqiao: then have you really got your priorities straight?
+
+1094
+00:45:51,500 --> 00:45:53,480
+That's all I wanted to add.
+
+1095
+00:45:53,500 --> 00:45:54,880
+Li Hao: She actually has no comeback.
+
+1096
+00:45:54,900 --> 00:45:56,080
+Zhang Qing: Ziqiao's point is this.
+
+1097
+00:45:56,100 --> 00:45:59,480
+If you had some earth-shaking order to execute, you could ignore it.
+
+1098
+00:45:59,500 --> 00:46:03,480
+Second, we accept that you may be
+focused on something else and miss it.
+
+1099
+00:46:03,500 --> 00:46:05,880
+Zhang Qing: But then you must find out what's going on right away.
+Zhao Fengnan: Yes.
+
+1100
+00:46:05,900 --> 00:46:09,965
+Zhang Qing: Then catch up. And I don't
+believe you did that either, did you?
+
+1101
+00:46:13,300 --> 00:46:14,600
+Now...
+
+1102
+00:46:14,900 --> 00:46:18,400
+Junxin, are you normally a very careful person?
+
+1103
+00:46:15,000 --> 00:46:18,000
+{\an8}[The "war" moves on]
+
+1104
+00:46:20,300 --> 00:46:22,880
+Su Junxin: At work, I'd say yes.
+
+1105
+00:46:22,900 --> 00:46:27,880
+Zhang Qing: Because today you brought countless
+sticky notes and kept detailed records.
+
+1106
+00:46:27,000 --> 00:46:30,000
+{\an8}[He came prepared]
+
+1107
+00:46:27,900 --> 00:46:30,080
+Chen Zhuoxuan: But he didn't know his own position.
+
+1108
+00:46:30,100 --> 00:46:33,047
+Zhang Qing: And your very first trade, you entered wrong.
+
+1109
+00:46:31,000 --> 00:46:34,000
+{\an8}[A bad start]
+
+1110
+00:46:37,000 --> 00:46:39,500
+{\an8}[Hold it in...]
+
+1111
+00:46:39,100 --> 00:46:41,282
+Chen Ming: He laughed, then caught himself.
+
+1112
+00:46:39,500 --> 00:46:42,000
+{\an8}[Yes, that was me]
+
+1113
+00:46:42,500 --> 00:46:44,480
+Zhang Qing: You really surprised me with that contrast.
+
+1114
+00:46:43,000 --> 00:46:48,000
+{\an8}[Hemming and hawing]
+
+1115
+00:46:44,500 --> 00:46:45,480
+Su Junxin: Yes.
+
+1116
+00:46:45,500 --> 00:46:48,480
+My first trade... it was the very first one,
+
+1117
+00:46:48,500 --> 00:46:52,153
+and I hadn't quite figured it out yet, so I got it wrong.
+
+1118
+00:46:49,000 --> 00:46:52,000
+{\an8}[A rookie mistake]
+
+1119
+00:46:53,300 --> 00:46:56,400
+But wrong is wrong.
+
+1120
+00:46:57,000 --> 00:47:00,000
+{\an8}[At least his attitude is sincere]
+
+1121
+00:46:59,700 --> 00:47:03,800
+Zhang Qing: OK. Lin Yinggu, score your own performance today.
+
+1122
+00:47:05,300 --> 00:47:06,400
+Lin Yinggu: A score...
+
+1123
+00:47:08,500 --> 00:47:09,880
+I think it was all right.
+
+1124
+00:47:09,900 --> 00:47:14,600
+I felt I was working at my own pace throughout.
+
+1125
+00:47:11,000 --> 00:47:14,000
+{\an8}[Keeping his own way of working]
+
+1126
+00:47:14,900 --> 00:47:15,880
+Ren Jialun: Confident?
+
+1127
+00:47:15,900 --> 00:47:17,600
+Chen Zhuoxuan: Very confident.
+
+1128
+00:47:17,000 --> 00:47:21,000
+{\an8}[So what is your pace, exactly?]
+
+1129
+00:47:18,700 --> 00:47:21,400
+Zhang Qing: Why did you go out partway through?
+
+1130
+00:47:21,000 --> 00:47:24,500
+{\an8}[Called out on discipline again]
+
+1131
+00:47:24,500 --> 00:47:28,400
+Narrator: "The Shining One" will be right back.
+
+1132
+00:47:35,600 --> 00:47:39,980
+OGAWA, setting the industry's smart standards, welcomes you back.
+
+1133
+00:47:40,000 --> 00:47:45,380
+Specially presented by OGAWA, the massage master.
+
+1134
+00:47:45,400 --> 00:47:49,980
+Professionals all look it up! Sponsored
+by Qichacha, the business search app.
+
+1135
+00:47:50,000 --> 00:47:55,400
+Sponsored by Wynn Macau, showing Macau's
+charm through diverse experiences.
+
+1136
+00:48:15,100 --> 00:48:19,800
+Lin Yinggu: I felt I was working at my own pace throughout.
+
+1137
+00:48:17,000 --> 00:48:20,000
+{\an8}[Keeping his own way of working]
+
+1138
+00:48:20,100 --> 00:48:21,080
+Ren Jialun: Confident?
+
+1139
+00:48:21,100 --> 00:48:22,800
+Chen Zhuoxuan: Very confident.
+
+1140
+00:48:23,000 --> 00:48:27,000
+{\an8}[So what is your pace, exactly?]
+
+1141
+00:48:23,900 --> 00:48:26,800
+Zhang Qing: Why did you go out partway through?
+
+1142
+00:48:27,000 --> 00:48:30,000
+{\an8}[Called out on discipline again]
+
+1143
+00:48:27,100 --> 00:48:29,518
+Chen Ming: "Because I was hungry. My own pace!"
+
+1144
+00:48:30,700 --> 00:48:33,080
+Lin Yinggu: Because... at 8:30 I was already watching the market,
+
+1145
+00:48:31,000 --> 00:48:34,000
+{\an8}[A calm answer]
+
+1146
+00:48:33,100 --> 00:48:35,341
+and I felt yields were edging up.
+
+1147
+00:48:37,300 --> 00:48:39,480
+At the start, the rules said we couldn't go short.
+
+1148
+00:48:39,500 --> 00:48:44,212
+And if I can't go short, then under
+those conditions I had no way to trade.
+
+1149
+00:48:45,300 --> 00:48:46,680
+Chen Ming: You can't explain yourself!
+
+1150
+00:48:46,700 --> 00:48:49,280
+Lin Yinggu: Everyone was already on
+the phone, and it was getting tense.
+
+1151
+00:48:49,300 --> 00:48:50,680
+I was afraid I'd panic and trade too,
+
+1152
+00:48:50,700 --> 00:48:53,600
+so I went out to relax a bit.
+
+1153
+00:48:53,000 --> 00:48:56,000
+{\an8}[Relaxed]
+
+1154
+00:48:55,100 --> 00:48:57,341
+Chen Ming: What kind of explanation is that?
+
+1155
+00:48:57,900 --> 00:49:03,600
+Zhang Qing: Normally, a trader shouldn't
+leave the trading room around a major event.
+
+1156
+00:49:01,000 --> 00:49:04,000
+{\an8}[The rules]
+
+1157
+00:49:04,500 --> 00:49:09,080
+When you're holding a position, you should be watching it closely,
+
+1158
+00:49:05,000 --> 00:49:09,500
+{\an8}[Traders must not leave the trading room unless necessary]
+
+1159
+00:49:09,100 --> 00:49:12,480
+rather than saying, "I don't think this data matters,
+
+1160
+00:49:12,500 --> 00:49:14,400
+so I can just ignore it."
+
+1161
+00:49:14,900 --> 00:49:17,480
+Lin Yinggu: Yes, going out was definitely my fault.
+
+1162
+00:49:15,000 --> 00:49:19,500
+{\an8}[He owns up to his mistake]
+
+1163
+00:49:17,500 --> 00:49:22,000
+If something like this comes up again, I'll definitely do better.
+
+1164
+00:49:25,500 --> 00:49:28,680
+Zhang Qing: The bigger impression Lin Yinggu gives me is confidence.
+Ma Dong: True.
+
+1165
+00:49:28,700 --> 00:49:31,080
+You can't do this job without confidence.
+
+1166
+00:49:31,100 --> 00:49:35,480
+Zhang Qing: In the whole process of trading,
+discipline is extremely important.
+
+1167
+00:49:35,500 --> 00:49:40,600
+But what often ranks even higher is operational error.
+
+1168
+00:49:39,000 --> 00:49:43,500
+{\an8}[Watch out even more for operational errors]
+
+1169
+00:49:45,900 --> 00:49:47,729
+A question for Cai Shijie.
+
+1170
+00:49:50,700 --> 00:49:53,353
+You seem to have been out of it all day.
+
+1171
+00:49:56,300 --> 00:49:58,541
+Everything you entered was wrong.
+
+1172
+00:50:02,100 --> 00:50:04,200
+Chen Ming: Everything!
+
+1173
+00:50:08,300 --> 00:50:11,280
+Zhang Qing: That's why I insisted on giving you a questionnaire.
+
+1174
+00:50:11,300 --> 00:50:15,718
+When you look at a treasury futures quote, this is what it looks like.
+
+1175
+00:50:15,000 --> 00:50:21,500
+{\an8}[20 minutes ago: Mr Zhang Qing had Cai Shijie fill in a questionnaire on two-way quotes]
+
+1176
+00:50:16,100 --> 00:50:19,680
+Ziqiao, could you pass this to Cai Shijie?
+
+1177
+00:50:19,700 --> 00:50:23,080
+Tick your answer and give it back to Ziqiao, and he'll give it to me.
+
+1178
+00:50:23,100 --> 00:50:25,280
+Chen Ming: A questionnaire on two-way quotes.
+
+1179
+00:50:25,300 --> 00:50:28,247
+Hu Lan: You can tell at a glance he got it backwards.
+
+1180
+00:50:29,100 --> 00:50:32,929
+Zhang Qing: Why did I write .17 and
+.175 here? That's the closing price.
+
+1181
+00:50:33,700 --> 00:50:37,880
+And why did I ask him to tick one? As for 016, the cash bond,
+
+1182
+00:50:37,000 --> 00:50:41,500
+{\an8}[The aim: to test whether Cai Shijie understands how two-way quotes work]
+
+1183
+00:50:37,900 --> 00:50:40,080
+you'd been yelling at the broker all morning,
+
+1184
+00:50:40,100 --> 00:50:43,680
+and at 1 p.m. he was still helping you correct your mistakes.
+
+1185
+00:50:43,700 --> 00:50:46,480
+So I suspected you'd probably get this wrong too.
+
+1186
+00:50:45,000 --> 00:50:48,000
+{\an8}[The result: he still doesn't]
+
+1187
+00:50:46,500 --> 00:50:47,859
+And sure enough...
+
+1188
+00:50:48,700 --> 00:50:50,480
+Zhang Qing: Mr Jiqiang, could you take a look?
+Zhang Jiqiang: Yes.
+
+1189
+00:50:50,500 --> 00:50:51,680
+Zhang Qing: Be my witness.
+
+1190
+00:50:51,700 --> 00:50:54,200
+Zhang Jiqiang: Yes, he did.
+
+1191
+00:50:55,100 --> 00:50:59,400
+Cai Shijie: Yes, at the start I really was a bit confused.
+
+1192
+00:50:59,900 --> 00:51:03,080
+Zhang Qing: You were confused all morning, not "at the start".
+
+1193
+00:51:03,000 --> 00:51:06,000
+{\an8}[Trying to explain]
+
+1194
+00:51:03,100 --> 00:51:06,880
+Cai Shijie: For example, I'd see a price and think it was available,
+
+1195
+00:51:06,900 --> 00:51:10,800
+then I'd call, and they'd tell me it wasn't there.
+
+1196
+00:51:12,100 --> 00:51:13,080
+Luan Ziqiao: Well...
+
+1197
+00:51:13,100 --> 00:51:15,680
+It's not that you didn't get the price.
+
+1198
+00:51:15,700 --> 00:51:18,118
+You didn't get which side was which.
+
+1199
+00:51:19,700 --> 00:51:20,880
+Cai Shijie: OK.
+
+1200
+00:51:20,900 --> 00:51:22,800
+Chen Zhuoxuan: He still hasn't got it.
+
+1201
+00:51:26,500 --> 00:51:30,080
+Luan Ziqiao: Even now you still don't understand a two-way quote.
+
+1202
+00:51:30,100 --> 00:51:32,880
+Which side to look at when you're buying,
+
+1203
+00:51:32,900 --> 00:51:35,400
+and which side when you're selling.
+
+1204
+00:51:37,700 --> 00:51:41,600
+Cai Shijie: Yes, I just misread your question as well.
+
+1205
+00:51:42,300 --> 00:51:47,000
+Zhang Qing: And that confusion lasted
+from first thing this morning until now.
+
+1206
+00:51:49,300 --> 00:51:50,680
+I hope you've got it now,
+
+1207
+00:51:50,700 --> 00:51:53,280
+and that you've gained something on that front today.
+
+1208
+00:51:53,300 --> 00:51:54,600
+Cai Shijie: Yes.
+
+1209
+00:51:55,900 --> 00:52:02,680
+Zhang Qing: In trading, especially under high
+pressure, human nature shows itself very quickly.
+
+1210
+00:52:02,700 --> 00:52:07,080
+What you're not good at, where your problems lie...
+
+1211
+00:52:07,100 --> 00:52:13,480
+In a very short time, we can see right
+through to so much more about you.
+
+1212
+00:52:13,500 --> 00:52:19,153
+It's when you're carrying out a task under high
+pressure that every side of life comes out.
+
+1213
+00:52:20,300 --> 00:52:22,680
+Adding futures was, from the start,
+
+1214
+00:52:22,700 --> 00:52:28,080
+meant to take the difficulty from two
+or three stars straight up to five.
+
+1215
+00:52:23,000 --> 00:52:28,000
+{\an8}[Futures were added to raise the difficulty]
+
+1216
+00:52:28,100 --> 00:52:30,480
+Ma Dong: This Mr Zhang Qing is a bit of a heartthrob.
+
+1217
+00:52:30,500 --> 00:52:34,880
+Zhang Qing: Only under pressure can I judge you all better.
+
+1218
+00:52:34,900 --> 00:52:37,680
+Hu Lan: I want Mr Zhang Qing to join the mentors.
+
+1219
+00:52:37,700 --> 00:52:39,600
+Zhang Qing: Take Yimulan, for example.
+
+1220
+00:52:39,000 --> 00:52:42,000
+{\an8}[Called on by name]
+
+1221
+00:52:43,500 --> 00:52:45,080
+How did you feel today?
+
+1222
+00:52:45,100 --> 00:52:46,480
+Yimulan: Overall, my feeling is
+
+1223
+00:52:46,500 --> 00:52:49,080
+that in the morning I was pretty patient.
+
+1224
+00:52:49,100 --> 00:52:52,880
+But in the afternoon, when futures were added,
+
+1225
+00:52:51,000 --> 00:52:54,000
+{\an8}[Adding futures was the turning point]
+
+1226
+00:52:52,900 --> 00:52:57,000
+it made me realise my own judgement was really quite inaccurate.
+
+1227
+00:52:59,900 --> 00:53:03,680
+I don't know why, but in that environment I felt the money was mine,
+
+1228
+00:53:03,700 --> 00:53:08,200
+and I couldn't let it make a loss. I had to be responsible for it.
+
+1229
+00:53:10,900 --> 00:53:13,000
+Two big jumps wiped me out.
+
+1230
+00:53:14,900 --> 00:53:17,080
+Zhang Qing: This morning was particularly interesting.
+
+1231
+00:53:17,100 --> 00:53:20,635
+The price is the same. I buy, and then I sell it again.
+
+1232
+00:53:19,000 --> 00:53:22,000
+{\an8}[Yimulan bought and sold at the same price]
+
+1233
+00:53:21,500 --> 00:53:24,280
+I don't know what the point of that was,
+
+1234
+00:53:24,300 --> 00:53:28,012
+or whether you were just amusing yourself with the broker.
+
+1235
+00:53:27,000 --> 00:53:30,000
+{\an8}[Amusing yourself]
+
+1236
+00:53:28,500 --> 00:53:30,000
+Chen Ming: Amusing himself.
+
+1237
+00:53:31,700 --> 00:53:32,880
+Yimulan: I wasn't amusing myself,
+
+1238
+00:53:32,900 --> 00:53:34,680
+or disrespecting the competition.
+
+1239
+00:53:34,700 --> 00:53:38,680
+It's that 100 million had to become 300 million in turnover,
+
+1240
+00:53:37,000 --> 00:53:42,000
+{\an8}[The target was too high]
+
+1241
+00:53:38,700 --> 00:53:41,680
+and I felt I could sell 10 million,
+
+1242
+00:53:41,700 --> 00:53:47,200
+then buy 20 million, to meet the volume the task required.
+
+1243
+00:53:47,000 --> 00:53:55,000
+{\an8}[TIPS: Trading just to pad volume breaks the rules and may be improper interference in the market]
+
+1244
+00:53:49,900 --> 00:53:51,280
+Ma Dong: Faking the traffic numbers.
+
+1245
+00:53:51,300 --> 00:53:52,280
+Li Hao: Yes.
+
+1246
+00:53:52,300 --> 00:53:55,880
+Chen Zhuoxuan: It's just like when he used that translation software.
+
+1247
+00:53:55,900 --> 00:53:57,280
+Chen Ming: Same trick, different task.
+
+1248
+00:53:57,300 --> 00:53:58,200
+Chen Zhuoxuan: Yes.
+
+1249
+00:54:00,300 --> 00:54:02,680
+Yimulan: So actually, it was out of respect for the task,
+
+1250
+00:54:01,000 --> 00:54:06,000
+{\an8}[Explaining his good intentions]
+
+1251
+00:54:02,700 --> 00:54:06,080
+and because I wanted to meet that target,
+
+1252
+00:54:06,100 --> 00:54:08,800
+that I did it that way.
+
+1253
+00:54:09,700 --> 00:54:17,280
+I wasn't toying with the broker or any of
+the teachers, or doing anything negative.
+
+1254
+00:54:17,300 --> 00:54:19,080
+I believe I'm not that kind of person.
+
+1255
+00:54:19,100 --> 00:54:20,080
+I also believe...
+
+1256
+00:54:20,100 --> 00:54:22,000
+Zhang Jiqiang: Listen for the main point.
+
+1257
+00:54:24,500 --> 00:54:26,880
+The main point of what Mr Zhang Qing said isn't there.
+
+1258
+00:54:26,900 --> 00:54:29,600
+So stop trying to defend that.
+
+1259
+00:54:27,000 --> 00:54:30,000
+{\an8}[The test isn't about volume, but how you trade]
+
+1260
+00:54:30,000 --> 00:54:33,500
+{\an8}[He realises where he went wrong]
+
+1261
+00:54:33,100 --> 00:54:35,680
+Chen Ming: Defending himself like that is really instinctive.
+
+1262
+00:54:35,700 --> 00:54:37,480
+Hu Lan: He got stuck on "amusing yourself".
+
+1263
+00:54:37,500 --> 00:54:40,680
+Hu Lan: He didn't mean to.
+Chen Ming: But of course that wasn't the point being made.
+
+1264
+00:54:40,700 --> 00:54:43,880
+Yimulan: I do think I did some things wrong,
+
+1265
+00:54:43,000 --> 00:54:46,000
+{\an8}[Trying to put himself right and take the mentors' advice]
+
+1266
+00:54:43,900 --> 00:54:46,080
+and I hope Mr Zhang Qing can understand and forgive me.
+
+1267
+00:54:46,100 --> 00:54:47,280
+Thank you, sir.
+
+1268
+00:54:47,300 --> 00:54:48,200
+Zhang Qing: OK.
+
+1269
+00:54:49,900 --> 00:54:52,280
+Luan Ziqiao: I'd like to ask everyone something for Mr Zhang Qing.
+
+1270
+00:54:52,300 --> 00:54:59,800
+Who do you think was the one creating noise, or stirring up emotions?
+
+1271
+00:54:53,000 --> 00:54:56,000
+{\an8}[The mood suddenly shifts]
+
+1272
+00:54:59,000 --> 00:55:03,500
+{\an8}[Who is the "noise maker"?]
+
+1273
+00:55:03,100 --> 00:55:07,282
+Li Hao: With this many people shut in
+one room, someone does set the mood.
+
+1274
+00:55:13,900 --> 00:55:14,729
+Zhang Qing: Xie Zhen.
+
+1275
+00:55:15,900 --> 00:55:19,880
+Xie Zhen, comparing the energy you spent
+trading this afternoon with this morning,
+
+1276
+00:55:19,900 --> 00:55:22,000
+what would the ratio be?
+
+1277
+00:55:22,300 --> 00:55:24,080
+Xie Zhen: Speaking just for myself,
+
+1278
+00:55:24,100 --> 00:55:28,080
+after that new task came out, I adjusted fairly quickly.
+
+1279
+00:55:28,100 --> 00:55:32,480
+I realised very soon that this thing was too risky,
+
+1280
+00:55:31,000 --> 00:55:34,000
+{\an8}[Explaining her trading approach]
+
+1281
+00:55:32,500 --> 00:55:40,200
+so unlike the others, I didn't keep watching the futures so tensely.
+
+1282
+00:55:40,700 --> 00:55:41,880
+Zhang Qing: OK.
+
+1283
+00:55:41,900 --> 00:55:46,400
+You had one of the lowest trading volumes of all the contestants,
+
+1284
+00:55:45,000 --> 00:55:49,500
+{\an8}[Trading volume on the low side]
+
+1285
+00:55:48,100 --> 00:55:51,988
+so your energy would've held up most easily in the afternoon.
+
+1286
+00:55:53,500 --> 00:55:56,680
+There was one very striking thing about you throughout.
+
+1287
+00:55:56,700 --> 00:56:00,800
+You traded very little, but you talked an awful lot.
+
+1288
+00:56:04,500 --> 00:56:08,200
+And whenever anyone spoke, you'd nearly always respond.
+
+1289
+00:56:10,300 --> 00:56:12,680
+Chen Ming: To her, it was a chat room.
+
+1290
+00:56:12,700 --> 00:56:15,880
+Zhang Qing: Which shows that in real life,
+
+1291
+00:56:15,900 --> 00:56:18,880
+you're probably someone who can't stop talking.
+
+1292
+00:56:17,000 --> 00:56:20,000
+{\an8}[Straight to the point]
+
+1293
+00:56:18,900 --> 00:56:20,024
+Xie Zhen: But I think...
+
+1294
+00:56:21,300 --> 00:56:28,080
+maybe how I usually am gives teachers and everyone a fixed impression
+
+1295
+00:56:27,000 --> 00:56:30,000
+{\an8}[That's just my "label"]
+
+1296
+00:56:28,100 --> 00:56:29,880
+that I'm quite an outgoing person.
+
+1297
+00:56:29,900 --> 00:56:34,480
+But I think when it comes to investing,
+I'm actually quite a steady person.
+
+1298
+00:56:34,500 --> 00:56:38,280
+I may have been a bit uncomfortable with bond trading as a whole,
+
+1299
+00:56:37,000 --> 00:56:41,500
+{\an8}[Still learning to trade bonds]
+
+1300
+00:56:38,300 --> 00:56:39,680
+so my volume was fairly small.
+
+1301
+00:56:39,700 --> 00:56:47,280
+It's not because I was chatting to people instead of thinking.
+
+1302
+00:56:47,300 --> 00:56:49,680
+Chen Ming: All these explanations cost her points.
+
+1303
+00:56:49,700 --> 00:56:54,412
+Zhang Qing: The impression Xie Zhen gives me
+is: are you always this lively in a group?
+
+1304
+00:56:55,100 --> 00:56:58,000
+Xie Zhen: Yes, but I think you may have been a bit...
+
+1305
+00:56:58,300 --> 00:57:03,200
+Maybe other teachers or outside voices have...
+
+1306
+00:57:06,500 --> 00:57:07,880
+Zhang Jiqiang: We haven't discussed it.
+
+1307
+00:57:07,900 --> 00:57:08,880
+Xie Zhen: Then I also...
+
+1308
+00:57:08,900 --> 00:57:10,880
+Luan Ziqiao: I need to add something here too.
+
+1309
+00:57:10,900 --> 00:57:14,480
+Mr Zhang Qing and I only met you all these past two days,
+
+1310
+00:57:14,500 --> 00:57:16,480
+so we probably see you from a neutral angle.
+
+1311
+00:57:16,500 --> 00:57:20,000
+And you just happened to be next to Han Binwei.
+
+1312
+00:57:22,100 --> 00:57:27,200
+Zhang Qing: A lot of the time, people
+find excuses for the mistakes they make.
+
+1313
+00:57:30,700 --> 00:57:34,600
+Instinctively, nobody wants to admit they're wrong.
+
+1314
+00:57:35,900 --> 00:57:40,680
+It's like our memories. We always keep the good ones,
+
+1315
+00:57:40,700 --> 00:57:44,600
+and the really painful ones, we selectively forget.
+
+1316
+00:57:46,100 --> 00:57:51,480
+But a great trader can face their instincts and change them.
+
+1317
+00:57:51,500 --> 00:57:57,880
+Think about it: if you make a mistake and brush it off with an excuse,
+
+1318
+00:57:57,900 --> 00:58:01,553
+will you still go back and seriously reflect on yourself?
+
+1319
+00:58:03,300 --> 00:58:05,280
+It's just like our review today.
+
+1320
+00:58:05,300 --> 00:58:08,280
+Whether the result is good or bad, we have to face it,
+
+1321
+00:58:08,300 --> 00:58:10,680
+and ask ourselves whether there was a better choice.
+
+1322
+00:58:10,700 --> 00:58:13,880
+Ma Dong: What Mr Zhang Qing means is
+that this is a trader's cardinal sin.
+
+1323
+00:58:11,000 --> 00:58:15,500
+{\an8}[A profound lesson]
+
+1324
+00:58:13,900 --> 00:58:14,880
+Chen Ming: Making excuses.
+
+1325
+00:58:14,900 --> 00:58:15,880
+Chen Zhuoxuan: Yes.
+
+1326
+00:58:15,900 --> 00:58:20,200
+Zhang Qing: In a moment I'll announce today's results.
+
+1327
+00:58:25,700 --> 00:58:27,880
+If you think you're in the middle, raise your hand first.
+
+1328
+00:58:27,900 --> 00:58:29,800
+We'd just like to see.
+
+1329
+00:58:30,500 --> 00:58:37,500
+{\an8}[P&L ranking 3, half an hour before the end: 1 Shen / 2 Yinggu / 3 Cai / 4 Zhao / 5 Su / 6 Xie / 7 Han / 8 Zijian / 9 Yimulan]
+
+1330
+00:58:43,900 --> 00:58:46,494
+Zhang Qing: Xiao Su, your hand went up rather fast.
+
+1331
+00:58:47,900 --> 00:58:49,480
+What a coincidence.
+
+1332
+00:58:49,500 --> 00:58:54,000
+He came fifth. Right in the middle.
+
+1333
+00:58:51,000 --> 00:58:55,500
+{\an8}[Su Junxin: final ranking, fifth]
+
+1334
+00:58:55,100 --> 00:58:57,280
+Now let me announce today's
+
+1335
+00:58:57,300 --> 00:58:58,365
+fourth place.
+
+1336
+00:59:03,700 --> 00:59:05,647
+In fourth place, Cai Shijie.
+
+1337
+00:59:07,900 --> 00:59:11,600
+Although Shijie seemed terribly adrift all day...
+
+1338
+00:59:12,500 --> 00:59:13,680
+Cai Shijie: Yes.
+
+1339
+00:59:13,700 --> 00:59:18,000
+Zhang Qing: ...drifting like that also
+meant you'd never make a big mistake.
+
+1340
+00:59:20,300 --> 00:59:26,000
+In sixth, someone who was relatively cautious: Number 4, Han Binwei.
+
+1341
+00:59:26,500 --> 00:59:29,000
+{\an8}[Han Binwei: final ranking, sixth]
+
+1342
+00:59:29,500 --> 00:59:30,880
+Han Binwei: I'm not last?
+
+1343
+00:59:30,900 --> 00:59:33,400
+Zhang Qing: In third place, Zhao Fengnan.
+
+1344
+00:59:33,000 --> 00:59:35,500
+{\an8}[Zhao Fengnan: final ranking, third]
+
+1345
+00:59:34,100 --> 00:59:35,341
+Chen Ming: Fengnan's third!
+
+1346
+00:59:35,500 --> 00:59:38,000
+{\an8}[Still not her name]
+
+1347
+00:59:37,700 --> 00:59:39,824
+Zhang Qing: Now I'll announce second place.
+
+1348
+00:59:45,900 --> 00:59:47,259
+In second place...
+
+1349
+00:59:52,300 --> 00:59:53,247
+Lin Yinggu.
+
+1350
+00:59:53,000 --> 00:59:56,000
+{\an8}[Lin Yinggu: final ranking, second]
+
+1351
+00:59:55,300 --> 00:59:56,800
+Hu Lan: We guessed right.
+
+1352
+00:59:59,700 --> 01:00:02,412
+Zhang Qing: Although you slipped out partway through,
+
+1353
+01:00:01,000 --> 01:00:04,000
+{\an8}[The breakfast eater, right here]
+
+1354
+01:00:02,700 --> 01:00:07,600
+overall you were still very confident today,
+and your trading was very steady.
+
+1355
+01:00:05,000 --> 01:00:08,000
+{\an8}[High praise]
+
+1356
+01:00:08,300 --> 01:00:13,680
+But in future, do take more care around important data releases.
+
+1357
+01:00:13,700 --> 01:00:17,000
+Get up a bit earlier and have your breakfast early.
+
+1358
+01:00:15,000 --> 01:00:18,000
+{\an8}[A breakfast to remember for life]
+
+1359
+01:00:17,900 --> 01:00:21,080
+As for first place, I think everyone knows by now?
+
+1360
+01:00:21,100 --> 01:00:22,280
+Chen Zhuoxuan: Shen Zihao.
+
+1361
+01:00:22,300 --> 01:00:23,880
+Chen Ming: Did we guess right?
+
+1362
+01:00:23,900 --> 01:00:25,480
+Zhang Qing: In first place...
+
+1363
+01:00:25,000 --> 01:00:28,000
+{\an8}[Shen Zihao: final ranking, first]
+
+1364
+01:00:25,500 --> 01:00:26,447
+Shen Zihao.
+
+1365
+01:00:29,000 --> 01:00:32,000
+{\an8}[The investment group guessed right: 10 Shining Coins this episode]
+
+1366
+01:00:30,100 --> 01:00:31,680
+Li Hao: Correct!
+
+1367
+01:00:31,700 --> 01:00:32,647
+Ma Dong: Impressive.
+
+1368
+01:00:33,100 --> 01:00:37,680
+Zhang Qing: Today Shen Zihao showed himself to be a deep thinker.
+
+1369
+01:00:37,700 --> 01:00:41,280
+Although at one point you were very unsteady.
+
+1370
+01:00:41,300 --> 01:00:43,080
+Shen Zihao: Yes, I was too hasty at first, because
+
+1371
+01:00:43,100 --> 01:00:46,880
+after I bought, I saw how hugely it was moving.
+
+1372
+01:00:46,900 --> 01:00:49,280
+So for a while I was a little nervous.
+
+1373
+01:00:49,300 --> 01:00:53,400
+It felt as if everything I'd made was swallowed up in one go.
+
+1374
+01:00:54,500 --> 01:00:57,212
+Luan Ziqiao: I think it may not have been just nerves.
+
+1375
+01:00:57,000 --> 01:01:00,000
+{\an8}[There's another reason]
+
+1376
+01:00:58,100 --> 01:01:00,459
+Did this task really matter to you?
+
+1377
+01:01:06,100 --> 01:01:08,080
+Shen Zihao: I think, actually...
+
+1378
+01:01:08,100 --> 01:01:12,080
+I feel like nothing in the whole
+programme has really let me use my maths.
+
+1379
+01:01:12,100 --> 01:01:16,880
+So after the earlier projects, I was hoping
+
+1380
+01:01:16,900 --> 01:01:20,080
+that this trading task might have a lot to do with maths,
+
+1381
+01:01:17,000 --> 01:01:21,500
+{\an8}[Longing to prove himself through maths]
+
+1382
+01:01:20,100 --> 01:01:22,576
+and I could finally use my strengths.
+
+1383
+01:01:27,000 --> 01:01:33,500
+{\an8}[Never giving up a single chance to shine]
+
+1384
+01:01:27,700 --> 01:01:29,480
+I felt I still needed to prove
+
+1385
+01:01:29,500 --> 01:01:35,880
+that I can do finance, not just maths.
+
+1386
+01:01:35,900 --> 01:01:39,280
+Liang Wenxi: Fund No. 3 is worth 60 Shining Coins.
+
+1387
+01:01:37,000 --> 01:01:42,000
+{\an8}[FLASHBACK: Quadrant assessment. He stood out for his brilliant gift for maths]
+
+1388
+01:01:39,300 --> 01:01:42,280
+Shen Zihao: All in!
+
+1389
+01:01:42,300 --> 01:01:44,280
+Zhang Jiqiang: Maths people really are different.
+
+1390
+01:01:43,000 --> 01:01:48,000
+{\an8}[His first meeting minutes: careless, with many errors]
+
+1391
+01:01:44,300 --> 01:01:46,680
+Yu Wanting: Shen Zihao's meeting minutes...
+
+1392
+01:01:46,700 --> 01:01:50,080
+Qin Qin: There are a lot of mistakes here.
+
+1393
+01:01:50,100 --> 01:01:53,480
+Shen Zihao: Today I'm going to talk to you about the funeral industry.
+
+1394
+01:01:51,000 --> 01:01:58,000
+{\an8}[His first industry research: a good topic, but not enough depth]
+
+1395
+01:01:53,500 --> 01:01:58,280
+Yu Wanting: This is where the real value and
+opportunity is. Explain what that opportunity is.
+
+1396
+01:01:58,000 --> 01:02:13,500
+{\an8}[His first asset allocation: a poorly worded pitch]
+
+1397
+01:01:58,300 --> 01:02:01,880
+Shen Zihao: When we choose a stock, or choose the moment to go in,
+
+1398
+01:02:01,900 --> 01:02:04,480
+we still need to make a macro-level judgement.
+
+1399
+01:02:04,500 --> 01:02:06,080
+Zhang Jiqiang: It's awkward, you know?
+
+1400
+01:02:06,100 --> 01:02:07,480
+Shen Zihao: Is it?
+
+1401
+01:02:07,500 --> 01:02:09,280
+Zhang Jiqiang: Beginners can't understand it,
+
+1402
+01:02:09,300 --> 01:02:13,200
+and professionals find it too basic.
+
+1403
+01:02:14,700 --> 01:02:19,800
+Zhang Qing: "Today Shen Zihao showed himself to be a deep thinker."
+
+1404
+01:02:15,000 --> 01:02:28,000
+{\an8}[His first simulated trading: playing to his strengths, a perfect comeback]
+
+1405
+01:02:21,900 --> 01:02:23,880
+Shen Zihao: "I felt I still needed to prove
+
+1406
+01:02:23,900 --> 01:02:29,600
+that I can do finance, not just maths."
+
+1407
+01:02:31,700 --> 01:02:33,176
+OK, sell everything.
+
+1408
+01:02:35,700 --> 01:02:38,480
+Chen Zhuoxuan: He finally got a chance to show what he can do.
+
+1409
+01:02:38,500 --> 01:02:40,480
+Li Hao: Chances like that are pretty rare.
+
+1410
+01:02:40,500 --> 01:02:42,080
+Zhang Jiqiang: Zihao was very focused today.
+
+1411
+01:02:42,100 --> 01:02:45,480
+When I looked for him this afternoon, his face had gone green.
+
+1412
+01:02:45,500 --> 01:02:49,280
+He was obviously completely focused on this all afternoon.
+
+1413
+01:02:49,300 --> 01:02:51,280
+Zhang Qing: I still hope you'll be calmer in future.
+
+1414
+01:02:51,300 --> 01:02:54,800
+This afternoon's excitement exposed another you.
+
+1415
+01:02:56,300 --> 01:03:00,424
+As soon as you meet a challenge, your first reaction is to panic.
+
+1416
+01:02:57,000 --> 01:03:00,000
+{\an8}[Spotting a hidden problem]
+
+1417
+01:03:01,100 --> 01:03:03,680
+You complained the whole time, and lots of people joined in.
+
+1418
+01:03:03,700 --> 01:03:05,680
+Chen Zhuoxuan: "There's something wrong with these futures."
+
+1419
+01:03:05,700 --> 01:03:09,480
+Zhang Qing: So much so that later I
+wondered whether, by complaining like that,
+
+1420
+01:03:09,500 --> 01:03:12,480
+you were stirring everyone up so they couldn't focus on trading,
+
+1421
+01:03:12,500 --> 01:03:14,680
+while you hid here and focused on trading yourself.
+
+1422
+01:03:14,700 --> 01:03:16,680
+Chen Ming: That's a strategy too!
+
+1423
+01:03:16,700 --> 01:03:20,118
+Zhang Qing: But then I thought, your EQ probably isn't that high.
+
+1424
+01:03:21,700 --> 01:03:22,680
+Chen Zhuoxuan: That's so harsh!
+
+1425
+01:03:22,700 --> 01:03:25,529
+He's cornered the market in savage remarks!
+
+1426
+01:03:27,100 --> 01:03:28,518
+Xie Zhen: Sir, I'd like to...
+
+1427
+01:03:29,000 --> 01:03:32,000
+{\an8}[She suddenly speaks up]
+
+1428
+01:03:29,900 --> 01:03:32,600
+Sir, may I ask a question?
+
+1429
+01:03:34,100 --> 01:03:37,480
+Is our ranking based on our final results,
+
+1430
+01:03:37,500 --> 01:03:39,800
+or are there other considerations?
+
+1431
+01:03:42,700 --> 01:03:47,080
+Because I heard you criticise our first place for such a long time,
+
+1432
+01:03:47,100 --> 01:03:52,400
+and if he has that many faults, I don't understand why he's first.
+
+1433
+01:03:54,900 --> 01:03:56,280
+Zhang Qing: It's based on actual profit and loss.
+
+1434
+01:03:56,300 --> 01:03:58,880
+Xie Zhen: But I remember my profit and loss should be...
+
+1435
+01:03:58,900 --> 01:04:00,400
+Luan Ziqiao: Let me ask you this.
+
+1436
+01:04:01,500 --> 01:04:05,200
+Xie Zhen: OK.
+Luan Ziqiao: Do you think you made money on futures?
+
+1437
+01:04:05,900 --> 01:04:07,600
+Xie Zhen: I think I did.
+
+1438
+01:04:08,500 --> 01:04:09,918
+Luan Ziqiao: But you lost money.
+
+1439
+01:04:14,100 --> 01:04:16,680
+Xie Zhen: But in the ranking at the very end,
+
+1440
+01:04:16,700 --> 01:04:21,280
+I remember the person after me was actually in the red.
+
+1441
+01:04:17,000 --> 01:04:26,000
+{\an8}[P&L ranking 3, half an hour before the end: 6 Xie Zhen +13,344 yuan / 7 Han Binwei -12,324 yuan]
+
+1442
+01:04:21,300 --> 01:04:24,880
+For the final gap to be that big...
+
+1443
+01:04:24,900 --> 01:04:26,480
+I'm just a bit puzzled.
+
+1444
+01:04:26,500 --> 01:04:29,480
+Luan Ziqiao: Did you trade futures in the last half hour?
+
+1445
+01:04:29,500 --> 01:04:31,080
+Xie Zhen: Not in the last half hour, no.
+
+1446
+01:04:31,100 --> 01:04:37,200
+Luan Ziqiao: In the last half hour, a lot of
+people traded futures and made big profits.
+
+1447
+01:04:35,000 --> 01:04:38,000
+{\an8}[The last half hour shuffled everything]
+
+1448
+01:04:39,700 --> 01:04:42,518
+Zhang Qing: OK. Let me announce seventh place first.
+
+1449
+01:04:46,700 --> 01:04:48,706
+In seventh place, Lin Zijian.
+
+1450
+01:04:47,000 --> 01:04:50,000
+{\an8}[Lin Zijian: final ranking, seventh]
+
+1451
+01:04:50,000 --> 01:04:54,000
+{\an8}[Round 3: Yimulan ninth, Xie Zhen sixth]
+
+1452
+01:04:51,100 --> 01:04:54,480
+OK, there are two people left to announce.
+
+1453
+01:04:54,500 --> 01:04:57,000
+Today's last place is...
+
+1454
+01:05:02,900 --> 01:05:03,671
+Yimulan.
+
+1455
+01:05:03,000 --> 01:05:07,000
+{\an8}[Yimulan: final ranking, ninth]
+
+1456
+01:05:05,100 --> 01:05:06,800
+Chen Zhuoxuan: He fell apart.
+
+1457
+01:05:09,500 --> 01:05:11,880
+Zhang Qing: Yimulan did all right in the morning.
+
+1458
+01:05:11,900 --> 01:05:15,880
+But in the afternoon you were clearly very agitated,
+
+1459
+01:05:15,900 --> 01:05:18,259
+and you didn't settle down in time.
+
+1460
+01:05:19,700 --> 01:05:23,680
+Yimulan and Shen Zihao were actually both very worked up.
+
+1461
+01:05:23,700 --> 01:05:27,600
+But in the end, you two were poles apart. Complete opposites.
+
+1462
+01:05:30,500 --> 01:05:32,280
+That's a lot like trading too.
+
+1463
+01:05:32,300 --> 01:05:40,080
+In the world of trading, people who lose
+big are often very confident people
+
+1464
+01:05:40,100 --> 01:05:41,871
+with very strong desires.
+
+1465
+01:05:44,700 --> 01:05:50,880
+It's about whether, under pressure, you can adjust yourself in time.
+
+1466
+01:05:50,900 --> 01:05:52,880
+If you can, you may be today's number one.
+
+1467
+01:05:52,900 --> 01:05:55,480
+If you can't, you may come last.
+
+1468
+01:05:55,500 --> 01:06:00,447
+The ones at the very top are people with
+strong desires and lots of confidence.
+
+1469
+01:06:03,100 --> 01:06:06,880
+And the ones at the very bottom,
+who lose the worst, are the same type.
+
+1470
+01:06:06,900 --> 01:06:12,400
+Desire is the road to success, and it's
+also what opens the gates of hell.
+
+1471
+01:06:13,900 --> 01:06:16,800
+Chen Zhuoxuan: This teacher is so philosophical.
+
+1472
+01:06:19,700 --> 01:06:22,471
+Zhang Qing: Which gives us our eighth place: Xie Zhen.
+
+1473
+01:06:21,000 --> 01:06:25,000
+{\an8}[Xie Zhen: final ranking, eighth]
+
+1474
+01:06:24,100 --> 01:06:28,080
+If you have doubts, we can go through it with you in detail later.
+
+1475
+01:06:28,100 --> 01:06:30,880
+Xie Zhen: No, sir, I think you've really misunderstood me.
+
+1476
+01:06:30,900 --> 01:06:32,680
+Hu Lan: She keeps adding more!
+
+1477
+01:06:32,700 --> 01:06:36,880
+Xie Zhen: I thought the ranking that afternoon was fairly accurate,
+
+1478
+01:06:36,900 --> 01:06:40,080
+because the gap back then was so big.
+
+1479
+01:06:40,100 --> 01:06:43,280
+It could swing from negative to positive, by a lot.
+
+1480
+01:06:43,300 --> 01:06:45,680
+That's why I didn't understand.
+
+1481
+01:06:45,700 --> 01:06:49,680
+Zhang Qing: For a trader, this ranking is
+a lifeline. It's the most important thing.
+
+1482
+01:06:49,700 --> 01:06:54,680
+But for us today, it's only here to help you get to know yourselves.
+
+1483
+01:06:54,700 --> 01:06:57,235
+Like Xie Zhen and Han Binwei just now.
+
+1484
+01:06:58,500 --> 01:07:02,480
+I noticed that with you two sitting together, the contrast was huge.
+
+1485
+01:07:02,500 --> 01:07:06,000
+And Xie Zhen, you really did chime in an awful lot.
+
+1486
+01:07:03,000 --> 01:07:08,000
+{\an8}[Pointing out that Xie Zhen chimes in too much]
+
+1487
+01:07:13,300 --> 01:07:18,080
+Xie Zhen: No. I think it's just that
+people react differently under pressure.
+
+1488
+01:07:18,100 --> 01:07:22,680
+Zhang Jiqiang: There's no good or bad here.
+Please don't think of it that way.
+
+1489
+01:07:22,700 --> 01:07:25,176
+Different people suit different jobs.
+
+1490
+01:07:25,500 --> 01:07:27,680
+In another setting, this would be your strength,
+
+1491
+01:07:27,700 --> 01:07:29,280
+and theirs might become a weakness.
+
+1492
+01:07:29,300 --> 01:07:34,480
+Zhang Qing: Say today wasn't a day of simulated bond trading,
+
+1493
+01:07:34,500 --> 01:07:38,080
+but a day of bond sales. You'd be the star right away.
+
+1494
+01:07:38,100 --> 01:07:41,812
+If I were voting for my top three, I'd vote for you first.
+
+1495
+01:07:43,500 --> 01:07:46,080
+Harmony in diversity, right?
+
+1496
+01:07:46,100 --> 01:07:47,680
+The world should encourage diversity.
+
+1497
+01:07:47,700 --> 01:07:51,880
+If everyone had more choices, and the world were a bit more diverse,
+
+1498
+01:07:51,900 --> 01:07:53,680
+there'd be a bit less of the rat race,
+
+1499
+01:07:53,700 --> 01:07:55,080
+and life would be a bit easier, right?
+
+1500
+01:07:55,100 --> 01:07:57,280
+Chen Zhuoxuan: So profound.
+
+1501
+01:07:57,300 --> 01:08:04,600
+Zhang Qing: Trading lets you see
+yourself clearly in a very short time.
+
+1502
+01:08:05,500 --> 01:08:08,680
+Being a trader is a high-risk profession.
+
+1503
+01:08:08,700 --> 01:08:10,680
+Nobody thinks they'll be the one to get it wrong.
+
+1504
+01:08:10,700 --> 01:08:13,680
+Everyone thinks they're probably the one who's right.
+
+1505
+01:08:13,700 --> 01:08:20,080
+We habitually overrate ourselves and underrate the other side.
+
+1506
+01:08:20,100 --> 01:08:22,280
+Mostly, we overestimate ourselves.
+
+1507
+01:08:22,300 --> 01:08:26,080
+So as the pressure gradually climbs,
+
+1508
+01:08:26,100 --> 01:08:29,000
+what state are you in?
+
+1509
+01:08:32,500 --> 01:08:35,600
+In what state are you still in control?
+
+1510
+01:08:38,900 --> 01:08:41,480
+At what level of pressure do you start to lose control,
+
+1511
+01:08:41,500 --> 01:08:43,080
+but can still pull yourself back?
+
+1512
+01:08:43,100 --> 01:08:46,459
+And how much pressure does it take before you can't?
+
+1513
+01:08:49,700 --> 01:08:53,880
+I hope that through this afternoon's trading,
+
+1514
+01:08:53,900 --> 01:08:57,000
+you've come to know yourselves more clearly.
+
+1515
+01:09:02,500 --> 01:09:03,480
+Ma Dong: So cool.
+
+1516
+01:09:03,500 --> 01:09:04,680
+Chen Zhuoxuan: Mr Zhang Qing is so handsome.
+
+1517
+01:09:04,700 --> 01:09:07,480
+Ma Dong: This may be the real truth and essence of finance.
+
+1518
+01:09:07,500 --> 01:09:08,480
+Hu Lan: Yes.
+
+1519
+01:09:08,500 --> 01:09:12,680
+Ma Dong: Once it comes back down to
+the numbers, all those descriptions
+
+1520
+01:09:12,700 --> 01:09:15,235
+and words of comfort are just bubbles.
+
+1521
+01:09:16,700 --> 01:09:18,880
+Zhang Qing: OK, that's all for today.
+Zhang Jiqiang: All right.
+
+1522
+01:09:18,900 --> 01:09:19,880
+Zhang Qing: Thank you for your time.
+
+1523
+01:09:19,900 --> 01:09:21,318
+Thank you, mentors.
+
+1524
+01:09:20,000 --> 01:09:24,500
+{\an8}[FINAL RANKING: 1 Shen / 2 Yinggu / 3 Zhao / 4 Cai / 5 Su / 6 Han / 7 Zijian / 8 Xie / 9 Yimulan]
+
+1525
+01:09:33,500 --> 01:09:36,600
+Luo Fei: I'll go and check on Yimulan.
+
+1526
+01:09:44,700 --> 01:09:45,680
+Yimulan: It really was my fault too.
+
+1527
+01:09:45,700 --> 01:09:50,480
+But now I'm starting to doubt myself. Maybe morally, I really...
+
+1528
+01:09:50,500 --> 01:09:51,280
+Luo Fei: Don't doubt yourself.
+
+1529
+01:09:51,300 --> 01:09:55,080
+A lot of people don't know you,
+so from the outside it can look that way.
+
+1530
+01:09:55,100 --> 01:09:57,080
+You'll meet more misunderstandings like this in life.
+
+1531
+01:09:57,100 --> 01:10:00,880
+You just need some training, and time for people to get to know you.
+
+1532
+01:10:00,900 --> 01:10:05,080
+I don't think it has anything to do
+with your personality or your morals.
+
+1533
+01:10:05,100 --> 01:10:07,880
+We should look at both sides of it, that's all.
+
+1534
+01:10:07,900 --> 01:10:11,480
+The whole way through, I noticed you were always taking notes.
+
+1535
+01:10:11,500 --> 01:10:15,080
+Anything you found useful, you wrote down.
+
+1536
+01:10:15,100 --> 01:10:19,080
+Even later, when you couldn't quite control your emotions,
+
+1537
+01:10:19,100 --> 01:10:21,880
+once that moment passed, you started taking notes again.
+
+1538
+01:10:21,900 --> 01:10:23,788
+I think that's really good.
+
+1539
+01:10:25,500 --> 01:10:27,153
+Come on, let's pack up.
+
+1540
+01:10:27,000 --> 01:10:32,000
+{\an8}[Learn to reflect and make peace with yourself. On this "battlefield", we'll all wear armour in the end]
+
+1541
+01:10:33,100 --> 01:10:35,280
+Chen Ming: Looking at Yimulan, I feel...
+
+1542
+01:10:35,300 --> 01:10:37,680
+He certainly doesn't have any kind of moral flaw.
+
+1543
+01:10:37,700 --> 01:10:39,080
+It's nothing as serious as that.
+
+1544
+01:10:39,100 --> 01:10:41,880
+But he always leaves me with a sense of timidity.
+
+1545
+01:10:41,900 --> 01:10:45,480
+Whenever it's a choice between a step forward and a step back,
+
+1546
+01:10:45,500 --> 01:10:47,680
+his instinct is to step back.
+
+1547
+01:10:47,700 --> 01:10:52,280
+When pressure comes, or brand-new futures
+trading, he always takes a step back.
+
+1548
+01:10:52,300 --> 01:10:54,080
+How does he find his courage again?
+
+1549
+01:10:54,100 --> 01:10:56,480
+Ma Dong: What we discover is that the finance industry,
+
+1550
+01:10:56,500 --> 01:10:59,480
+in a way, is for society's golden children.
+
+1551
+01:10:59,500 --> 01:11:01,680
+It's always been at the top of the pyramid,
+
+1552
+01:11:01,700 --> 01:11:04,280
+because it demands so much all round.
+
+1553
+01:11:04,300 --> 01:11:09,280
+You have to have a gift in some area that others can't match.
+
+1554
+01:11:09,300 --> 01:11:10,280
+Chen Zhuoxuan: Yes.
+
+1555
+01:11:10,300 --> 01:11:13,480
+Ma Dong: There isn't one of these nine who isn't impressive.
+
+1556
+01:11:13,500 --> 01:11:18,480
+And yet, under a magnifying glass this focused,
+you can see that every one of them
+
+1557
+01:11:18,500 --> 01:11:20,480
+Ma Dong: is unsuited to something.
+Hu Lan: Right.
+
+1558
+01:11:20,500 --> 01:11:25,080
+Ma Dong: People are born with their
+own strengths and their own direction.
+
+1559
+01:11:25,100 --> 01:11:28,480
+The best luck you can have is to find that direction early.
+
+1560
+01:11:28,500 --> 01:11:30,280
+Like Mr Zhang Qing said about Xie Zhen.
+
+1561
+01:11:30,300 --> 01:11:34,680
+"If this were a sales meeting, you'd be first."
+
+1562
+01:11:34,700 --> 01:11:37,480
+So clearly she might suit a different work environment.
+
+1563
+01:11:37,500 --> 01:11:38,680
+Chen Zhuoxuan: Yes.
+
+1564
+01:11:38,700 --> 01:11:40,480
+Chen Ming: Xie Zhen puts feeling first,
+
+1565
+01:11:40,500 --> 01:11:43,480
+but Mr Zhang Qing is purely rational, so they don't click.
+
+1566
+01:11:43,500 --> 01:11:48,880
+Ma Dong: Have you ever been told off by a boss in public?
+
+1567
+01:11:48,900 --> 01:11:52,480
+Oh, right, I forgot. You haven't properly entered society yet.
+
+1568
+01:11:52,500 --> 01:11:54,280
+You've always been in the ivory tower.
+
+1569
+01:11:54,300 --> 01:11:56,480
+Chen Ming: In public? Definitely not.
+
+1570
+01:11:56,500 --> 01:12:00,200
+Hu Lan: We like to say, "praise in public, criticise in private."
+
+1571
+01:12:01,500 --> 01:12:05,000
+But maybe finance just needs people to be this direct.
+
+1572
+01:12:05,700 --> 01:12:08,480
+If I don't make you see right now how serious this is,
+
+1573
+01:12:08,500 --> 01:12:10,080
+you'll make similar mistakes again,
+
+1574
+01:12:10,100 --> 01:12:11,480
+and that's not efficient.
+
+1575
+01:12:11,500 --> 01:12:14,280
+Ma Dong: I think in finance, it's a matter of life and death.
+
+1576
+01:12:14,300 --> 01:12:16,880
+I don't have time to look after your...
+
+1577
+01:12:16,900 --> 01:12:19,480
+One split-second decision, and you live or die.
+
+1578
+01:12:19,500 --> 01:12:21,880
+So everything's said straight.
+
+1579
+01:12:21,900 --> 01:12:26,376
+Chen Ming: Yes. When a boss criticises you
+like that, should you explain yourself?
+
+1580
+01:12:26,700 --> 01:12:28,880
+My gut feeling is: really, don't explain.
+
+1581
+01:12:28,900 --> 01:12:29,880
+Especially on this kind of...
+
+1582
+01:12:29,900 --> 01:12:32,280
+Hu Lan: Occasion, right?
+Chen Ming: ...where results count. Say nothing at all.
+
+1583
+01:12:32,300 --> 01:12:35,080
+Ren Jialun: Wait for a chance, maybe a private meal.
+
+1584
+01:12:35,100 --> 01:12:36,680
+Once you've got that far, then you bring it up.
+
+1585
+01:12:36,700 --> 01:12:38,880
+Chen Zhuoxuan: Yes.
+Ren Jialun: "Actually, that time, I felt that I..."
+
+1586
+01:12:38,900 --> 01:12:40,280
+Chen Ming: Yes, once that chapter's closed.
+
+1587
+01:12:40,300 --> 01:12:41,894
+Ren Jialun: Find the right moment.
+
+1588
+01:12:42,300 --> 01:12:45,080
+Chen Ming: In the communication course
+I used to teach, there's a rule.
+
+1589
+01:12:45,100 --> 01:12:48,080
+If you have a clash of opinions like this with a boss,
+
+1590
+01:12:48,100 --> 01:12:52,800
+one principle is that nothing you say
+next can have "I" as its subject.
+
+1591
+01:12:53,100 --> 01:12:54,080
+That's so hard!
+
+1592
+01:12:54,100 --> 01:12:57,080
+If you start with, "Sir, actually, just now I..."
+
+1593
+01:12:57,100 --> 01:13:00,280
+You hold it in and hold it in, but out
+it comes: "I did this, I did that."
+
+1594
+01:13:00,300 --> 01:13:04,080
+What that reveals is that you haven't changed your point of view.
+
+1595
+01:13:04,100 --> 01:13:08,480
+When "I" is the subject, you only see
+as far as your own line of sight goes.
+
+1596
+01:13:08,500 --> 01:13:10,680
+You must switch at once to the boss's angle.
+
+1597
+01:13:10,700 --> 01:13:14,080
+Ask: why is he criticising me? How does he see it?
+
+1598
+01:13:14,100 --> 01:13:19,080
+Chen Zhuoxuan: So I think the way
+Fengnan handled it is a good example.
+
+1599
+01:13:19,100 --> 01:13:24,080
+Because she asked, "In that situation,
+what should I do that would be better?"
+
+1600
+01:13:24,100 --> 01:13:25,680
+Chen Ming: She switched the point of view.
+
+1601
+01:13:25,700 --> 01:13:28,529
+Li Hao: Growing up, most of us get a lot of praise.
+
+1602
+01:13:29,500 --> 01:13:32,680
+But we have to be ready to take a tumble at any moment.
+
+1603
+01:13:32,700 --> 01:13:34,680
+Ma Dong: Learn to be silent.
+Chen Ming: Yes.
+
+1604
+01:13:34,700 --> 01:13:39,200
+Ma Dong: "Unshaken by sudden crisis, unangered by undeserved insult."
+
+1605
+01:13:40,100 --> 01:13:42,880
+But learning to shut up is where it all begins.
+
+1606
+01:13:42,900 --> 01:13:46,280
+Hu Lan: Now for the Qichacha Shining Analysis Moment!
+
+1607
+01:13:46,300 --> 01:13:48,880
+Look up companies on Qichacha and power up your career!
+
+1608
+01:13:48,900 --> 01:13:52,480
+Let's work out who should get our Shining Coins.
+
+1609
+01:13:52,500 --> 01:13:54,447
+Li Hao: A round of applause, please.
+
+1610
+01:13:55,300 --> 01:13:56,600
+Chen Ming: 10 coins.
+
+1611
+01:13:58,700 --> 01:14:00,280
+Shen Zihao should get some this time.
+
+1612
+01:14:00,300 --> 01:14:01,480
+Hu Lan: He's got to.
+
+1613
+01:14:01,500 --> 01:14:02,976
+Ma Dong: How snobbish are we?
+
+1614
+01:14:04,700 --> 01:14:08,280
+Chen Ming: He's got the crown, so the coins should follow.
+
+1615
+01:14:08,300 --> 01:14:11,400
+Ma Dong: All right, Li Hao, you have two. You go first.
+
+1616
+01:14:11,700 --> 01:14:12,680
+Li Hao: Xiao Su.
+
+1617
+01:14:12,000 --> 01:14:15,000
+{\an8}[Su Junxin +2]
+
+1618
+01:14:12,700 --> 01:14:13,680
+Ma Dong: Still Xiao Su?
+
+1619
+01:14:13,700 --> 01:14:15,529
+Li Hao: Go, Xiao Su! Both for him.
+
+1620
+01:14:16,900 --> 01:14:18,480
+I think he's getting better and better.
+
+1621
+01:14:18,500 --> 01:14:19,680
+Chen Zhuoxuan: I'm still with Lin Yinggu.
+
+1622
+01:14:19,700 --> 01:14:21,080
+Ma Dong: How many for him?
+
+1623
+01:14:21,100 --> 01:14:22,080
+Chen Zhuoxuan: I'm giving him two.
+
+1624
+01:14:22,100 --> 01:14:23,400
+Ma Dong: All of them.
+
+1625
+01:14:23,000 --> 01:14:26,000
+{\an8}[Lin Yinggu +2]
+
+1626
+01:14:23,900 --> 01:14:24,906
+Chen Ming: Going heavy.
+
+1627
+01:14:26,100 --> 01:14:29,812
+Hu Lan: Didn't we all agree on Shen Zihao? What are you all doing?
+
+1628
+01:14:31,500 --> 01:14:33,480
+Ren Jialun: No votes for him. Only two of us want Zihao, right?
+
+1629
+01:14:33,500 --> 01:14:36,880
+Chen Zhuoxuan: I think Shen Zihao did really well this round,
+
+1630
+01:14:36,900 --> 01:14:40,680
+but taking everything before into account, he's still a bit limited.
+
+1631
+01:14:40,700 --> 01:14:43,529
+Ma Dong: Should you put all your eggs in one basket?
+
+1632
+01:14:44,500 --> 01:14:46,153
+Chen Ming: I'll give Shen Zihao 1.
+
+1633
+01:14:47,500 --> 01:14:49,600
+And I'll give Xiao Su 1.
+
+1634
+01:14:49,900 --> 01:14:52,800
+Li Hao: OK.
+Hu Lan: I'll give Zhao Fengnan 1.
+
+1635
+01:14:53,900 --> 01:14:56,280
+And the other one to Shen Zihao.
+
+1636
+01:14:56,300 --> 01:14:57,400
+Li Hao: Zihao.
+
+1637
+01:14:57,900 --> 01:15:00,600
+Chen Ming: The maths man finally backs the maths man!
+Hu Lan: Yes.
+
+1638
+01:15:01,100 --> 01:15:04,080
+Ma Dong: Shen Zihao seems perfect for trading,
+
+1639
+01:15:04,100 --> 01:15:06,459
+but don't let him do anything else.
+
+1640
+01:15:07,100 --> 01:15:09,080
+Chen Ming: Get his bedding and move him into the trading room.
+
+1641
+01:15:09,100 --> 01:15:11,106
+Ma Dong: Lock him in the trading room!
+
+1642
+01:15:11,900 --> 01:15:13,080
+What about you, Jialun?
+
+1643
+01:15:13,100 --> 01:15:14,680
+Ren Jialun: I'll go with Su Junxin.
+
+1644
+01:15:14,700 --> 01:15:18,000
+I think his overall performance was really good.
+
+1645
+01:15:19,300 --> 01:15:20,400
+Ma Dong: The last one.
+
+1646
+01:15:22,900 --> 01:15:25,024
+I'll give it to Shen Zihao too.
+
+1647
+01:15:28,500 --> 01:15:31,800
+He really does have a very important strength.
+
+1648
+01:15:33,100 --> 01:15:34,480
+Li Hao: He deserved that crown today.
+
+1649
+01:15:34,500 --> 01:15:35,880
+Ma Dong: Yes.
+
+1650
+01:15:35,900 --> 01:15:37,680
+OK, let's take a look.
+
+1651
+01:15:37,700 --> 01:15:39,480
+At the moment, we have
+
+1652
+01:15:39,500 --> 01:15:42,380
+Lin Yinggu with 13, Su Junxin with eight, Shen Zihao with three,
+
+1653
+01:15:42,400 --> 01:15:44,780
+Lin Zijian with two, Yimulan with three,
+
+1654
+01:15:44,800 --> 01:15:48,400
+Han Binwei, Zhao Fengnan and Xie Zhen with two each.
+
+1655
+01:15:49,900 --> 01:15:51,376
+Let's keep watching.
+
+1656
+01:15:52,200 --> 01:15:55,800
+Narrator: "The Shining One" will be right back.
+
+1657
+01:16:01,200 --> 01:16:03,800
+"The Shining One" continues.
+
+1658
+01:16:07,000 --> 01:16:10,500
+{\an8}[The review is over. Everyone's back to work]
+
+1659
+01:16:10,700 --> 01:16:12,400
+Chen Ming: Zihao's still happy.
+
+1660
+01:16:17,000 --> 01:16:21,500
+{\an8}[A new email!]
+
+1661
+01:16:21,500 --> 01:16:29,500
+{\an8}[TEAM BUILDING: a friendly baseball match, 10 a.m. tomorrow, against nine recent hires. The mentors will be cheering you on!]
+
+1662
+01:16:24,100 --> 01:16:25,080
+Chen Zhuoxuan: A team-building day!
+
+1663
+01:16:25,100 --> 01:16:26,400
+Ma Dong: Baseball!
+
+1664
+01:16:29,500 --> 01:16:31,500
+{\an8}[An activity?]
+
+1665
+01:16:31,500 --> 01:16:33,500
+{\an8}[Sounds like fun]
+
+1666
+01:16:33,500 --> 01:16:35,500
+{\an8}[Happy]
+
+1667
+01:16:35,500 --> 01:16:38,000
+{\an8}[How will they do tomorrow?]
+
+1668
+01:16:37,900 --> 01:16:40,280
+None of us can play. No one's very good at it.
+
+1669
+01:16:40,300 --> 01:16:41,280
+Chen Ming: Starting from zero.
+
+1670
+01:16:41,300 --> 01:16:43,880
+Ma Dong: A level playing field.
+Chen Zhuoxuan: I can't make sense of baseball.
+
+1671
+01:16:43,900 --> 01:16:45,280
+Ma Dong: Next episode is team building.
+
+1672
+01:16:45,300 --> 01:16:47,600
+I'm really worried for Shen Zihao.
+
+1673
+01:16:50,100 --> 01:16:51,580
+See you next episode.
+
+1674
+01:16:51,600 --> 01:17:00,000
+Narrator: Thanks to OGAWA massage chairs, the Qichacha
+app and Wynn Macau for their generous support.
+
+1675
+01:17:03,800 --> 01:17:19,000
+[Channel promos: Lizhi News, Sina News,
+QQ Browser, Kandian, Xinhuanet apps]
+
+1676
+01:17:19,400 --> 01:17:57,900
+[Channel promos: news, video, music and careers apps]
+
