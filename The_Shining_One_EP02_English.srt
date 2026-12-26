@@ -3534,7 +3534,7 @@ The second is decision time.
 
 861
 00:37:54,700 --> 00:37:56,680
-The chain is just too long, one to three months,
+The chain is just too long,
 
 862
 00:37:56,700 --> 00:38:00,706
