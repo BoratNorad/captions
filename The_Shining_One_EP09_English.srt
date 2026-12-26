@@ -1,0 +1,8213 @@
+1
+00:00:19,900 --> 00:00:23,480
+Ma Dong: Hello everyone, welcome to Jiangsu TV's
+
+2
+00:00:23,500 --> 00:00:27,380
+first workplace reality show about young
+people in finance, "The Shining One"!
+
+3
+00:00:27,400 --> 00:00:32,180
+Narrator: This programme is specially presented by OGAWA,
+the massage master setting the industry's smart standards.
+
+4
+00:00:32,200 --> 00:00:36,088
+Open the ZhangLe Fortune Path app for more exclusive content.
+
+5
+00:00:37,200 --> 00:00:42,029
+Professionals all look it up! Sponsored
+by Qichacha, the business search app.
+
+6
+00:00:42,500 --> 00:00:44,000
+Ma Dong: Thank you.
+
+7
+00:00:44,500 --> 00:00:46,680
+This is our ninth episode already,
+
+8
+00:00:46,700 --> 00:00:50,280
+and suddenly I feel as if I've got half a leg in the finance industry.
+
+9
+00:00:50,300 --> 00:00:52,880
+Don't you? Especially someone like Jialun...
+
+10
+00:00:52,900 --> 00:00:54,680
+Ren Jialun: Half a leg?
+
+11
+00:00:54,700 --> 00:00:57,280
+Ma Dong: You're the type who flatly refuses to put a leg in.
+
+12
+00:00:57,300 --> 00:00:59,280
+Ren Jialun: I'd say I've got a toenail in by now.
+Ma Dong: Right.
+
+13
+00:00:59,300 --> 00:01:02,680
+No matter how we coax him, he won't join in with our investments.
+
+14
+00:01:02,700 --> 00:01:05,680
+Ren Jialun: It's all right, I'm on my way to understanding it.
+Ma Dong: Not bad.
+
+15
+00:01:05,700 --> 00:01:08,680
+This episode brings their very last assessment.
+
+16
+00:01:08,700 --> 00:01:12,280
+Let's recall which tasks the interns have been through.
+
+17
+00:01:11,000 --> 00:01:22,500
+{\an8}[TASKS SO FAR: industry research, asset allocation, bond trading, investor education, M&A]
+
+18
+00:01:12,300 --> 00:01:13,480
+There was industry research,
+
+19
+00:01:13,500 --> 00:01:15,280
+personalised asset allocation,
+
+20
+00:01:15,300 --> 00:01:16,480
+simulated bond trading...
+
+21
+00:01:16,500 --> 00:01:18,480
+Hu Lan: Yes.
+Ma Dong: Investor education, giving a class...
+
+22
+00:01:18,500 --> 00:01:20,280
+Hu Lan: Yes.
+Ma Dong: And last, investment banking M&A.
+
+23
+00:01:20,300 --> 00:01:22,680
+This internship really is packed.
+
+24
+00:01:22,700 --> 00:01:23,680
+Chen Ming: It is.
+
+25
+00:01:23,700 --> 00:01:24,880
+Li Hao: They've been here under 20 days,
+
+26
+00:01:24,900 --> 00:01:28,080
+Li Hao: with five projects. That works out at four days per project.
+Ma Dong: Right!
+
+27
+00:01:28,100 --> 00:01:29,280
+Li Hao: That's a huge challenge.
+
+28
+00:01:29,300 --> 00:01:32,680
+Ma Dong: And these tasks correspond to
+the different business lines in finance.
+
+29
+00:01:32,700 --> 00:01:35,880
+So let me ask you all: if you went into finance,
+
+30
+00:01:35,900 --> 00:01:39,480
+which of those five areas would you most want to do?
+
+31
+00:01:39,500 --> 00:01:43,880
+You know, each of the five calls for
+a completely different personality.
+
+32
+00:01:43,900 --> 00:01:47,680
+Simulated bond trading needs someone really sensitive to numbers.
+
+33
+00:01:47,700 --> 00:01:50,080
+Chen Ming: Right.
+Ma Dong: With quick reactions, bold and decisive.
+
+34
+00:01:50,100 --> 00:01:51,280
+Li Hao: That suits Hu Lan!
+
+35
+00:01:51,300 --> 00:01:52,680
+Hu Lan: Yes! I was about to say it!
+
+36
+00:01:52,700 --> 00:01:53,680
+Ma Dong: And Jialun?
+
+37
+00:01:53,700 --> 00:01:56,471
+Ren Jialun: I think I'd be simulated bond trading too.
+
+38
+00:01:57,500 --> 00:01:59,480
+Chen Ming: So hard. I couldn't handle it.
+
+39
+00:01:59,500 --> 00:02:00,480
+Ren Jialun: I like maths, mainly.
+
+40
+00:02:00,500 --> 00:02:04,280
+Chen Ming: I think a table tennis player
+and a bond trader have a lot in common.
+
+41
+00:02:04,300 --> 00:02:07,280
+You watch the curve and strike when
+it's time to strike, no holding back.
+
+42
+00:02:07,300 --> 00:02:09,680
+One second passes and the opportunity's gone.
+
+43
+00:02:09,700 --> 00:02:10,880
+Ma Dong: You like a thrill.
+
+44
+00:02:10,900 --> 00:02:13,680
+Ren Jialun: Yes, I like things where you have to adapt on the spot.
+
+45
+00:02:13,700 --> 00:02:18,080
+Ma Dong: So you love trading with other people's
+money, and keep all your own tucked away?
+
+46
+00:02:18,100 --> 00:02:19,480
+Hu Lan: Thrilling just to hear it.
+
+47
+00:02:19,500 --> 00:02:20,880
+Chen Ming: Too thrilling.
+
+48
+00:02:20,900 --> 00:02:23,880
+Ren Jialun: That's a whole new insight into myself.
+Ma Dong: Right.
+
+49
+00:02:23,900 --> 00:02:25,080
+Li Hao: What about Zhuoxuan?
+
+50
+00:02:25,100 --> 00:02:26,880
+Chen Zhuoxuan: I like simulated bond trading.
+
+51
+00:02:26,900 --> 00:02:28,680
+Ma Dong: You're one of those too?
+
+52
+00:02:28,700 --> 00:02:30,680
+Chen Zhuoxuan: Because maths was my best subject,
+
+53
+00:02:30,700 --> 00:02:36,400
+and I love anything to do with numbers.
+And something this thrilling...
+
+54
+00:02:37,700 --> 00:02:40,480
+Ma Dong: Mr Chen Ming, how about you do investor education?
+
+55
+00:02:40,500 --> 00:02:41,880
+Chen Ming: Still teaching classes, is it?
+
+56
+00:02:41,900 --> 00:02:43,480
+Ma Dong: What else would you like, then?
+
+57
+00:02:43,500 --> 00:02:46,680
+Chen Ming: My own interest would be investment banking M&A.
+Li Hao: Same as me!
+
+58
+00:02:46,700 --> 00:02:49,080
+Never mind whether the acquisition works out in the end,
+
+59
+00:02:49,100 --> 00:02:52,280
+at least I'd be out doing business every day, on the front line,
+
+60
+00:02:52,300 --> 00:02:54,880
+Li Hao: always learning about new industries.
+Chen Ming: It'd be very fulfilling.
+
+61
+00:02:54,900 --> 00:02:55,880
+And Mr Ma?
+
+62
+00:02:55,900 --> 00:02:57,788
+Ma Dong: I'm investment banking M&A.
+
+63
+00:02:58,100 --> 00:02:59,680
+I like dealing with people,
+
+64
+00:02:59,700 --> 00:03:02,059
+bringing people and deals together.
+
+65
+00:03:03,100 --> 00:03:08,106
+The interns have been through five tasks,
+and the internship is nearing its end.
+
+66
+00:03:08,700 --> 00:03:13,200
+So what skills will this last task test? Let's take a look.
+
+67
+00:03:14,500 --> 00:03:17,680
+Ren Jialun: Back to work again today!
+So why don't we all have a drink together?
+
+68
+00:03:17,700 --> 00:03:18,880
+Tropicana 100%!
+
+69
+00:03:18,900 --> 00:03:22,080
+Ren Jialun: 12 real oranges for 100% health.
+Li Hao: Great, come on.
+
+70
+00:03:22,100 --> 00:03:24,280
+Ren Jialun: We can have one each.
+Li Hao: Sure.
+
+71
+00:03:24,300 --> 00:03:26,480
+Chen Ming: Real oranges!
+Li Hao: I love anything with food and drink.
+
+72
+00:03:26,500 --> 00:03:28,680
+Chen Ming: So "real orange"! [sounds like "sincere"] Thank you.
+
+73
+00:03:28,700 --> 00:03:29,680
+Ma Dong: Tropicana.
+
+74
+00:03:29,700 --> 00:03:33,529
+Li Hao: Tropicana tops up your vitamin C. You need plenty in summer.
+
+75
+00:03:35,300 --> 00:03:36,280
+Ma Dong: Do you?
+
+76
+00:03:36,300 --> 00:03:38,880
+Li Hao: All our body's nutrients need vitamin C to drive them,
+
+77
+00:03:38,900 --> 00:03:41,280
+but our bodies can't produce vitamin C on their own,
+
+78
+00:03:41,300 --> 00:03:42,880
+so we have to top it up from outside.
+
+79
+00:03:42,900 --> 00:03:46,553
+Chen Ming: I took one small sip, and it feels like I drank a gallon.
+
+80
+00:03:50,500 --> 00:03:52,880
+Hu Lan: Next up is the OGAWA Shining Moment.
+
+81
+00:03:52,900 --> 00:03:54,280
+Less fatigue, double the shine!
+
+82
+00:03:54,300 --> 00:03:56,080
+OGAWA protects your health with technology.
+
+83
+00:03:56,100 --> 00:03:58,680
+So how will the interns do today?
+
+84
+00:03:58,700 --> 00:04:00,176
+Let's keep watching.
+
+85
+00:04:05,000 --> 00:04:11,500
+{\an8}[EPISODE 9: The endgame isn't settled. Any of us could be the dark horse]
+
+86
+00:04:15,000 --> 00:04:19,500
+{\an8}[The interns' life goes on]
+
+87
+00:04:27,000 --> 00:04:31,500
+{\an8}[The interns aren't here yet]
+
+88
+00:04:41,000 --> 00:04:45,200
+{\an8}[All four mentors have arrived]
+
+89
+00:04:45,300 --> 00:04:50,000
+{\an8}[A new task will be announced today]
+
+90
+00:04:53,300 --> 00:04:55,800
+Ren Jialun: All late, on a day like this?
+
+91
+00:05:03,700 --> 00:05:06,280
+Shen Zihao: Why is there nobody here?
+
+92
+00:05:06,300 --> 00:05:07,880
+Han Binwei: Because you're the first!
+
+93
+00:05:07,900 --> 00:05:09,480
+Isn't Mr Jiqiang here?
+
+94
+00:05:09,500 --> 00:05:11,080
+Chen Zhuoxuan: They're in a great mood.
+
+95
+00:05:11,100 --> 00:05:13,680
+They've just finished something big.
+
+96
+00:05:13,700 --> 00:05:15,280
+Chen Ming: They've relaxed.
+
+97
+00:05:15,000 --> 00:05:28,000
+{\an8}[Day one of the internship]
+
+98
+00:05:15,300 --> 00:05:19,080
+Yu Wanting: Do you know how important punctuality is in this industry?
+
+99
+00:05:19,100 --> 00:05:21,880
+When you go to see a client, the client won't wait for you.
+
+100
+00:05:21,900 --> 00:05:23,880
+If you're meeting at two, you meet at two.
+
+101
+00:05:23,900 --> 00:05:28,200
+Be punctual. Know what a deadline is. You must be clear on this.
+
+102
+00:05:29,300 --> 00:05:32,680
+Zhao Fengnan: A few minutes late, and now everyone's late.
+
+103
+00:05:32,700 --> 00:05:34,680
+Chen Zhuoxuan: The very problem raised on day one.
+
+104
+00:05:34,700 --> 00:05:36,480
+Shen Zihao: Breakfast! Let's go and have a look.
+
+105
+00:05:36,500 --> 00:05:37,680
+Han Binwei: Come on.
+
+106
+00:05:37,700 --> 00:05:38,880
+Shen Zihao: How's my hair today?
+
+107
+00:05:38,900 --> 00:05:40,880
+Han Binwei: It looks great. Did you do it yourself?
+
+108
+00:05:40,900 --> 00:05:44,200
+Shen Zihao: Yes.
+Ren Jialun: How could they be late?
+
+109
+00:05:45,000 --> 00:05:49,500
+{\an8}[The interns haven't noticed the problem yet]
+
+110
+00:05:46,500 --> 00:05:49,280
+Han Binwei: Now that's how you set yourself up for a good day.
+
+111
+00:05:49,300 --> 00:05:50,480
+Shen Zihao: I want to try them all.
+
+112
+00:05:50,500 --> 00:05:53,880
+Han Binwei: I think they put this snack table
+here every day so we'll come over and chat.
+
+113
+00:05:53,900 --> 00:05:57,200
+Shen Zihao: It's actually an assessment: who can eat the least?
+
+114
+00:06:03,900 --> 00:06:05,880
+Yimulan: Hello!
+Su Junxin: Hi, you two!
+
+115
+00:06:05,900 --> 00:06:08,600
+Yimulan: Morning!
+Su Junxin: Here, this is yours.
+
+116
+00:06:17,500 --> 00:06:22,080
+Qin Qin: Shen Zihao, tell everyone to be upstairs before 9.30.
+
+117
+00:06:22,100 --> 00:06:25,280
+Qin Qin: Anyone who gets there after 9.30 needn't bother coming in.
+Shen Zihao: OK.
+
+118
+00:06:25,300 --> 00:06:27,480
+Qin Qin: I'll be announcing a new task.
+
+119
+00:06:27,500 --> 00:06:30,624
+Chen Zhuoxuan: She's like a head of discipline all of a sudden.
+
+120
+00:06:35,300 --> 00:06:39,280
+Shen Zihao: Comrades! Upstairs before 9.30. No being late.
+
+121
+00:06:39,300 --> 00:06:40,280
+Zhao Fengnan: OK.
+
+122
+00:06:40,300 --> 00:06:42,480
+Yimulan: What time is it?
+Xie Zhen: Come on, let's go up.
+
+123
+00:06:42,500 --> 00:06:43,600
+Yimulan: Let's go.
+
+124
+00:06:45,500 --> 00:06:47,680
+Xie Zhen: Hang on, I haven't even got my notebook.
+
+125
+00:06:47,700 --> 00:06:49,480
+Su Junxin: Neither have I.
+Yimulan: Got your what?
+
+126
+00:06:49,500 --> 00:06:50,400
+Su Junxin: Notebook.
+
+127
+00:06:52,700 --> 00:06:54,400
+Zhao Fengnan: Wait for me!
+
+128
+00:07:07,500 --> 00:07:08,447
+Qin Qin: Please sit.
+
+129
+00:07:15,500 --> 00:07:18,153
+Who can tell me why you were late today?
+
+130
+00:07:28,900 --> 00:07:32,000
+Su Junxin. Stand up.
+
+131
+00:07:35,300 --> 00:07:36,680
+What time did you get up?
+
+132
+00:07:36,700 --> 00:07:39,680
+Su Junxin: I was fairly early, because
+I had to cut my hair this morning.
+
+133
+00:07:39,700 --> 00:07:41,880
+So I was actually done by eight.
+
+134
+00:07:41,900 --> 00:07:44,082
+Qin Qin: Why did you wait for the others?
+
+135
+00:07:46,900 --> 00:07:50,280
+Su Junxin: I thought it'd be better for us all to go together.
+
+136
+00:07:50,300 --> 00:07:53,424
+Otherwise it'd look like I'd gone off on my own.
+
+137
+00:07:54,700 --> 00:07:56,765
+Qin Qin: So you were all late together?
+
+138
+00:08:02,100 --> 00:08:05,080
+Su Junxin: I was wrong.
+
+139
+00:08:05,100 --> 00:08:06,480
+Qin Qin: Sit down.
+
+140
+00:08:06,500 --> 00:08:08,741
+Anyone else in the same position?
+
+141
+00:08:17,300 --> 00:08:20,080
+So the rest of you all overslept, did you?
+
+142
+00:08:20,100 --> 00:08:23,480
+You weren't late?
+
+143
+00:08:23,500 --> 00:08:25,880
+Shen Zihao: We got here at nine.
+
+144
+00:08:25,900 --> 00:08:30,680
+Qin Qin: We were here at nine, and you came
+in after us. And you say you weren't late?
+
+145
+00:08:30,700 --> 00:08:33,680
+Zhao Fengnan: We were probably a few minutes off.
+
+146
+00:08:33,700 --> 00:08:37,300
+Qin Qin: Lin Yinggu, I don't think this
+is the first time you've overslept.
+
+147
+00:08:38,100 --> 00:08:40,080
+What do you have to say?
+
+148
+00:08:40,100 --> 00:08:41,880
+Lin Yinggu: Um, there won't be a next time.
+
+149
+00:08:41,900 --> 00:08:43,280
+Qin Qin: You were planning a next time?
+
+150
+00:08:43,300 --> 00:08:45,080
+Lin Yinggu: No next time.
+
+151
+00:08:45,100 --> 00:08:47,800
+Chen Ming: Overslept...
+
+152
+00:08:49,100 --> 00:08:57,000
+Qin Qin: You all knew a task would be announced today.
+Is this how you'd behave in a normal internship?
+
+153
+00:08:58,900 --> 00:09:01,600
+Sleeping in as late as you like?
+
+154
+00:09:08,100 --> 00:09:10,400
+I have a new task for you today.
+
+155
+00:09:11,300 --> 00:09:13,776
+It's about private equity investment.
+
+156
+00:09:13,000 --> 00:09:16,000
+{\an8}[Q: What is private equity investment?]
+
+157
+00:09:14,300 --> 00:09:18,480
+What is private equity investment? Su Junxin.
+
+158
+00:09:18,500 --> 00:09:20,080
+Su Junxin: Maybe using cash...
+
+159
+00:09:20,100 --> 00:09:22,080
+Qin Qin: Louder.
+
+160
+00:09:22,100 --> 00:09:24,080
+Su Junxin: Maybe using cash, or using...
+
+161
+00:09:24,100 --> 00:09:26,080
+Qin Qin: I can't hear you.
+
+162
+00:09:26,100 --> 00:09:32,280
+Su Junxin: Usually, I think, you use cash,
+or leverage, to acquire a company,
+
+163
+00:09:32,300 --> 00:09:34,280
+or possibly just part of its equity,
+
+164
+00:09:34,300 --> 00:09:38,480
+hoping the company will grow and thrive over the long term,
+
+165
+00:09:38,500 --> 00:09:45,280
+and then have a chance to go public
+or be sold again, and take a profit.
+
+166
+00:09:45,300 --> 00:09:48,129
+Qin Qin: So private equity investment is for profit?
+
+167
+00:09:48,700 --> 00:09:50,480
+Su Junxin: Both, I think. It's about both sides.
+
+168
+00:09:50,500 --> 00:09:54,880
+Some is strategic investment, some is financial investment.
+
+169
+00:09:51,000 --> 00:09:56,000
+{\an8}[Two types: strategic investment and financial investment]
+
+170
+00:09:54,900 --> 00:10:01,680
+A financial investor hopes to help the company
+while earning a financial return for itself.
+
+171
+00:09:59,000 --> 00:10:02,000
+{\an8}[Financial investment: aims for short-term financial value]
+
+172
+00:10:01,700 --> 00:10:07,880
+A strategic investor may hope that the company it invests in
+
+173
+00:10:07,000 --> 00:10:14,000
+{\an8}[Strategic investment: shapes a company's long-term future]
+
+174
+00:10:07,900 --> 00:10:15,880
+has synergy with its own business,
+so they support each other and grow together.
+
+175
+00:10:15,900 --> 00:10:18,080
+Qin Qin: Who has something to add?
+
+176
+00:10:18,100 --> 00:10:20,480
+Shen Zihao: I think private equity investment is about creating value.
+
+177
+00:10:20,500 --> 00:10:23,880
+But what really matters is that the company itself has value,
+
+178
+00:10:23,900 --> 00:10:26,280
+Shen Zihao: and has the potential to serve the public.
+Qin Qin: Right.
+
+179
+00:10:26,300 --> 00:10:29,680
+What is the most important function of private equity investment?
+
+180
+00:10:29,000 --> 00:10:32,000
+{\an8}[Using capital to allocate resources as effectively as possible]
+
+181
+00:10:29,700 --> 00:10:33,880
+It uses capital to allocate resources as effectively as possible,
+
+182
+00:10:33,900 --> 00:10:37,480
+directing those resources to the best companies,
+
+183
+00:10:37,500 --> 00:10:40,480
+so they can contribute more to society.
+
+184
+00:10:40,500 --> 00:10:44,480
+Along the way, we stay with the company as its value grows,
+
+185
+00:10:41,000 --> 00:10:48,000
+{\an8}[Growing with the company's value to earn a return on equity]
+
+186
+00:10:44,500 --> 00:10:48,212
+and only then do we earn what's called a return on equity.
+
+187
+00:10:48,500 --> 00:10:52,080
+So private equity investment is really a zero-or-one game.
+
+188
+00:10:52,100 --> 00:10:53,800
+There's no in-between.
+
+189
+00:10:55,300 --> 00:10:58,880
+If the company lives, you can exit and take your return.
+
+190
+00:10:58,900 --> 00:11:00,680
+If it dies, there's not a penny left.
+
+191
+00:11:00,700 --> 00:11:04,176
+That's the biggest difference between equity and debt.
+
+192
+00:11:05,100 --> 00:11:07,165
+Now let me announce the rules.
+
+193
+00:11:08,300 --> 00:11:12,480
+Within ten minutes of this meeting ending, I'll send you an email.
+
+194
+00:11:12,500 --> 00:11:18,480
+It covers three companies. You'll meet two of them,
+
+195
+00:11:15,000 --> 00:11:23,500
+{\an8}[Three companies: choose two and meet their founders]
+
+196
+00:11:18,500 --> 00:11:21,880
+and talk with their founders.
+
+197
+00:11:21,900 --> 00:11:29,080
+Based on that conversation, each founder will
+also decide who they want as their investor.
+
+198
+00:11:27,000 --> 00:11:31,500
+{\an8}[Whoever wins a project can join the mock project approval meeting]
+
+199
+00:11:29,100 --> 00:11:31,880
+Only then can you take the deal to the project approval meeting.
+
+200
+00:11:31,900 --> 00:11:39,080
+So when you read the material and talk to
+the founders, get the key information.
+
+201
+00:11:39,100 --> 00:11:42,480
+First, market size.
+
+202
+00:11:41,000 --> 00:11:51,500
+{\an8}[KEY INFORMATION: market size, team, business model, competitor analysis]
+
+203
+00:11:42,500 --> 00:11:44,480
+Second, the team.
+
+204
+00:11:44,500 --> 00:11:47,280
+Third, the business model.
+
+205
+00:11:47,300 --> 00:11:49,800
+Fourth, competitor analysis.
+
+206
+00:11:50,700 --> 00:11:52,280
+Email me back within one hour.
+
+207
+00:11:52,300 --> 00:11:57,880
+I'll go by the order they come in to decide who meets whom first.
+
+208
+00:11:57,900 --> 00:11:59,680
+You'll be in four groups.
+
+209
+00:11:59,700 --> 00:12:05,412
+The basic principle is to work with someone
+you're not used to, someone you don't know well.
+
+210
+00:12:01,000 --> 00:12:06,000
+{\an8}[Work with people you're not used to]
+
+211
+00:12:08,700 --> 00:12:11,280
+Ma Dong: What's with that sudden suggestive smile?
+
+212
+00:12:11,300 --> 00:12:13,800
+Li Hao: What's going on in their heads?
+
+213
+00:12:15,300 --> 00:12:16,480
+Qin Qin: Here are the groups.
+
+214
+00:12:16,500 --> 00:12:19,200
+Group one:
+
+215
+00:12:23,500 --> 00:12:24,447
+Lin Yinggu,
+
+216
+00:12:25,900 --> 00:12:26,847
+Han Binwei.
+
+217
+00:12:29,100 --> 00:12:31,880
+Ren Jialun: The mentor doesn't actually know who isn't used to whom.
+
+218
+00:12:31,900 --> 00:12:34,612
+Chen Zhuoxuan: Wasn't it "not used to, don't know well"?
+
+219
+00:12:35,500 --> 00:12:39,280
+Lin Yinggu: Life can't always be perfect.
+
+220
+00:12:39,000 --> 00:12:49,000
+{\an8}[Before]
+
+221
+00:12:39,300 --> 00:12:42,247
+Anyway, I'm with Han Binwei, and that's that.
+
+222
+00:12:43,700 --> 00:12:49,880
+Yimulan and Binwei had both told me they wanted to team up with me.
+
+223
+00:12:49,200 --> 00:13:14,800
+{\an8}[Later]
+
+224
+00:12:49,900 --> 00:12:51,880
+Han Binwei: I never said it had to be Lin Yinggu.
+
+225
+00:12:51,900 --> 00:12:55,880
+But what's the matter with him? I honestly don't get it.
+
+226
+00:12:55,900 --> 00:13:00,612
+Lin Yinggu: We think a private convertible
+bond is better than an all-cash acquisition.
+
+227
+00:13:01,300 --> 00:13:05,080
+Han Binwei: In valuation terms, once it's consolidated with Company A,
+
+228
+00:13:05,100 --> 00:13:08,080
+revenue rises 8.8% and net profit 11.8%.
+
+229
+00:13:08,100 --> 00:13:12,000
+That has a positive effect on Company A's key metrics.
+
+230
+00:13:13,100 --> 00:13:15,080
+Chen Zhuoxuan: They love each other and torment each other.
+
+231
+00:13:15,000 --> 00:13:18,000
+{\an8}[A rocky road to teaming up]
+
+232
+00:13:15,100 --> 00:13:17,680
+Chen Ming: This group really is something to watch...
+
+233
+00:13:17,700 --> 00:13:18,600
+Qin Qin: Group two:
+
+234
+00:13:19,900 --> 00:13:20,800
+Xie Zhen,
+
+235
+00:13:21,900 --> 00:13:22,965
+Zhao Fengnan.
+
+236
+00:13:24,700 --> 00:13:27,271
+Group three: Lin Zijian, Yimulan.
+
+237
+00:13:28,300 --> 00:13:31,280
+Qin Qin: Group four... do I even need to say?
+Ren Jialun: Brilliant!
+
+238
+00:13:31,300 --> 00:13:32,680
+Su Junxin: No need.
+
+239
+00:13:32,700 --> 00:13:35,280
+Ren Jialun: Brilliant.
+Qin Qin: Meeting over.
+
+240
+00:13:35,300 --> 00:13:37,012
+I'll send you the email.
+
+241
+00:13:39,300 --> 00:13:40,680
+Li Hao: She really split them right up.
+
+242
+00:13:40,700 --> 00:13:42,480
+Chen Ming: These two girls are fine, though.
+
+243
+00:13:42,500 --> 00:13:44,480
+Ren Jialun: They're all fine.
+
+244
+00:13:44,500 --> 00:13:47,094
+Li Hao: I can't wait to see how group one does.
+
+245
+00:13:48,900 --> 00:13:51,600
+Han Binwei: Yinggu, just how much do you dislike me?
+
+246
+00:13:49,000 --> 00:13:52,000
+{\an8}[She misheard "not used to" as "don't like"]
+
+247
+00:13:53,000 --> 00:13:59,500
+{\an8}[New groups: Han Binwei & Lin Yinggu / Su Junxin & Shen Zihao (2 of 4)]
+
+248
+00:14:00,100 --> 00:14:03,280
+Chen Zhuoxuan: The interns were suddenly all late together.
+
+249
+00:14:03,300 --> 00:14:05,480
+Chen Ming: They'd let the air out.
+Chen Zhuoxuan: Yes.
+
+250
+00:14:05,500 --> 00:14:11,680
+Li Hao: After a big challenge, everyone
+finds some way, alone or as a group,
+
+251
+00:14:11,700 --> 00:14:13,080
+to reward themselves a bit.
+
+252
+00:14:13,100 --> 00:14:14,680
+Chen Ming: Yes, they're bound to.
+
+253
+00:14:14,700 --> 00:14:17,280
+Li Hao: Or they get to relax for a bit at the end of a stage.
+
+254
+00:14:17,300 --> 00:14:20,480
+And when people relax, it's always like
+this: you loosen the string a little,
+
+255
+00:14:20,500 --> 00:14:23,080
+and bang, you get hit over the head.
+
+256
+00:14:23,100 --> 00:14:24,280
+Hu Lan: And in the workplace,
+
+257
+00:14:24,300 --> 00:14:27,880
+once these kids settle in, they start
+to relax and start turning up late.
+
+258
+00:14:27,900 --> 00:14:33,280
+A new hire, for the first week or two,
+starts at 9.00 and is there by 8.30 every day.
+
+259
+00:14:33,300 --> 00:14:35,480
+After that it gets later and later.
+
+260
+00:14:35,500 --> 00:14:38,280
+Chen Zhuoxuan: It made our Ms Qin Qin so angry.
+
+261
+00:14:38,300 --> 00:14:40,280
+Ma Dong: I loved that stern telling-off.
+
+262
+00:14:40,300 --> 00:14:43,280
+With this kind of thing, tell them off so they remember it for life.
+
+263
+00:14:43,300 --> 00:14:44,880
+Ren Jialun: Yes, tell them off.
+
+264
+00:14:44,900 --> 00:14:48,880
+Li Hao: Back to our topic. Today's
+grouping is different from all the others.
+
+265
+00:14:48,900 --> 00:14:52,480
+Ma Dong: Right.
+Li Hao: Today partners were assigned to each other.
+
+266
+00:14:52,500 --> 00:14:56,800
+Zhuoxuan, you've all been through that sort of thing, haven't you?
+
+267
+00:14:57,900 --> 00:14:59,680
+Chen Zhuoxuan: I'm fine with it, myself.
+
+268
+00:14:59,700 --> 00:15:03,280
+Usually it's other people who don't like
+me but end up having to work with me.
+
+269
+00:15:03,300 --> 00:15:04,680
+I think that has happened.
+
+270
+00:15:04,700 --> 00:15:08,000
+Li Hao: So how do you handle that?
+
+271
+00:15:08,500 --> 00:15:12,600
+Chen Zhuoxuan: I try really hard to show them I'm friendly,
+
+272
+00:15:12,900 --> 00:15:14,680
+and treat them sincerely.
+
+273
+00:15:14,700 --> 00:15:16,824
+They always feel it in the end.
+
+274
+00:15:17,300 --> 00:15:20,480
+Ma Dong: Jialun, have you ever filmed
+with someone you really disliked?
+
+275
+00:15:20,500 --> 00:15:22,000
+Ren Jialun: Yes, of course I have.
+Ma Dong: Who?
+
+276
+00:15:24,900 --> 00:15:26,080
+Ren Jialun: I'm used to it.
+
+277
+00:15:26,100 --> 00:15:30,200
+Ma Dong: And if you had to play love
+scenes with someone you didn't like?
+
+278
+00:15:30,900 --> 00:15:32,788
+Li Hao: That'd be the death of you.
+
+279
+00:15:34,700 --> 00:15:36,280
+Ren Jialun: Depends what they give you.
+
+280
+00:15:36,300 --> 00:15:38,480
+If you don't give me the scene, I won't either.
+
+281
+00:15:38,500 --> 00:15:40,680
+One person acting alone is no use.
+
+282
+00:15:40,700 --> 00:15:42,080
+Say we play father and son.
+
+283
+00:15:42,100 --> 00:15:44,880
+I play it as if we have a deep bond,
+
+284
+00:15:44,900 --> 00:15:46,480
+but you hardly even look at me.
+
+285
+00:15:46,500 --> 00:15:48,480
+"What, son? Off you go."
+
+286
+00:15:48,500 --> 00:15:52,680
+Then I won't play it that way either. I'll play us as distant.
+
+287
+00:15:52,700 --> 00:15:55,080
+If you act, I act. If you don't, forget it.
+
+288
+00:15:55,100 --> 00:15:56,480
+Everyone thinks differently.
+
+289
+00:15:56,500 --> 00:15:57,680
+Li Hao: Some people think small.
+
+290
+00:15:57,700 --> 00:16:00,680
+Ren Jialun: Yes.
+Chen Zhuoxuan: Never mind, Jialun. They're the ones who think small.
+
+291
+00:16:00,700 --> 00:16:02,000
+Ren Jialun: Yes.
+
+292
+00:16:03,500 --> 00:16:05,565
+I just feel it hurts the work.
+
+293
+00:16:06,700 --> 00:16:07,880
+Chen Ming: It's a basic rule for any team.
+
+294
+00:16:07,900 --> 00:16:11,880
+Whatever team you're in, the team's
+interests must always come before your own.
+
+295
+00:16:11,900 --> 00:16:14,880
+What you should think about is serving the final result.
+
+296
+00:16:14,900 --> 00:16:16,480
+You can't just chase your own goals,
+
+297
+00:16:16,500 --> 00:16:17,680
+because that never lasts.
+
+298
+00:16:17,700 --> 00:16:19,000
+Chen Zhuoxuan: Right.
+
+299
+00:16:20,700 --> 00:16:24,280
+Ma Dong: Hu Lan, could you explain what a project approval meeting is?
+
+300
+00:16:24,300 --> 00:16:28,480
+Hu Lan: It takes place at a fairly early stage of an investment,
+
+301
+00:16:28,500 --> 00:16:32,480
+when the investment firm decides to look into a company.
+
+302
+00:16:32,500 --> 00:16:36,480
+Everyone meets to decide: do we look at it or not?
+
+303
+00:16:36,500 --> 00:16:38,280
+What's good about this company?
+
+304
+00:16:38,300 --> 00:16:40,880
+Then you tell the company, "I want to look into you."
+
+305
+00:16:40,900 --> 00:16:42,880
+Only then do they send you their data,
+
+306
+00:16:42,900 --> 00:16:47,080
+and you can formally go and talk to them and visit them in person.
+
+307
+00:16:47,100 --> 00:16:51,280
+Later on, if you like what you see, you send them a letter of intent.
+
+308
+00:16:51,300 --> 00:16:53,880
+And they choose whose money to accept.
+
+309
+00:16:53,900 --> 00:16:57,080
+So the approval meeting comes early on.
+After it comes the decision meeting.
+
+310
+00:16:57,100 --> 00:16:58,680
+That's the final one, where...
+
+311
+00:16:58,700 --> 00:17:01,280
+the bosses sit down and decide whether to put money in.
+
+312
+00:17:01,300 --> 00:17:03,280
+That's the decision meeting.
+
+313
+00:17:03,300 --> 00:17:04,800
+Ma Dong: Let's keep watching.
+
+314
+00:17:06,000 --> 00:17:09,888
+Narrator: Open the ZhangLe Fortune
+Path app for more exclusive content.
+
+315
+00:17:11,800 --> 00:17:16,865
+Search "The Shining One" on Zhihu to discuss
+the show and pick up workplace tips.
+
+316
+00:17:19,500 --> 00:17:20,880
+Yimulan: Let's look first.
+
+317
+00:17:20,900 --> 00:17:23,612
+She said we should look and choose first.
+
+318
+00:17:21,000 --> 00:17:26,000
+{\an8}[Meeting times with the founders depend on the order the emails come in]
+
+319
+00:17:25,500 --> 00:17:27,680
+Su Junxin: Shen Xiaohao!
+Shen Zihao: Shen Xiaohao is here.
+
+320
+00:17:27,700 --> 00:17:29,280
+Su Junxin: Do your best, Xiaohao!
+
+321
+00:17:29,300 --> 00:17:30,480
+Shen Zihao: Do our best!
+
+322
+00:17:30,500 --> 00:17:35,480
+Su Junxin: Let's show them that people who
+aren't close can do great work too. OK?
+
+323
+00:17:35,500 --> 00:17:37,080
+Shen Zihao: Not close? You think we're not close?
+
+324
+00:17:37,100 --> 00:17:38,880
+I think we're very close.
+
+325
+00:17:38,900 --> 00:17:41,480
+Su Junxin: No, let them think we're not.
+
+326
+00:17:41,500 --> 00:17:44,080
+Shen Zihao: Right, we're fighting an information war.
+Su Junxin: Yes.
+
+327
+00:17:44,100 --> 00:17:45,480
+Shen Zihao: I like it.
+
+328
+00:17:45,500 --> 00:17:49,080
+Shen Zihao: The market is all about information.
+Xie Zhen: You look happy to be with Su Junxin.
+
+329
+00:17:49,100 --> 00:17:50,680
+Shen Zihao: I am very happy.
+
+330
+00:17:50,700 --> 00:17:53,480
+Xie Zhen: Look at that smile. It's written all over his face.
+
+331
+00:17:53,500 --> 00:17:54,680
+It really is.
+
+332
+00:17:54,700 --> 00:17:55,680
+Su Junxin: I'm very happy too.
+
+333
+00:17:55,700 --> 00:17:58,000
+Xie Zhen: How are you so popular?
+
+334
+00:17:57,000 --> 00:18:01,500
+{\an8}[Popular Xiao Su]
+
+335
+00:18:01,300 --> 00:18:04,680
+Yimulan: The email! Have you all got it?
+
+336
+00:18:04,700 --> 00:18:07,000
+Su Junxin: I've got it.
+
+337
+00:18:07,000 --> 00:18:13,500
+{\an8}[PROJECTS: 1. P, pet supplies company / 2. R, RPA software developer / 3. B, gender-neutral fast-fashion designer brand]
+
+338
+00:18:10,700 --> 00:18:13,080
+Let's read the email.
+
+339
+00:18:13,100 --> 00:18:15,480
+It just struck me. If I understand her right,
+
+340
+00:18:13,700 --> 00:18:20,500
+{\an8}[The groups are choosing their projects]
+
+341
+00:18:15,500 --> 00:18:21,400
+say a pair's CEOs flat out refuse to let
+them invest, then the game's off for them?
+
+342
+00:18:21,000 --> 00:18:26,000
+{\an8}[One of the four groups will be sidelined and miss the mock approval meeting]
+
+343
+00:18:29,300 --> 00:18:33,080
+Xie Zhen: Pet supplies. Fengnan's bound to pick this one.
+Su Junxin: Why?
+
+344
+00:18:31,000 --> 00:18:34,000
+{\an8}[Project 1: pet supplies company]
+
+345
+00:18:33,100 --> 00:18:34,680
+Xie Zhen: Didn't she research pets before?
+
+346
+00:18:34,700 --> 00:18:36,080
+Su Junxin: Did she?
+
+347
+00:18:36,100 --> 00:18:39,280
+Yimulan: But the second one has a lot of material. Did you notice?
+
+348
+00:18:37,000 --> 00:18:40,500
+{\an8}[Project 2: RPA company]
+
+349
+00:18:39,300 --> 00:18:40,480
+Su Junxin: Does it?
+
+350
+00:18:40,500 --> 00:18:43,280
+Xie Zhen: I can't understand any of the material.
+
+351
+00:18:41,000 --> 00:18:44,000
+{\an8}[Highly specialised]
+
+352
+00:18:43,300 --> 00:18:46,600
+Su Junxin: I think project two really suits me and Shen Zihao.
+
+353
+00:18:47,100 --> 00:18:49,080
+Lin Zijian: Why pick robots?
+
+354
+00:18:49,100 --> 00:18:51,080
+Yimulan: He's from an engineering background.
+
+355
+00:18:51,100 --> 00:18:53,282
+Su Junxin: I'm definitely picking this one.
+
+356
+00:18:54,700 --> 00:18:57,529
+I want project two! Nobody fight me for it.
+
+357
+00:18:55,000 --> 00:18:58,000
+{\an8}[Locked on to the RPA company]
+
+358
+00:18:57,900 --> 00:18:59,080
+Xie Zhen: Who'd want project two?
+
+359
+00:18:59,100 --> 00:19:01,871
+You'd have to be daft to fight you for it.
+
+360
+00:19:01,000 --> 00:19:03,500
+{\an8}[Instantly put off]
+
+361
+00:19:03,700 --> 00:19:04,680
+Su Junxin: One and two, then.
+
+362
+00:19:03,700 --> 00:19:09,000
+{\an8}[First choice: RPA company / Second: pet supplies company]
+
+363
+00:19:04,700 --> 00:19:06,680
+Shen Zihao: Robots... Are you OK with robots?
+
+364
+00:19:06,700 --> 00:19:07,680
+Su Junxin: Project two's good.
+
+365
+00:19:07,700 --> 00:19:09,880
+Shen Zihao: Good, I want to do project two as well.
+
+366
+00:19:09,200 --> 00:19:12,000
+{\an8}[They hit it off and decide fast]
+
+367
+00:19:09,900 --> 00:19:11,400
+Su Junxin: Project two, then.
+
+368
+00:19:12,900 --> 00:19:14,080
+Shen Zihao: How's "Junxin" written?
+
+369
+00:19:14,100 --> 00:19:15,753
+"Jun" as in "handsome".
+
+370
+00:19:16,500 --> 00:19:17,880
+Su Junxin: He only just said that he and I...
+
+371
+00:19:17,900 --> 00:19:20,000
+Shen Zihao: I feel we're very close.
+
+372
+00:19:21,000 --> 00:19:25,000
+{\an8}[A bit panicky]
+
+373
+00:19:21,100 --> 00:19:23,480
+That's right, isn't it?
+
+374
+00:19:23,500 --> 00:19:26,906
+Shen Zihao: No problem, is it?
+Su Junxin: No, I'm not speaking to you for three minutes.
+
+375
+00:19:27,000 --> 00:19:30,000
+{\an8}[Loses Xiao Su for three minutes]
+
+376
+00:19:31,000 --> 00:19:34,000
+{\an8}[Shen Zihao and Su Junxin send their email]
+
+377
+00:19:31,900 --> 00:19:33,800
+Shen Zihao: OK, I'm sending it.
+
+378
+00:19:34,700 --> 00:19:36,080
+Lin Zijian: Then we'd better hurry up.
+
+379
+00:19:35,000 --> 00:19:38,000
+{\an8}[Speeding up]
+
+380
+00:19:36,100 --> 00:19:38,680
+Yimulan: Yes, let's choose quickly. Then start reading straight away.
+
+381
+00:19:38,700 --> 00:19:40,680
+Lin Zijian: I think this one's a bit hard to do.
+
+382
+00:19:40,700 --> 00:19:41,880
+Yimulan: Not enough to go on, right?
+
+383
+00:19:41,900 --> 00:19:44,480
+Ma Dong: A pair of brothers in misfortune.
+
+384
+00:19:44,500 --> 00:19:45,480
+Lin Zijian: What else is there?
+
+385
+00:19:45,500 --> 00:19:47,880
+Yimulan: There's robots. Its material seems the most complete.
+
+386
+00:19:47,900 --> 00:19:49,318
+I read it for ages.
+
+387
+00:19:49,700 --> 00:19:51,680
+Lin Zijian: Or just these two. I don't want to do this one.
+
+388
+00:19:51,000 --> 00:19:54,000
+{\an8}[They drop the RPA company]
+
+389
+00:19:51,700 --> 00:19:54,480
+Yimulan: So this one's out of the question? Then I'll send the email.
+
+390
+00:19:54,500 --> 00:19:56,280
+Lin Zijian: Wait. Which one's our priority?
+
+391
+00:19:56,300 --> 00:20:00,080
+Yimulan: Pets or clothes?
+Lin Zijian: Either. Honestly, I'm fine with either.
+
+392
+00:20:00,100 --> 00:20:02,480
+Yimulan: Pets could be our backup, then.
+
+393
+00:20:01,000 --> 00:20:03,600
+{\an8}[First choice: clothing company / Second: pet supplies company]
+
+394
+00:20:02,500 --> 00:20:04,280
+Because comparing pets and clothes...
+
+395
+00:20:03,800 --> 00:20:07,000
+{\an8}[Lin Zijian and Yimulan send their email]
+
+396
+00:20:04,300 --> 00:20:06,400
+Lin Zijian: Up to you.
+
+397
+00:20:06,900 --> 00:20:07,880
+Han Binwei: So, I picked two.
+
+398
+00:20:07,900 --> 00:20:09,080
+Lin Yinggu: The pet one...
+
+399
+00:20:09,100 --> 00:20:10,480
+Han Binwei: Is that OK?
+
+400
+00:20:10,500 --> 00:20:11,480
+And Company B.
+
+401
+00:20:11,500 --> 00:20:12,680
+Lin Yinggu: Just those two, then.
+
+402
+00:20:12,700 --> 00:20:14,280
+Has the email gone out?
+
+403
+00:20:13,000 --> 00:20:17,000
+{\an8}[Han Binwei and Lin Yinggu send their email]
+
+404
+00:20:14,300 --> 00:20:17,400
+Han Binwei: It has.
+Lin Yinggu: Good.
+
+405
+00:20:17,200 --> 00:20:22,000
+{\an8}[SO FAR: Shen & Su: RPA, then pets / Lin & Yimulan: clothing, then pets / Han & Lin: clothing, then pets / Xie & Zhao: ?]
+
+406
+00:20:21,900 --> 00:20:23,680
+Xie Zhen: Fengnan, decided? We need to email.
+
+407
+00:20:23,000 --> 00:20:27,500
+{\an8}[Only Xie Zhen and Zhao Fengnan haven't sent theirs]
+
+408
+00:20:23,700 --> 00:20:26,880
+Zhao Fengnan: It should be fine, really. We can look for a bit longer.
+
+409
+00:20:26,900 --> 00:20:29,141
+Xie Zhen: Isn't there an order of priority?
+
+410
+00:20:29,900 --> 00:20:31,280
+Zhao Fengnan: Let's find a room and talk, OK?
+
+411
+00:20:31,300 --> 00:20:33,080
+Xie Zhen: You mean don't send it yet?
+
+412
+00:20:32,000 --> 00:20:36,000
+{\an8}[Zhao Fengnan insists on discussing it further]
+
+413
+00:20:33,100 --> 00:20:35,880
+Zhao Fengnan: It's fine. We're sure to
+get one. It's only a question of order.
+
+414
+00:20:35,900 --> 00:20:37,024
+A small thing.
+
+415
+00:20:37,900 --> 00:20:39,280
+Ren Jialun: Is she sure to give them one?
+
+416
+00:20:39,300 --> 00:20:41,280
+Chen Zhuoxuan: They didn't listen to the rules properly.
+
+417
+00:20:41,300 --> 00:20:43,080
+Zhao Fengnan: OK, here's how I see it now.
+
+418
+00:20:43,100 --> 00:20:44,680
+We need to look into pets a bit.
+
+419
+00:20:44,700 --> 00:20:49,480
+Your first thought is that it's a
+fast-growing sector, so pets seem all right.
+
+420
+00:20:49,500 --> 00:20:53,080
+But honestly, more people have pets
+now purely because of the pandemic.
+
+421
+00:20:53,100 --> 00:20:56,282
+And this sector is really risky, don't you think?
+
+422
+00:20:58,300 --> 00:21:03,080
+Xie Zhen: There's something we need to
+think about first: they choose us, too.
+
+423
+00:21:03,100 --> 00:21:07,280
+Of these three brands, where do you
+think we have the biggest advantage?
+
+424
+00:21:07,300 --> 00:21:09,280
+First, with the second, we definitely have none,
+
+425
+00:21:09,300 --> 00:21:11,280
+as I have no engineering background.
+
+426
+00:21:11,300 --> 00:21:12,680
+Zhao Fengnan: Neither do I.
+
+427
+00:21:12,700 --> 00:21:16,080
+So why don't we just pick two and skip the middle one?
+
+428
+00:21:13,000 --> 00:21:16,000
+{\an8}[No edge in their backgrounds, so they skip the RPA company]
+
+429
+00:21:16,100 --> 00:21:19,880
+Xie Zhen: I think our first choice has to be the pet one,
+
+430
+00:21:19,000 --> 00:21:24,000
+{\an8}[First choice, for now: pet supplies company]
+
+431
+00:21:19,900 --> 00:21:23,080
+because with fast fashion, we don't really have an edge either.
+
+432
+00:21:23,100 --> 00:21:24,280
+Zhao Fengnan: Yes, true.
+
+433
+00:21:24,300 --> 00:21:26,480
+Xie Zhen: Both of them are consumer businesses.
+
+434
+00:21:26,500 --> 00:21:29,741
+Zhao Fengnan: But don't Yimulan and what's-his-name want it too?
+
+435
+00:21:30,700 --> 00:21:33,400
+Chen Ming: Don't overthink it, just send it!
+
+436
+00:21:35,700 --> 00:21:37,800
+Lin Yinggu: Don't you think this is cute?
+
+437
+00:21:38,300 --> 00:21:39,953
+Han Binwei: I think it's very cute.
+
+438
+00:21:43,500 --> 00:21:44,880
+Chen Zhuoxuan: So cute!
+
+439
+00:21:44,900 --> 00:21:47,280
+Han Binwei: Let's prepare the questions we'll ask him.
+
+440
+00:21:47,300 --> 00:21:48,880
+Lin Yinggu: These can be deleted.
+
+441
+00:21:48,900 --> 00:21:50,280
+Han Binwei: I know, but in any case...
+
+442
+00:21:50,300 --> 00:21:52,600
+Lin Yinggu: In any case... Han Binwei!
+
+443
+00:21:53,900 --> 00:21:55,280
+Han Binwei: So do you really hate me?
+
+444
+00:21:55,300 --> 00:21:56,680
+How did we end up together?
+
+445
+00:21:56,700 --> 00:21:59,880
+Lin Yinggu: I don't hate you. I think
+they put us together because you hate me.
+
+446
+00:21:59,900 --> 00:22:01,880
+Han Binwei: I don't hate you.
+Lin Yinggu: But you criticise me!
+
+447
+00:22:01,900 --> 00:22:03,080
+And I always praise you.
+
+448
+00:22:03,100 --> 00:22:06,165
+Ask them whether I praise you behind your back.
+
+449
+00:22:08,100 --> 00:22:09,880
+Lin Yinggu: What's so funny?
+Chen Zhuoxuan: They're so sweet together!
+
+450
+00:22:09,900 --> 00:22:12,480
+Lin Yinggu: What's so funny?
+Han Binwei: I get it, little brother. Thanks for telling me.
+
+451
+00:22:12,500 --> 00:22:16,388
+Lin Yinggu: He's laughing because he
+wants to stir up trouble between us.
+
+452
+00:22:20,900 --> 00:22:23,080
+Lin Zijian: What they chose...
+Yimulan: She must want the clothes!
+
+453
+00:22:23,100 --> 00:22:25,800
+Think about it. It's Sister Han!
+
+454
+00:22:28,900 --> 00:22:30,280
+Lin Yinggu: About Sister Han's background...
+
+455
+00:22:30,300 --> 00:22:36,080
+Our Sister Han was on a joint programme between
+a certain brand and a Paris business school,
+
+456
+00:22:36,100 --> 00:22:38,680
+the on... well, one of the few Asians on it.
+
+457
+00:22:38,700 --> 00:22:41,880
+So her insight into the fashion industry runs very deep.
+
+458
+00:22:39,000 --> 00:22:42,000
+{\an8}[So proud]
+
+459
+00:22:41,900 --> 00:22:45,082
+Whatever you do, don't fight us for this project.
+
+460
+00:22:43,000 --> 00:22:48,000
+{\an8}[Impressive! We bow to you]
+
+461
+00:22:45,700 --> 00:22:47,480
+Chen Ming: They're all in audience mode.
+
+462
+00:22:47,500 --> 00:22:50,400
+Lin Zijian: Impressive.
+Hu Lan: A round of applause, brothers.
+
+463
+00:22:51,000 --> 00:22:56,000
+{\an8}[Two groups with identical choices: clothing first, then pets]
+
+464
+00:22:55,300 --> 00:22:57,880
+Yimulan: We'll win on likeability.
+
+465
+00:22:57,900 --> 00:22:59,480
+Han Binwei: I think that could work.
+
+466
+00:22:59,500 --> 00:23:00,680
+Yimulan: You do, Sister?
+
+467
+00:23:00,700 --> 00:23:02,294
+Han Binwei: I think it'll be fine.
+
+468
+00:23:10,700 --> 00:23:13,080
+Zhao Fengnan: What's wrong?
+Xie Zhen: The pet one's closed already.
+
+469
+00:23:11,000 --> 00:23:14,500
+{\an8}[The pet supplies company is already full]
+
+470
+00:23:13,100 --> 00:23:14,480
+Zhao Fengnan: Why?
+
+471
+00:23:14,500 --> 00:23:16,680
+Xie Zhen: She said it goes in order, so...
+
+472
+00:23:16,700 --> 00:23:17,680
+Qin Qin: Not sent yet?
+
+473
+00:23:17,700 --> 00:23:21,280
+Xie Zhen: No, because Fengnan said she
+wanted to think about it some more.
+
+474
+00:23:21,300 --> 00:23:22,280
+Qin Qin: Right, no problem.
+
+475
+00:23:22,300 --> 00:23:26,280
+Xie Zhen: I mean, the order only affects who meets them first, right?
+Qin Qin: Not necessarily.
+
+476
+00:23:26,300 --> 00:23:28,880
+Each company sees three groups at most.
+
+477
+00:23:27,000 --> 00:23:31,000
+{\an8}[Meeting time is limited: three groups at most per founder]
+
+478
+00:23:28,900 --> 00:23:31,788
+The pet supplies company can't see any more.
+
+479
+00:23:34,700 --> 00:23:36,680
+Chen Zhuoxuan: She said that when she gave the rules.
+
+480
+00:23:36,700 --> 00:23:39,080
+Hu Lan: There are only four groups in all.
+
+481
+00:23:39,100 --> 00:23:40,680
+Zhao Fengnan: What do we do?
+
+482
+00:23:40,700 --> 00:23:42,680
+Xie Zhen: Nothing we can do. Hurry up and choose.
+
+483
+00:23:42,700 --> 00:23:44,800
+Zhao Fengnan: So only the other two are left?
+Xie Zhen: Yes.
+
+484
+00:23:47,300 --> 00:23:49,200
+Xie Zhen: I should have sent it just now.
+Zhao Fengnan: Yes.
+
+485
+00:23:52,500 --> 00:23:55,280
+Ma Dong: Why does this always happen to them?
+
+486
+00:23:55,300 --> 00:23:58,280
+Chen Ming: Never mind that now. There are only two left, just send it!
+
+487
+00:23:58,300 --> 00:24:03,080
+Zhao Fengnan: Wait. Can we go and talk to someone? Who chose the pet one?
+Xie Zhen: I don't know.
+
+488
+00:24:03,100 --> 00:24:05,480
+I asked Ms Qin, and she said we can't choose it.
+
+489
+00:24:05,500 --> 00:24:08,600
+You go. I'll come with you.
+
+490
+00:24:11,500 --> 00:24:15,329
+Zhao Fengnan: Did anyone choose pets
+without making it their first choice?
+
+491
+00:24:17,900 --> 00:24:19,080
+Did you two as well?
+
+492
+00:24:19,100 --> 00:24:20,280
+Shen Zihao: We did. Why?
+
+493
+00:24:20,300 --> 00:24:21,680
+Zhao Fengnan: Is pets your first choice?
+
+494
+00:24:21,700 --> 00:24:23,080
+If not, could you swap with us?
+
+495
+00:24:23,100 --> 00:24:25,880
+Zhao Fengnan: Please!
+Shen Zihao: What do you mean, swap?
+
+496
+00:24:25,900 --> 00:24:29,280
+Zhao Fengnan: We want pets too. We'd like it as our first choice.
+
+497
+00:24:29,300 --> 00:24:31,129
+Please, we're begging you.
+
+498
+00:24:39,500 --> 00:24:42,880
+Shen Zihao: All right, then. I'll tell
+Junxin, and I'll talk to Ms Qin Qin.
+
+499
+00:24:42,000 --> 00:24:45,000
+{\an8}[They'll find their teammate and go to the mentor together]
+
+500
+00:24:42,900 --> 00:24:44,880
+Zhao Fengnan: Please, I'm begging you.
+
+501
+00:24:44,900 --> 00:24:47,400
+Shen Zihao: Where's Junxin?
+
+502
+00:24:47,900 --> 00:24:48,880
+Zhao Fengnan: We're begging you both.
+
+503
+00:24:48,900 --> 00:24:51,080
+Shen Zihao: OK, no problem.
+Xie Zhen: Su Junxin.
+
+504
+00:24:51,100 --> 00:24:53,480
+Zhao Fengnan: It's OK, they agreed!
+Su Junxin: I knew I'd let you two have it.
+
+505
+00:24:53,500 --> 00:24:54,880
+Ma Dong: Now that's big-hearted.
+
+506
+00:24:54,900 --> 00:24:56,000
+Shen Zihao: Ms Qin,
+
+507
+00:24:57,500 --> 00:25:00,153
+we're giving our second project to them.
+
+508
+00:25:02,300 --> 00:25:04,880
+Zhao Fengnan: We hadn't agreed it properly. It really was our fault.
+
+509
+00:25:04,900 --> 00:25:09,680
+We didn't realise places were limited.
+We thought anyone who chose it would get it.
+
+510
+00:25:09,700 --> 00:25:13,280
+So we wanted to get to know the companies
+first and then choose carefully.
+
+511
+00:25:13,300 --> 00:25:16,800
+We're really sorry. Could you make an exception?
+
+512
+00:25:23,100 --> 00:25:25,880
+Qin Qin: Then send me another email with the correction.
+
+513
+00:25:25,900 --> 00:25:26,880
+Zhao Fengnan: OK.
+
+514
+00:25:26,900 --> 00:25:28,480
+Thank you so much.
+
+515
+00:25:28,500 --> 00:25:29,880
+Shen Zihao: Thank you, Ms Qin.
+
+516
+00:25:29,900 --> 00:25:31,080
+Chen Ming: She let them off after all.
+
+517
+00:25:31,100 --> 00:25:32,280
+Zhao Fengnan: I nearly cried.
+
+518
+00:25:32,000 --> 00:25:37,000
+{\an8}[Thank you, thank you, thank you...]
+
+519
+00:25:32,300 --> 00:25:37,000
+Really, thank you both. Thank you so much.
+
+520
+00:25:37,300 --> 00:25:40,080
+Right. I nearly cried!
+
+521
+00:25:40,100 --> 00:25:41,880
+Su Junxin: I could see you were about to.
+
+522
+00:25:41,900 --> 00:25:43,880
+Zhao Fengnan: I really was in despair.
+
+523
+00:25:43,900 --> 00:25:45,680
+Shen Zihao: So the clothes one still isn't full?
+
+524
+00:25:45,700 --> 00:25:48,280
+Zhao Fengnan: No. Choose, quick, or it'll be too late.
+
+525
+00:25:48,300 --> 00:25:49,880
+Su Junxin: I don't really want the clothes one.
+
+526
+00:25:49,900 --> 00:25:52,080
+Shen Zihao: You mean you don't want it at all?
+
+527
+00:25:52,100 --> 00:25:54,680
+Zhao Fengnan: Then you could also just choose one, I think.
+
+528
+00:25:54,700 --> 00:25:57,080
+But with only one, you'd be giving up a chance.
+
+529
+00:25:57,100 --> 00:25:59,200
+Su Junxin: None of you chose that one?
+
+530
+00:25:59,700 --> 00:26:02,480
+Zhao Fengnan: We could leave it out too.
+
+531
+00:26:02,500 --> 00:26:06,480
+Su Junxin: Then let's just choose one:
+the robotic process automation company.
+
+532
+00:26:04,000 --> 00:26:07,500
+{\an8}[Shen Zihao and Su Junxin pick only the RPA company]
+
+533
+00:26:06,500 --> 00:26:09,565
+Zhao Fengnan: So now both our groups send a correction email.
+
+534
+00:26:08,000 --> 00:26:11,800
+{\an8}[CORRECTIONS: Shen & Su: RPA only / Xie & Zhao: pets first, then clothing]
+
+535
+00:26:12,000 --> 00:26:15,000
+{\an8}[All four groups' emails are in]
+
+536
+00:26:15,500 --> 00:26:20,000
+{\an8}[The mentor will match the founders' time with the interns' priorities]
+
+537
+00:26:19,700 --> 00:26:20,680
+That scared me to death.
+
+538
+00:26:20,700 --> 00:26:23,680
+Xie Zhen: It's OK. False alarm.
+Zhao Fengnan: Honestly,
+
+539
+00:26:23,700 --> 00:26:27,680
+mostly because you kept saying we should send
+it, and if it had been because I didn't...
+
+540
+00:26:27,700 --> 00:26:31,280
+Xie Zhen: No, it really was our joint decision not to send it.
+
+541
+00:26:31,300 --> 00:26:32,880
+I think that's what a team is.
+
+542
+00:26:32,900 --> 00:26:34,480
+Zhao Fengnan: OK, let's do our best.
+
+543
+00:26:34,500 --> 00:26:35,480
+I think we can do it.
+
+544
+00:26:35,500 --> 00:26:38,200
+Xie Zhen: We meet them this afternoon, right?
+
+545
+00:26:39,100 --> 00:26:41,880
+Zhao Fengnan: Keep an eye on the email. I can't open my inbox.
+
+546
+00:26:41,900 --> 00:26:45,600
+I think she'll send us the confirmed time.
+
+547
+00:26:48,000 --> 00:26:51,800
+{\an8}[Meeting schedule for interns and founders]
+
+548
+00:26:51,700 --> 00:26:53,400
+Got it.
+
+549
+00:26:52,000 --> 00:26:57,000
+{\an8}[RPA: Shen & Su / Clothing: Han & Lin, Lin & Yimulan, Xie & Zhao / Pets: Xie & Zhao, Lin & Yimulan, Han & Lin]
+
+550
+00:27:00,000 --> 00:27:04,500
+{\an8}[The four groups set off to meet the founders in turn]
+
+551
+00:27:12,900 --> 00:27:15,080
+Zhao Fengnan: So much!
+Xie Zhen: I printed a few extra copies.
+
+552
+00:27:15,100 --> 00:27:17,480
+Han Binwei: Next... I think we can leave the team till later,
+
+553
+00:27:17,500 --> 00:27:19,800
+and ask about the shops later too.
+
+554
+00:27:22,700 --> 00:27:26,588
+Narrator: Open the ZhangLe Fortune
+Path app for more exclusive content.
+
+555
+00:27:28,000 --> 00:27:34,300
+[Channel promos: Lizhi News app, Sina Entertainment]
+
+556
+00:27:35,000 --> 00:27:40,000
+{\an8}[Their first time face to face with founders. How will the interns do?]
+
+557
+00:27:40,100 --> 00:27:41,680
+Ma Dong: Shen Zihao scored points there, no?
+
+558
+00:27:41,700 --> 00:27:42,880
+Chen Ming: He did.
+
+559
+00:27:42,900 --> 00:27:45,200
+Ma Dong: He was big-hearted.
+
+560
+00:27:46,000 --> 00:27:49,000
+{\an8}[Big-hearted]
+
+561
+00:27:46,900 --> 00:27:48,880
+Chen Zhuoxuan: He's grown!
+Chen Ming: And he's been through it himself.
+
+562
+00:27:48,900 --> 00:27:51,480
+Chen Ming: Last time, he was the one who got turned down.
+Ren Jialun: Yes, it was him.
+
+563
+00:27:51,500 --> 00:27:53,480
+Ma Dong: Right.
+Chen Ming: He knows how it feels,
+
+564
+00:27:53,500 --> 00:27:55,880
+and couldn't bear to put a girl through it again.
+
+565
+00:27:55,900 --> 00:27:58,280
+Li Hao: "The world kisses me with pain, I answer with song."
+
+566
+00:27:58,300 --> 00:28:05,080
+Chen Zhuoxuan: But I also think it's because
+they already had their own first choice.
+
+567
+00:28:05,100 --> 00:28:06,480
+This was just their second.
+
+568
+00:28:06,500 --> 00:28:10,280
+Ren Jialun: Yes, people...
+Chen Ming: You're so rational. Rational to the extreme.
+
+569
+00:28:08,000 --> 00:28:11,000
+{\an8}[Rational man]
+
+570
+00:28:10,300 --> 00:28:11,680
+Purely rational analysis!
+
+571
+00:28:11,700 --> 00:28:14,706
+Li Hao: Everything she says hits the nail on the head.
+
+572
+00:28:17,100 --> 00:28:19,480
+Ma Dong: Is there real friendship at work?
+
+573
+00:28:19,500 --> 00:28:21,080
+Chen Ming: There is. Quite a lot, actually.
+
+574
+00:28:21,100 --> 00:28:22,480
+Ren Jialun: I do have real friends.
+
+575
+00:28:22,500 --> 00:28:29,200
+But I'd really rather my best, truest friend
+wasn't a colleague or in my line of work.
+
+576
+00:28:28,000 --> 00:28:31,000
+{\an8}[Why not?]
+
+577
+00:28:31,500 --> 00:28:35,880
+Because sometimes you'll both end up fighting for the same thing,
+
+578
+00:28:32,000 --> 00:28:35,000
+{\an8}[Friendship at work]
+
+579
+00:28:35,900 --> 00:28:39,080
+or running into the same opportunity.
+
+580
+00:28:39,100 --> 00:28:41,880
+Ma Dong: Then if it really were as you
+say, and there was only one chance,
+
+581
+00:28:41,900 --> 00:28:43,788
+would you let them have it?
+
+582
+00:28:45,500 --> 00:28:46,880
+Ren Jialun: With my personality, I could,
+
+583
+00:28:46,900 --> 00:28:48,880
+because I think I'm capable of getting another.
+
+584
+00:28:48,900 --> 00:28:53,200
+Ma Dong: Big-hearted! 100%. Truly big-hearted.
+
+585
+00:28:54,000 --> 00:28:57,000
+{\an8}[I disagree]
+
+586
+00:28:54,300 --> 00:28:56,541
+Chen Zhuoxuan: I don't think I could give it up.
+
+587
+00:28:58,500 --> 00:28:59,480
+Li Hao: Not even a best friend.
+
+588
+00:28:59,500 --> 00:29:00,880
+Chen Zhuoxuan: You compete fairly.
+
+589
+00:29:00,000 --> 00:29:03,500
+{\an8}[Pro fair competition]
+
+590
+00:29:00,900 --> 00:29:03,847
+I think that's respecting a good opportunity.
+
+591
+00:29:04,500 --> 00:29:06,480
+Ma Dong: Everyone's different.
+
+592
+00:29:06,500 --> 00:29:08,880
+Chen Zhuoxuan: Everyone's personality leads to different choices.
+
+593
+00:29:08,900 --> 00:29:11,680
+Ma Dong: Friendship and work don't clash.
+
+594
+00:29:10,000 --> 00:29:13,000
+{\an8}[Friendship and work don't clash]
+
+595
+00:29:11,700 --> 00:29:13,000
+Not in the least.
+
+596
+00:29:13,700 --> 00:29:17,480
+Come on, let's see the interns go and meet the company founders.
+
+597
+00:29:17,500 --> 00:29:19,080
+I'm really quite...
+
+598
+00:29:19,100 --> 00:29:21,400
+Li Hao: Looking forward to it.
+
+599
+00:29:24,000 --> 00:29:28,500
+{\an8}[Meeting place: Luofei]
+
+600
+00:29:33,700 --> 00:29:34,880
+Zhao Fengnan: Hello, Mr Ma.
+
+601
+00:29:34,900 --> 00:29:37,000
+Mr Ma: Hello.
+
+602
+00:29:36,000 --> 00:29:40,500
+{\an8}[Mr Ma, CEO of a full-range pet supplies company]
+
+603
+00:29:38,100 --> 00:29:39,880
+Ma Dong: Pet supplies.
+Li Hao: Mr Ma.
+
+604
+00:29:39,900 --> 00:29:41,480
+Mr Ma: Hello.
+Zhao Fengnan: Hello, I'm Zhao Fengnan.
+
+605
+00:29:41,500 --> 00:29:43,880
+Mr Ma: Hello, please sit.
+Zhao Fengnan: Thank you. This is my card.
+
+606
+00:29:43,900 --> 00:29:46,280
+Mr Ma: OK.
+Xie Zhen: Hello, Mr Ma. I'm Xie Zhen.
+
+607
+00:29:46,300 --> 00:29:47,480
+Mr Ma: Hello, please sit.
+
+608
+00:29:47,500 --> 00:29:49,000
+Zhao Fengnan: Thank you.
+
+609
+00:29:52,700 --> 00:29:55,118
+Did you choose this place for today?
+
+610
+00:29:56,700 --> 00:29:57,680
+Mr Ma: Yes, I chose it.
+
+611
+00:29:57,700 --> 00:29:58,680
+Zhao Fengnan: Why here?
+
+612
+00:29:58,700 --> 00:30:01,480
+Mr Ma: Because I like places with big windows.
+
+613
+00:30:01,500 --> 00:30:04,480
+Zhao Fengnan: I like them too. The glass, is it?
+
+614
+00:30:04,500 --> 00:30:05,800
+Mr Ma: Yes.
+
+615
+00:30:06,500 --> 00:30:10,600
+Today I'd like to split our conversation into two main parts.
+
+616
+00:30:10,000 --> 00:30:14,000
+{\an8}[Pleasantries over, down to business]
+
+617
+00:30:11,900 --> 00:30:14,480
+The first is just to get to know each other better.
+
+618
+00:30:14,500 --> 00:30:19,080
+I'll find out about you, and you've probably
+prepared lots of questions about us.
+
+619
+00:30:19,100 --> 00:30:24,280
+In the second part, I'll ask more of the
+professional questions I want answered.
+
+620
+00:30:24,300 --> 00:30:25,680
+Zhao Fengnan: Of course, no problem.
+
+621
+00:30:25,700 --> 00:30:30,329
+Xie Zhen: OK.
+Mr Ma: Then let's start with brief self-introductions from you two.
+
+622
+00:30:31,300 --> 00:30:34,200
+Xie Zhen: Why does this suddenly feel like a job interview?
+Zhao Fengnan: Yes.
+
+623
+00:30:37,100 --> 00:30:39,680
+I'll go first, then. I'm Zhao Fengnan,
+
+624
+00:30:39,700 --> 00:30:43,080
+and I'm currently a student at Johns Hopkins.
+
+625
+00:30:43,100 --> 00:30:46,080
+I'm very interested in your company
+
+626
+00:30:46,100 --> 00:30:48,680
+and I'd like to learn about your industry.
+
+627
+00:30:48,700 --> 00:30:50,600
+We can take our time.
+
+628
+00:30:52,500 --> 00:30:56,680
+Xie Zhen: Hello, Mr Ma. I'm Xie Zhen,
+a postgraduate at the University of Cambridge.
+
+629
+00:30:56,700 --> 00:30:58,480
+I'm studying real estate finance,
+
+630
+00:30:58,500 --> 00:31:02,080
+and I'd like to learn about your company.
+
+631
+00:31:02,100 --> 00:31:09,000
+Mr Ma: Are you interested in us because
+of the pets, or because of the company?
+
+632
+00:31:12,900 --> 00:31:14,080
+Zhao Fengnan: Both, I think.
+
+633
+00:31:14,100 --> 00:31:18,680
+Because in an earlier internship, I looked
+into the pet industry professionally.
+
+634
+00:31:18,700 --> 00:31:21,480
+I was interning at a company in the US.
+
+635
+00:31:21,500 --> 00:31:27,280
+I know your company puts a lot of emphasis
+on being global, not staying within China.
+
+636
+00:31:27,300 --> 00:31:33,000
+So I'm also curious how you see the
+pet industry in different countries.
+
+637
+00:31:34,100 --> 00:31:36,880
+Mr Ma: And you?
+Xie Zhen: I have a pet myself,
+
+638
+00:31:36,900 --> 00:31:39,200
+Xie Zhen: and I feel...
+Mr Ma: A cat or a dog?
+
+639
+00:31:39,500 --> 00:31:40,080
+Xie Zhen: A dog.
+
+640
+00:31:40,100 --> 00:31:44,680
+And my own feeling is that the pet economy has real potential to grow.
+
+641
+00:31:44,700 --> 00:31:48,880
+Being a pet owner myself, I understand how the consumers think.
+
+642
+00:31:48,900 --> 00:31:53,280
+And with the market as a whole, with consumption upgrading and so on,
+
+643
+00:31:53,300 --> 00:31:57,400
+the industry seems full of promise.
+
+644
+00:31:58,500 --> 00:32:01,680
+Mr Ma: When we face investors, there's one rather big problem.
+
+645
+00:32:01,700 --> 00:32:05,200
+Most of them have never lived with animals.
+
+646
+00:32:02,000 --> 00:32:05,000
+{\an8}[He raises what puzzles him]
+
+647
+00:32:06,300 --> 00:32:11,480
+So they easily get the wrong idea: that I'm
+too wrapped up in my own love of animals,
+
+648
+00:32:11,500 --> 00:32:13,680
+and that I'm deluded about the industry.
+
+649
+00:32:13,700 --> 00:32:15,280
+Mr Ma: But that's their delusion.
+Zhao Fengnan: Right.
+
+650
+00:32:15,300 --> 00:32:22,080
+Mr Ma: So in the work ahead of us, handling that
+kind of doubt, and the emotion in it, matters most.
+
+651
+00:32:20,000 --> 00:32:23,500
+{\an8}[He values communicating with investors]
+
+652
+00:32:22,100 --> 00:32:24,480
+Xie Zhen: I think you can rest easy on that. We're both...
+
+653
+00:32:24,500 --> 00:32:25,680
+Zhao Fengnan: We both have pets.
+
+654
+00:32:25,700 --> 00:32:27,080
+Xie Zhen: We really love pets.
+
+655
+00:32:27,100 --> 00:32:29,480
+Mr Ma: But that's what worries me a bit.
+
+656
+00:32:29,500 --> 00:32:33,280
+I'm afraid you'll make the same mistake I used to make
+
+657
+00:32:33,300 --> 00:32:35,880
+and show too much of your love for animals.
+
+658
+00:32:35,900 --> 00:32:39,880
+Then they'll wrongly think it's just the three of us who love animals,
+
+659
+00:32:39,900 --> 00:32:41,480
+and not something everyone agrees on.
+
+660
+00:32:41,500 --> 00:32:50,280
+Xie Zhen: But I think a lot of industry
+research contains quite solid evidence
+
+661
+00:32:42,000 --> 00:32:45,000
+{\an8}[Both jumping in at once]
+
+662
+00:32:50,300 --> 00:32:51,880
+proving that it does exist,
+
+663
+00:32:51,900 --> 00:32:54,080
+that it isn't just a delusion the three of us share.
+
+664
+00:32:54,100 --> 00:32:57,680
+Because I've read things like industry white papers.
+
+665
+00:32:57,700 --> 00:33:00,480
+The overall trend is that it's still growing very fast.
+
+666
+00:33:00,500 --> 00:33:04,680
+And I think the pet market is doing
+very well in lower-tier cities, too.
+
+667
+00:33:04,700 --> 00:33:08,480
+Spending on pet supplies is now shifting
+towards second- and third-tier cities.
+
+668
+00:33:08,500 --> 00:33:12,880
+So the market's huge potential is there for everyone to see.
+
+669
+00:33:10,000 --> 00:33:13,000
+{\an8}[Handled with ease]
+
+670
+00:33:12,900 --> 00:33:16,480
+Mr Ma: Since you've told me not to worry
+about it, let me put it to you now.
+
+671
+00:33:16,500 --> 00:33:21,480
+For example: all people drink water. Agreed?
+
+672
+00:33:21,500 --> 00:33:23,480
+If you're human, you drink water.
+
+673
+00:33:23,500 --> 00:33:24,880
+But animals are different.
+
+674
+00:33:24,900 --> 00:33:29,800
+To someone who's never lived with an
+animal, a pet product means nothing.
+
+675
+00:33:31,700 --> 00:33:34,680
+Faced with that kind of doubt, how would you argue back?
+
+676
+00:33:34,700 --> 00:33:37,080
+Giving them data certainly won't be enough.
+
+677
+00:33:37,100 --> 00:33:39,280
+Zhao Fengnan: I think, first of all, it's like this.
+
+678
+00:33:39,300 --> 00:33:42,480
+I know that your company, and many in the pet industry,
+
+679
+00:33:42,500 --> 00:33:46,680
+have a central theme: animals fill the gap left by human loneliness.
+
+680
+00:33:46,700 --> 00:33:50,280
+And I think more and more people feel this way:
+
+681
+00:33:50,300 --> 00:33:54,080
+that, to some extent, pets and humans are equals.
+
+682
+00:33:54,100 --> 00:33:55,680
+They're living beings, and so are we.
+
+683
+00:33:55,700 --> 00:33:59,680
+They have an ecosystem of their own, just as humans do.
+
+684
+00:33:59,700 --> 00:34:03,080
+Your company stresses diversity, and I think that's really good.
+
+685
+00:34:03,100 --> 00:34:07,480
+So we need a really big-picture idea: building an ecosystem,
+
+686
+00:34:07,500 --> 00:34:13,080
+instead of being tied down to "today I make litter trays".
+
+687
+00:34:08,000 --> 00:34:12,500
+{\an8}[Persuading from the big picture]
+
+688
+00:34:13,100 --> 00:34:17,480
+I think if you expand outwards with a big-picture vision like that,
+
+689
+00:34:17,500 --> 00:34:20,880
+then you have a complete answer to
+why you're in so many product areas.
+
+690
+00:34:20,900 --> 00:34:24,680
+It's not just because any single category is too small.
+
+691
+00:34:24,700 --> 00:34:27,588
+I think that way of thinking is too limited.
+
+692
+00:34:28,900 --> 00:34:30,800
+Mr Ma: OK, I've got the picture.
+
+693
+00:34:29,500 --> 00:34:32,000
+{\an8}[Will he choose this pair?]
+
+694
+00:34:32,200 --> 00:34:35,000
+{\an8}[Group two]
+
+695
+00:34:36,100 --> 00:34:40,080
+I'd like to give each of you a minute
+or so for a brief self-introduction.
+
+696
+00:34:38,000 --> 00:34:41,000
+{\an8}[He still sets the pace]
+
+697
+00:34:40,100 --> 00:34:40,800
+OK.
+
+698
+00:34:41,300 --> 00:34:42,280
+Yimulan: I'm Yimulan Shataer,
+
+699
+00:34:42,300 --> 00:34:45,080
+a graduate of Yuanpei College, Peking University.
+
+700
+00:34:45,100 --> 00:34:47,880
+I feel I can offer you very professional knowledge.
+
+701
+00:34:47,900 --> 00:34:49,880
+And not just me, but my team too.
+
+702
+00:34:49,900 --> 00:34:51,880
+I have two cats of my own,
+
+703
+00:34:51,900 --> 00:34:55,000
+and a border collie.
+
+704
+00:34:55,500 --> 00:34:56,880
+Mr Ma: Two cats and a dog, right?
+
+705
+00:34:56,900 --> 00:35:02,280
+Yimulan: Yes. So I'm passionate about this,
+and I sincerely hope to work with you.
+
+706
+00:35:02,300 --> 00:35:05,880
+Mainly because the pet world, cats, has given me more love,
+
+707
+00:35:05,900 --> 00:35:09,400
+and so often made me feel warmth.
+
+708
+00:35:10,300 --> 00:35:14,365
+So I didn't hesitate to choose this industry, and to choose you.
+
+709
+00:35:14,700 --> 00:35:15,600
+Mr Ma: Good.
+
+710
+00:35:15,900 --> 00:35:16,800
+Your turn.
+
+711
+00:35:17,700 --> 00:35:18,680
+Lin Zijian: I'm Lin Zijian.
+
+712
+00:35:18,700 --> 00:35:25,880
+I graduated from Brandeis University in the
+US, with bachelor's and master's degrees.
+
+713
+00:35:25,900 --> 00:35:29,280
+I came back to China in September,
+
+714
+00:35:29,300 --> 00:35:32,880
+and the first thing I did, in the quarantine hotel, was buy a cat.
+
+715
+00:35:32,000 --> 00:35:35,000
+{\an8}[All pet owners]
+
+716
+00:35:32,900 --> 00:35:37,880
+I'm very optimistic about this industry, and I love pets.
+
+717
+00:35:37,900 --> 00:35:38,600
+Yes.
+
+718
+00:35:39,300 --> 00:35:40,480
+Chen Zhuoxuan: They all have pets.
+
+719
+00:35:40,500 --> 00:35:44,400
+Mr Ma: Our ultimate ideal is that people should live with animals.
+
+720
+00:35:45,700 --> 00:35:48,882
+So first of all: why do people live with animals?
+
+721
+00:35:46,000 --> 00:35:50,500
+{\an8}[A sudden question]
+
+722
+00:35:52,500 --> 00:35:59,400
+Lin Zijian: I think that, biologically speaking, humans feel lonely.
+
+723
+00:36:00,000 --> 00:36:06,500
+{\an8}[To relieve inner loneliness]
+
+724
+00:36:00,500 --> 00:36:03,480
+So if they want a living companion,
+
+725
+00:36:03,500 --> 00:36:07,080
+they'll usually choose to buy an animal, a pet.
+
+726
+00:36:07,100 --> 00:36:10,000
+Mr Ma: For me, that answer isn't enough.
+
+727
+00:36:08,000 --> 00:36:11,000
+{\an8}[Not satisfied]
+
+728
+00:36:11,300 --> 00:36:13,680
+People are lonely, I agree.
+
+729
+00:36:13,700 --> 00:36:18,080
+Mr Ma: But there are countless ways to relieve loneliness.
+Lin Zijian: Right.
+
+730
+00:36:18,100 --> 00:36:20,000
+Mr Ma: Right? So why an animal?
+
+731
+00:36:23,300 --> 00:36:24,480
+Yimulan: Lots of reasons, I think.
+
+732
+00:36:24,500 --> 00:36:27,480
+First, of course, the pressures of life keep growing.
+
+733
+00:36:27,500 --> 00:36:32,400
+And people are growing more and more
+distant from each other, as I see it.
+
+734
+00:36:32,900 --> 00:36:38,800
+But cats and dogs won't leave us or betray
+us, and they'll always be at our side.
+
+735
+00:36:40,500 --> 00:36:44,080
+When I get home, I always spend all my time with mine.
+
+736
+00:36:44,100 --> 00:36:48,280
+I think it isn't one-way between
+people and animals. It goes both ways.
+
+737
+00:36:48,300 --> 00:36:55,480
+So I think a big reason people keep cats
+and dogs now is that they have feelings.
+
+738
+00:36:55,500 --> 00:36:58,280
+They're not just objects.
+
+739
+00:36:58,300 --> 00:37:02,600
+The way I see it, they matter as much as family.
+
+740
+00:37:03,500 --> 00:37:05,212
+Mr Ma: What worries me is this.
+
+741
+00:37:04,000 --> 00:37:07,000
+{\an8}[Uneasy]
+
+742
+00:37:07,300 --> 00:37:11,280
+When you face investors or financial institutions,
+
+743
+00:37:11,300 --> 00:37:15,306
+you can't express too much of your personal needs and emotions.
+
+744
+00:37:14,000 --> 00:37:17,000
+{\an8}[Both turned down at once]
+
+745
+00:37:16,100 --> 00:37:17,880
+Look at how I'd answer this question.
+
+746
+00:37:17,900 --> 00:37:23,080
+To me, two very big underlying forces are at work.
+
+747
+00:37:22,000 --> 00:37:26,000
+{\an8}[Starting from philosophy]
+
+748
+00:37:23,100 --> 00:37:26,480
+First, the philosophy that speaks to
+how you and I live is sorely lacking.
+
+749
+00:37:26,500 --> 00:37:30,280
+That's left us all with something missing, something hollow inside.
+
+750
+00:37:30,300 --> 00:37:31,480
+We all have our problems.
+
+751
+00:37:31,500 --> 00:37:33,280
+Li Hao: Mr Ma's giving a live lesson!
+
+752
+00:37:33,300 --> 00:37:35,680
+Mr Ma: Second, it's because our lives are now so good.
+
+753
+00:37:35,700 --> 00:37:37,080
+This country's grown so well.
+
+754
+00:37:36,000 --> 00:37:40,500
+{\an8}[Analysing it from sociology]
+
+755
+00:37:37,100 --> 00:37:40,280
+Our feelings for any one individual have grown thin.
+
+756
+00:37:40,300 --> 00:37:43,680
+Bonds between people have been diluted
+by the explosion of information.
+
+757
+00:37:43,700 --> 00:37:47,353
+So deep down, all of us have a very big space left empty.
+
+758
+00:37:48,500 --> 00:37:54,000
+At that point, maybe having a person with
+you, or an animal with you, is enough.
+
+759
+00:37:54,500 --> 00:37:58,680
+I've felt deeply for myself what an
+animal can bring me on that journey.
+
+760
+00:37:58,700 --> 00:38:05,280
+So, given the logic of economic
+efficiency that comes with urbanisation,
+
+761
+00:38:05,300 --> 00:38:09,480
+I can say for certain that our country of 1.3 billion people
+
+762
+00:38:09,500 --> 00:38:13,200
+will have the highest pet ownership in the world.
+
+763
+00:38:14,100 --> 00:38:18,080
+I think it's a trend, a trend in how our emotions are developing.
+
+764
+00:38:18,100 --> 00:38:22,480
+So I put it very simply: China's number one
+pet company will be the world's number one.
+
+765
+00:38:22,500 --> 00:38:24,918
+Chen Ming: The two of them can't get a word in.
+
+766
+00:38:27,900 --> 00:38:32,400
+Chen Zhuoxuan: This pet boss is a philosopher.
+
+767
+00:38:32,000 --> 00:38:35,000
+{\an8}[Group three]
+
+768
+00:38:34,300 --> 00:38:35,280
+Han Binwei: I'm Han Binwei.
+
+769
+00:38:35,300 --> 00:38:39,776
+I'm representing our company to have
+a simple chat and get to know you.
+
+770
+00:38:40,100 --> 00:38:41,080
+Lin Yinggu: I'm Lin Yinggu.
+
+771
+00:38:41,100 --> 00:38:43,680
+We're both here today from the private equity line.
+
+772
+00:38:43,700 --> 00:38:45,680
+We've got a rough framework:
+
+773
+00:38:45,700 --> 00:38:50,080
+the product, from design and supply chain to marketing and channels.
+
+774
+00:38:46,000 --> 00:38:50,500
+{\an8}[Clear thinking]
+
+775
+00:38:50,100 --> 00:38:53,480
+Those are the areas we're most interested
+in and would like to discuss with you.
+
+776
+00:38:53,500 --> 00:38:54,080
+Han Binwei: Yes, roughly.
+
+777
+00:38:54,100 --> 00:38:58,680
+Lin Yinggu: Today Binwei will ask most
+of the questions, and I'll take notes.
+
+778
+00:38:58,700 --> 00:39:01,480
+Mr Ma: OK.
+Hu Lan: Those two have a clear division of labour.
+
+779
+00:39:01,500 --> 00:39:06,800
+Han Binwei: I'd just like to hear why you
+wanted to start a business in the first place.
+
+780
+00:39:04,000 --> 00:39:07,000
+{\an8}[Taking the lead with questions]
+
+781
+00:39:08,500 --> 00:39:12,280
+Mr Ma: First of all, I have an excess of things to say.
+
+782
+00:39:12,300 --> 00:39:15,280
+I started in sales, but spent every day worrying about the CEO's job.
+
+783
+00:39:15,300 --> 00:39:16,080
+Han Binwei: OK.
+
+784
+00:39:16,100 --> 00:39:19,680
+Mr Ma: So I came across as a bit hyperactive. I know that's a problem.
+
+785
+00:39:19,700 --> 00:39:20,880
+Han Binwei: I see.
+
+786
+00:39:20,900 --> 00:39:23,080
+Mr Ma: At the time I had a cat. I'd been living with it
+
+787
+00:39:23,100 --> 00:39:24,880
+for about four or five months.
+
+788
+00:39:24,900 --> 00:39:28,880
+And I couldn't find any products I was happy with.
+
+789
+00:39:28,900 --> 00:39:31,080
+It was driving me mad.
+
+790
+00:39:31,100 --> 00:39:34,280
+Mr Ma: So I thought, all right, I'll make one myself and see.
+Han Binwei: I see.
+
+791
+00:39:34,300 --> 00:39:35,080
+Mr Ma: So I started.
+
+792
+00:39:35,100 --> 00:39:39,880
+Han Binwei: As for your range now, your profile
+says around two or three hundred products?
+
+793
+00:39:38,000 --> 00:39:41,000
+{\an8}[More questions]
+
+794
+00:39:39,900 --> 00:39:40,680
+Mr Ma: Yes.
+
+795
+00:39:40,700 --> 00:39:43,880
+Two or three hundred counts the same product in lots of colours.
+
+796
+00:39:42,000 --> 00:39:46,500
+{\an8}[Product design]
+
+797
+00:39:43,900 --> 00:39:46,080
+In reality it's only about 140-odd.
+
+798
+00:39:46,100 --> 00:39:47,480
+Han Binwei: OK, 140 different products.
+
+799
+00:39:47,500 --> 00:39:50,880
+And among those, what are the core categories?
+
+800
+00:39:50,900 --> 00:39:53,480
+Litter, treats and cat food?
+
+801
+00:39:53,500 --> 00:39:56,880
+Mr Ma: Yes. Those three make up about 90% of revenue.
+
+802
+00:39:56,900 --> 00:39:58,080
+Han Binwei: I see.
+
+803
+00:39:58,100 --> 00:40:02,280
+So the logic is to win the market with a few best-selling categories?
+
+804
+00:40:02,300 --> 00:40:07,480
+Mr Ma: Actually, we build brand image
+first, with distinctive accessories.
+
+805
+00:40:07,500 --> 00:40:09,080
+Han Binwei: I see.
+Mr Ma: Now here's the key point.
+
+806
+00:40:09,100 --> 00:40:13,880
+If you start out selling very cheap things, you can only get cheaper.
+
+807
+00:40:13,900 --> 00:40:16,680
+Mr Ma: You can't build value from the bottom up.
+Han Binwei: Yes, exactly.
+
+808
+00:40:16,700 --> 00:40:20,880
+Mr Ma: So we came in with pricier accessories
+that stood out, so you'd remember us.
+
+809
+00:40:20,900 --> 00:40:21,480
+Han Binwei: OK.
+
+810
+00:40:21,500 --> 00:40:25,080
+Mr Ma: From the mid-range, we made less
+standardised things like toys and beds,
+
+811
+00:40:25,100 --> 00:40:27,929
+to give our design sense more room to show.
+
+812
+00:40:28,500 --> 00:40:32,280
+So we went from big items down to well-designed, non-essential ones,
+
+813
+00:40:32,300 --> 00:40:35,080
+Mr Ma: bringing the price range down to sell to more people.
+Han Binwei: OK.
+
+814
+00:40:35,100 --> 00:40:41,080
+And in your category, roughly how high are profit margins?
+
+815
+00:40:38,000 --> 00:40:41,000
+{\an8}[Product margins]
+
+816
+00:40:41,100 --> 00:40:46,480
+Mr Ma: Net margins? In China, the industry
+figure is probably around 5 or 6%.
+
+817
+00:40:46,500 --> 00:40:48,880
+Han Binwei: 5 or 6%.
+Mr Ma: Overseas companies make 13 or 14%.
+
+818
+00:40:48,900 --> 00:40:53,680
+Han Binwei: OK. What are your main platforms and forms of promotion?
+
+819
+00:40:53,700 --> 00:40:55,080
+And cost per customer?
+
+820
+00:40:55,100 --> 00:40:56,480
+Mr Ma: We do two kinds of promotion.
+
+821
+00:40:56,500 --> 00:41:00,080
+One is advertising on the platforms where sales happen.
+
+822
+00:41:00,100 --> 00:41:02,680
+The other is promotion in places where no sale takes place.
+
+823
+00:41:02,700 --> 00:41:06,480
+Han Binwei: And what are your main sales channels now?
+Mr Ma: Just three.
+
+824
+00:41:06,500 --> 00:41:07,680
+E-commerce,
+
+825
+00:41:07,700 --> 00:41:09,880
+shops in China,
+
+826
+00:41:09,900 --> 00:41:12,480
+and third, overseas, where we sell to distributors.
+
+827
+00:41:12,500 --> 00:41:17,480
+Han Binwei: And what are the profit margins for each of the three?
+
+828
+00:41:17,500 --> 00:41:19,480
+Mr Ma: The final net margins are much the same.
+
+829
+00:41:19,500 --> 00:41:22,880
+Han Binwei: I see. And their shares of sales?
+Mr Ma: E-commerce 60%,
+
+830
+00:41:22,900 --> 00:41:25,080
+overseas 20%, distribution in China 20%.
+
+831
+00:41:25,100 --> 00:41:28,680
+Han Binwei: And what share of revenue goes on marketing?
+
+832
+00:41:28,700 --> 00:41:29,880
+Mr Ma: Less than 10%.
+
+833
+00:41:29,900 --> 00:41:32,080
+Han Binwei: So what does each new customer cost now?
+
+834
+00:41:32,100 --> 00:41:36,880
+Mr Ma: You can just take it as 3 to 5% of the transaction value.
+
+835
+00:41:36,900 --> 00:41:38,280
+Han Binwei: And your repeat purchases?
+
+836
+00:41:38,300 --> 00:41:40,680
+Mr Ma: The annual repurchase rate is around 45%.
+Han Binwei: OK.
+
+837
+00:41:40,700 --> 00:41:41,880
+Mr Ma: That's very high.
+
+838
+00:41:41,900 --> 00:41:47,080
+Lin Yinggu: Do you win customers mainly through
+ads, or banner ads on e-commerce sites?
+
+839
+00:41:47,100 --> 00:41:50,880
+Mr Ma: To be honest, our customers really come from word of mouth.
+
+840
+00:41:50,900 --> 00:41:51,880
+Han Binwei: And in future...
+
+841
+00:41:51,900 --> 00:41:56,280
+Mr Ma: You two... The level of detail in your questions astonishes me.
+
+842
+00:41:56,300 --> 00:41:59,400
+Ren Jialun: They're not giving Mr Ma a chance to breathe!
+
+843
+00:42:00,900 --> 00:42:05,280
+Han Binwei: In future, will your main
+channel for growth be e-commerce,
+
+844
+00:42:05,300 --> 00:42:10,080
+or will it be China this year, overseas next year?
+
+845
+00:42:10,100 --> 00:42:11,480
+Mr Ma: Right, let's stop there for now.
+
+846
+00:42:11,500 --> 00:42:12,880
+Lin Yinggu: OK, thank you.
+
+847
+00:42:12,900 --> 00:42:14,612
+Han Binwei: Thank you for your time.
+
+848
+00:42:14,000 --> 00:42:18,000
+{\an8}[Which group will the pet company's founder choose?]
+
+849
+00:42:17,900 --> 00:42:20,480
+Li Hao: Interesting. He's an interesting man, this Mr Ma.
+
+850
+00:42:20,500 --> 00:42:21,480
+Chen Zhuoxuan: Yes.
+
+851
+00:42:21,500 --> 00:42:22,680
+Chen Ming: He's a bit like our Mr Ma.
+
+852
+00:42:22,700 --> 00:42:25,200
+Ma Dong: Both with too much to say, you mean?
+
+853
+00:42:25,900 --> 00:42:27,080
+Li Hao: That Mr Ma is...
+
+854
+00:42:27,100 --> 00:42:28,080
+Chen Ming: Very dominant.
+
+855
+00:42:28,100 --> 00:42:29,080
+Chen Zhuoxuan: Yes.
+
+856
+00:42:29,100 --> 00:42:32,280
+Chen Ming: At least with the first two
+groups, he controlled every topic.
+
+857
+00:42:32,300 --> 00:42:33,880
+Chen Zhuoxuan: He set the pace.
+
+858
+00:42:33,900 --> 00:42:37,080
+Ma Dong: Take that Mr Ma. That's what you call boundless energy.
+
+859
+00:42:36,000 --> 00:42:39,000
+{\an8}[Born with boundless energy]
+
+860
+00:42:37,100 --> 00:42:38,680
+He was born that way.
+
+861
+00:42:38,700 --> 00:42:43,280
+The neurons in his brain are a whole order of
+magnitude more active than other people's.
+
+862
+00:42:43,300 --> 00:42:46,480
+So he keeps turning things over, and then he makes something happen.
+
+863
+00:42:46,000 --> 00:42:49,000
+{\an8}[An obvious trait of entrepreneurs]
+
+864
+00:42:46,500 --> 00:42:48,480
+It's very obvious in entrepreneurs.
+
+865
+00:42:48,500 --> 00:42:52,880
+So when someone like that talks to you,
+he has a firm grip on the initiative.
+
+866
+00:42:52,900 --> 00:42:57,400
+Let your guard down, stop engaging
+with him, and the initiative is his.
+
+867
+00:42:57,900 --> 00:43:00,080
+And once it's his, he won't believe a word you say,
+
+868
+00:43:00,100 --> 00:43:03,280
+because he's inside his own rhythm and logic.
+
+869
+00:43:03,300 --> 00:43:05,080
+Then he starts sizing you up.
+
+870
+00:43:05,100 --> 00:43:09,880
+By then he's not thinking about what he can get.
+He's looking at whether you're good enough.
+
+871
+00:43:09,900 --> 00:43:12,280
+I think the first two groups both...
+
+872
+00:43:12,000 --> 00:43:17,000
+{\an8}[The first two groups lacked initiative in their meetings]
+
+873
+00:43:12,300 --> 00:43:13,480
+Li Hao: Handed over the initiative.
+
+874
+00:43:13,500 --> 00:43:16,624
+Ma Dong: It's like handing over the lead at a card table.
+
+875
+00:43:17,900 --> 00:43:22,880
+Ma Dong: Yimulan's group handed it to the founder completely.
+Chen Zhuoxuan: Yes.
+
+876
+00:43:20,000 --> 00:43:23,000
+{\an8}[Lin Zijian and Yimulan lost the initiative completely]
+
+877
+00:43:22,900 --> 00:43:24,880
+Ma Dong: They couldn't open up the conversation at all.
+
+878
+00:43:24,900 --> 00:43:27,480
+Li Hao: Sometimes you can't leave the questions to them.
+
+879
+00:43:27,500 --> 00:43:28,680
+Sometimes you have to...
+
+880
+00:43:28,700 --> 00:43:29,680
+Chen Ming: Steer it yourself.
+
+881
+00:43:29,700 --> 00:43:30,680
+Li Hao: Yes, as we always say.
+
+882
+00:43:30,700 --> 00:43:35,800
+If you want at least an equal footing,
+it's better to ask more questions.
+
+883
+00:43:36,900 --> 00:43:38,880
+Let's ask Hu Lan about this too.
+
+884
+00:43:38,900 --> 00:43:42,280
+When a company's founder meets an investor, say,
+
+885
+00:43:42,300 --> 00:43:44,600
+what do they usually talk about?
+
+886
+00:43:46,700 --> 00:43:51,680
+Hu Lan: Investment managers very rarely
+start with a formal self-introduction,
+
+887
+00:43:51,700 --> 00:43:53,080
+Hu Lan: "I'm so-and-so."
+Ma Dong: Right.
+
+888
+00:43:53,100 --> 00:43:54,880
+Li Hao: But he asked for that.
+
+889
+00:43:54,900 --> 00:43:57,480
+Hu Lan: No, there are ways to put it. You can hand over a card.
+
+890
+00:43:57,500 --> 00:44:01,280
+You can say, "Let's not be so formal. Why don't we do it like this?"
+
+891
+00:43:58,000 --> 00:44:02,000
+{\an8}[Using the right words to turn things around]
+
+892
+00:44:01,300 --> 00:44:02,280
+And you've defused it.
+
+893
+00:44:02,300 --> 00:44:05,080
+The third group didn't seem to do a formal self-introduction either.
+
+894
+00:44:04,000 --> 00:44:09,000
+{\an8}[Praise for the third group]
+
+895
+00:44:05,100 --> 00:44:07,680
+Chen Zhuoxuan: Yes, they set the pace themselves.
+
+896
+00:44:07,700 --> 00:44:09,880
+Hu Lan: He's sizing you up, you're sizing him up. Same thing.
+
+897
+00:44:09,900 --> 00:44:13,280
+If you sit there all stiff and proper, you've already half lost.
+
+898
+00:44:13,300 --> 00:44:16,718
+After that it's basically very hard to talk business.
+
+899
+00:44:17,700 --> 00:44:21,176
+Ma Dong: OK, let's see how the other two groups are getting on.
+
+900
+00:44:27,900 --> 00:44:29,080
+Chen Ming: It's in a bookshop.
+
+901
+00:44:29,100 --> 00:44:33,080
+Han Binwei: Hello, hello.
+
+902
+00:44:30,000 --> 00:44:34,500
+{\an8}[Mr Liu, CEO of a gender-neutral fast-fashion designer brand]
+
+903
+00:44:33,100 --> 00:44:34,280
+Lin Yinggu: Shall we shake hands?
+
+904
+00:44:34,300 --> 00:44:35,280
+Mr Liu: Sure.
+
+905
+00:44:35,300 --> 00:44:37,680
+Lin Yinggu: I'm Lin Yinggu.
+Mr Liu: Hello. A pleasure to meet you both.
+
+906
+00:44:37,700 --> 00:44:39,080
+Han Binwei: This is my card.
+
+907
+00:44:39,100 --> 00:44:40,680
+Mr Liu: Great, thank you.
+
+908
+00:44:40,700 --> 00:44:41,880
+Lin Yinggu: Lin Yinggu.
+
+909
+00:44:41,900 --> 00:44:43,880
+Mr Liu: Please, sit down.
+
+910
+00:44:43,900 --> 00:44:46,200
+Chen Zhuoxuan: The clothing one.
+
+911
+00:44:48,100 --> 00:44:50,880
+Lin Yinggu: Mr Liu's famous at Guanghua.
+[Peking University's business school]
+
+912
+00:44:50,900 --> 00:44:52,480
+Mr Liu: Not really.
+
+913
+00:44:52,500 --> 00:44:56,094
+Lin Yinggu: We heard the great Mr Liu's name as soon as we enrolled.
+
+914
+00:44:57,900 --> 00:45:00,280
+Chen Ming: Peking University.
+Li Hao: Playing the alumni card.
+
+915
+00:45:00,300 --> 00:45:03,280
+Han Binwei: Mr Liu, you started your business around 2018, right?
+
+916
+00:45:03,300 --> 00:45:04,280
+Mr Liu: Yes.
+
+917
+00:45:04,300 --> 00:45:08,080
+Han Binwei: OK. And what made you want
+to start a business at that time?
+
+918
+00:45:06,000 --> 00:45:09,000
+{\an8}[Steering the conversation again]
+
+919
+00:45:08,100 --> 00:45:10,280
+And in clothing, too.
+
+920
+00:45:10,300 --> 00:45:13,480
+Han Binwei: Men don't often choose that.
+Mr Liu: True.
+
+921
+00:45:13,500 --> 00:45:15,480
+At the time, I actually wanted to do menswear,
+
+922
+00:45:15,500 --> 00:45:17,880
+because I like buying clothes myself.
+
+923
+00:45:16,000 --> 00:45:19,000
+{\an8}[Reason 1 for starting up: a personal passion]
+
+924
+00:45:17,900 --> 00:45:26,600
+But we saw that menswear on the market was
+either too expensive or too traditional.
+
+925
+00:45:26,000 --> 00:45:30,500
+{\an8}[Reason 2: the menswear market offered little choice]
+
+926
+00:45:27,300 --> 00:45:30,680
+So we hoped to make something with good design
+
+927
+00:45:30,700 --> 00:45:33,480
+Mr Liu: that was also really good value, for men.
+Han Binwei: OK.
+
+928
+00:45:33,500 --> 00:45:36,680
+Mr Liu: But once we'd made some,
+we found that women really liked it too.
+
+929
+00:45:36,700 --> 00:45:39,680
+Han Binwei: Women liked it too.
+Mr Liu: So we made styles for both men and women.
+
+930
+00:45:39,700 --> 00:45:41,680
+Han Binwei: I was actually quite surprised at first,
+
+931
+00:45:41,700 --> 00:45:44,880
+as I didn't think many online brands would open a physical shop.
+
+932
+00:45:44,900 --> 00:45:45,880
+Mr Liu: I understand.
+
+933
+00:45:45,900 --> 00:45:50,318
+It's because we want to be a brand, not just a shop that shifts stock.
+
+934
+00:45:51,300 --> 00:45:55,480
+For a brand, how it communicates with its customers matters a lot.
+
+935
+00:45:55,500 --> 00:45:58,480
+We want to be right there with them, with zero distance,
+
+936
+00:45:58,500 --> 00:46:01,080
+so they can immerse themselves in what the brand is.
+
+937
+00:46:00,000 --> 00:46:08,500
+{\an8}[Shop décor, scent, playlist, rack materials]
+
+938
+00:46:01,100 --> 00:46:05,080
+So the shop's décor, even its scent and its playlist...
+
+939
+00:46:05,100 --> 00:46:10,880
+the material of every rack, all express
+the attitude the brand wants to convey.
+
+940
+00:46:08,700 --> 00:46:11,500
+{\an8}[Brand building: clear thinking]
+
+941
+00:46:10,900 --> 00:46:14,880
+That's something online can't replace.
+
+942
+00:46:12,000 --> 00:46:15,000
+{\an8}[A physical shop can't be replaced]
+
+943
+00:46:14,900 --> 00:46:20,000
+Han Binwei: So what sort of work have you put into building the brand?
+
+944
+00:46:16,000 --> 00:46:20,000
+{\an8}[Digging deeper into brand building]
+
+945
+00:46:21,300 --> 00:46:22,480
+Mr Liu: Very good question.
+
+946
+00:46:22,500 --> 00:46:24,680
+Chen Zhuoxuan: Xiao Han's great at asking questions.
+
+947
+00:46:24,700 --> 00:46:28,765
+Mr Liu: We have a slogan: "Ten thousand
+people, ten thousand creations."
+
+948
+00:46:29,100 --> 00:46:33,480
+In future we hope to have 10,000
+designers with 10,000 creative styles.
+
+949
+00:46:30,000 --> 00:46:38,500
+{\an8}[Focused on building the designer team]
+
+950
+00:46:33,500 --> 00:46:35,880
+If each one can serve 10,000 customers,
+
+951
+00:46:35,900 --> 00:46:38,680
+we'll have 10,000 times 10,000: 100 million customers.
+
+952
+00:46:38,700 --> 00:46:40,080
+So that's the first point.
+
+953
+00:46:40,100 --> 00:46:43,080
+Second, I think, we hope
+
+954
+00:46:43,100 --> 00:46:46,480
+to turn it into a brand that everyone thinks of as really cool,
+
+955
+00:46:46,500 --> 00:46:49,880
+one that truly represents our generation.
+
+956
+00:46:49,900 --> 00:46:54,880
+And how do we find a way to pass the brand's values on to consumers?
+
+957
+00:46:52,000 --> 00:46:56,000
+{\an8}[He cares about shaping and sharing the brand's ideas]
+
+958
+00:46:54,900 --> 00:46:56,080
+Mr Liu: Yes.
+Han Binwei: I see.
+
+959
+00:46:56,100 --> 00:46:57,680
+Lin Yinggu: Now I want to join you!
+
+960
+00:46:57,700 --> 00:46:59,080
+Han Binwei: Do you want to join a start-up?
+
+961
+00:46:59,100 --> 00:47:00,800
+So do I!
+
+962
+00:47:02,500 --> 00:47:06,600
+Mr Liu: If you had to give three reasons for choosing our company...
+
+963
+00:47:04,000 --> 00:47:07,000
+{\an8}[Reasons to invest]
+
+964
+00:47:07,900 --> 00:47:08,880
+Lin Yinggu: Do you want to go?
+
+965
+00:47:08,900 --> 00:47:10,880
+Han Binwei: First, for me, you're building a brand.
+
+966
+00:47:10,900 --> 00:47:15,280
+After this deeper conversation with you, I'm even more convinced
+
+967
+00:47:15,300 --> 00:47:17,680
+that you truly think like a brand builder,
+
+968
+00:47:16,000 --> 00:47:21,000
+{\an8}[Reason 1: they're in full agreement on where the company should grow]
+
+969
+00:47:17,700 --> 00:47:20,680
+and that you've put a lot of work into its style and tone.
+
+970
+00:47:20,700 --> 00:47:22,280
+That matters.
+
+971
+00:47:22,300 --> 00:47:25,880
+Lin Yinggu: For me, at the start it was
+that the clothes and the shops look good,
+
+972
+00:47:25,900 --> 00:47:28,280
+so I wanted to know more. That was my first impression.
+
+973
+00:47:28,300 --> 00:47:31,953
+Second, I think the company has a really good philosophy.
+
+974
+00:47:30,000 --> 00:47:33,500
+{\an8}[Reason 2: won over by the company's philosophy]
+
+975
+00:47:33,500 --> 00:47:39,080
+And third, I think you and I have been through something similar.
+
+976
+00:47:39,100 --> 00:47:41,480
+I also switched, from law to finance.
+
+977
+00:47:41,500 --> 00:47:44,880
+When I was doing law, I kept thinking I had to find
+
+978
+00:47:44,900 --> 00:47:48,480
+something I liked, was good at, and would want to go on doing.
+
+979
+00:47:48,500 --> 00:47:49,080
+Mr Liu: So important.
+
+980
+00:47:49,100 --> 00:47:53,280
+Lin Yinggu: So I firmly believe that,
+thinking that way, I can succeed in this field.
+
+981
+00:47:53,300 --> 00:47:56,280
+If you think that way too, you're sure to succeed in fashion.
+
+982
+00:47:54,000 --> 00:47:56,300
+{\an8}[Reason 3: firm faith in the company's potential]
+
+983
+00:47:56,300 --> 00:47:58,080
+Mr Liu: Thank you for that.
+Lin Yinggu: You're sure to.
+
+984
+00:47:56,500 --> 00:47:59,000
+{\an8}[Good wishes received]
+
+985
+00:47:58,100 --> 00:47:59,480
+Mr Liu: Good.
+Han Binwei: Thank you.
+
+986
+00:47:59,500 --> 00:48:00,680
+Mr Liu: Great. Let's leave it there.
+
+987
+00:48:00,700 --> 00:48:01,680
+Lin Yinggu: On to your next group.
+
+988
+00:48:01,700 --> 00:48:02,880
+Mr Liu: I've more people to see.
+
+989
+00:48:02,000 --> 00:48:06,500
+{\an8}[Group two]
+
+990
+00:48:02,900 --> 00:48:06,280
+Yimulan: I'm Yimulan. We're from the same
+university. You were a few years above us.
+
+991
+00:48:06,300 --> 00:48:07,541
+Mr Liu: Yes, I saw that.
+
+992
+00:48:08,300 --> 00:48:10,129
+Chen Ming: This is an alumni reunion!
+
+993
+00:48:11,300 --> 00:48:15,080
+Yimulan: We'd like to talk about, say,
+how the cost of your clothes breaks down.
+
+994
+00:48:12,000 --> 00:48:16,000
+{\an8}[What the clothes cost to make]
+
+995
+00:48:15,100 --> 00:48:19,080
+Mr Liu: I understand. As for cost structure, taking a single garment,
+
+996
+00:48:19,100 --> 00:48:22,480
+gross margins in our industry are generally 50 to 60%.
+
+997
+00:48:22,500 --> 00:48:27,080
+Making clothes involves the cost of fabric
+and trims, and the cost of craftsmanship.
+
+998
+00:48:25,000 --> 00:48:32,000
+{\an8}[Fabric and trims + craftsmanship + processing]
+
+999
+00:48:27,100 --> 00:48:31,480
+If you want embroidery or printing,
+for instance, there's a processing cost.
+
+1000
+00:48:31,500 --> 00:48:35,200
+The biggest shares are fabric, trims and processing.
+
+1001
+00:48:35,700 --> 00:48:36,600
+Yimulan: I see.
+
+1002
+00:48:38,300 --> 00:48:41,000
+Do you have any other questions?
+
+1003
+00:48:41,000 --> 00:48:44,000
+{\an8}[Hesitating]
+
+1004
+00:48:47,500 --> 00:48:50,435
+Mr Liu: Right, let me ask you one last little question.
+Yimulan: Yes.
+
+1005
+00:48:49,000 --> 00:48:52,000
+{\an8}[Slightly awkward]
+
+1006
+00:48:51,900 --> 00:48:54,080
+Mr Liu: If you were to put this project forward,
+
+1007
+00:48:54,100 --> 00:48:59,800
+which aspects or highlights would you use
+to win over the investment committee?
+
+1008
+00:49:02,500 --> 00:49:03,680
+Lin Zijian: Yes, we think...
+
+1009
+00:49:03,700 --> 00:49:06,080
+Yimulan: First, I think, it has to be how the brand is positioned.
+
+1010
+00:49:05,000 --> 00:49:08,500
+{\an8}[How the brand is positioned]
+
+1011
+00:49:06,100 --> 00:49:09,880
+Lin Zijian: Yes, and the very high inventory turnover.
+
+1012
+00:49:09,900 --> 00:49:11,680
+Yimulan: Inventory turnover and its...
+
+1013
+00:49:11,700 --> 00:49:16,080
+Lin Zijian: and its efficiency, at 89 to 91%.
+
+1014
+00:49:16,100 --> 00:49:18,480
+In clothing, that's a really important point.
+
+1015
+00:49:18,500 --> 00:49:19,600
+Mr Liu: I understand.
+
+1016
+00:49:20,700 --> 00:49:24,080
+Yimulan: From what I've read, you mainly target Generation Z, right?
+Mr Liu: Yes.
+
+1017
+00:49:21,000 --> 00:49:23,000
+{\an8}[Generation Z: people born 1995-2009]
+
+1018
+00:49:24,100 --> 00:49:27,680
+Yimulan: Right. So first of all, there's the user side.
+
+1019
+00:49:25,000 --> 00:49:29,500
+{\an8}[1. Users / 2. Supply chain]
+
+1020
+00:49:27,700 --> 00:49:34,680
+Then maybe the supply chain, with suppliers
+who, as you said, can absorb 40% or more.
+
+1021
+00:49:34,700 --> 00:49:37,080
+And last, it's what we just mentioned, brand positioning.
+
+1022
+00:49:37,100 --> 00:49:43,880
+As investors, of course we hope to work
+with a company, and a person, like you,
+
+1023
+00:49:43,900 --> 00:49:47,680
+to stay with the company as it grows, so that both of us benefit.
+
+1024
+00:49:47,700 --> 00:49:50,080
+Mr Liu: Good. OK, thank you.
+
+1025
+00:49:50,100 --> 00:49:51,880
+Yimulan: It was a pleasure talking with you today.
+
+1026
+00:49:51,900 --> 00:49:53,280
+Mr Liu: Not at all.
+
+1027
+00:49:53,000 --> 00:49:55,300
+{\an8}[Group three]
+
+1028
+00:49:53,300 --> 00:49:57,835
+If our company went bust one day,
+what do you think the reason would be?
+
+1029
+00:49:55,500 --> 00:49:58,000
+{\an8}[If the company went bust, what would the reason be?]
+
+1030
+00:50:01,400 --> 00:50:05,000
+Narrator: "The Shining One" will be right back.
+
+1031
+00:50:06,200 --> 00:50:11,180
+OGAWA, setting the industry's smart standards, welcomes you back.
+
+1032
+00:50:11,200 --> 00:50:16,180
+Specially presented by OGAWA, the massage master.
+
+1033
+00:50:16,200 --> 00:50:20,900
+Open the ZhangLe Fortune Path app for more exclusive content.
+
+1034
+00:50:21,300 --> 00:50:26,480
+100% sincere! Official partner: Tropicana 100%.
+
+1035
+00:50:26,500 --> 00:50:31,780
+Professionals all look it up! Sponsored
+by Qichacha, the business search app.
+
+1036
+00:50:31,800 --> 00:50:36,800
+Sponsored by Wynn Macau, showing Macau's
+charm through diverse experiences.
+
+1037
+00:50:55,000 --> 00:50:57,000
+{\an8}[Group three]
+
+1038
+00:50:55,500 --> 00:51:00,035
+Mr Liu: If our company went bust one day,
+what do you think the reason would be?
+
+1039
+00:50:57,200 --> 00:51:00,500
+{\an8}[If the company went bust, what would the reason be?]
+
+1040
+00:51:03,300 --> 00:51:04,880
+Xie Zhen: Personally, I think...
+
+1041
+00:51:04,900 --> 00:51:06,965
+Mr Liu: Don't hold back. Say anything.
+
+1042
+00:51:07,500 --> 00:51:11,480
+Xie Zhen: No, because I think the hardest thing
+in the clothing industry is standing out.
+
+1043
+00:51:11,500 --> 00:51:14,080
+Xie Zhen: But I still feel the market...
+Mr Liu: Yes...
+
+1044
+00:51:13,000 --> 00:51:16,000
+{\an8}[A frank answer]
+
+1045
+00:51:14,100 --> 00:51:15,880
+Xie Zhen: doesn't have high enough barriers.
+
+1046
+00:51:15,900 --> 00:51:19,480
+And as you know, copying is a serious problem in clothing.
+
+1047
+00:51:19,500 --> 00:51:25,280
+So I think at this stage it could easily
+go either way: in a very good direction,
+
+1048
+00:51:25,000 --> 00:51:28,000
+{\an8}[Hard to put bluntly]
+
+1049
+00:51:25,300 --> 00:51:27,880
+or it might, well... yes.
+
+1050
+00:51:27,900 --> 00:51:29,480
+Mr Liu: I can understand that.
+
+1051
+00:51:29,500 --> 00:51:33,680
+Zhao Fengnan: My feeling is that the company's
+strengths could be a double-edged sword.
+
+1052
+00:51:33,700 --> 00:51:38,080
+We're one brand. Can we make it feel like a coherent whole,
+
+1053
+00:51:38,100 --> 00:51:43,680
+so its idea sticks firmly in people's minds?
+I think that's still very important.
+
+1054
+00:51:41,000 --> 00:51:44,500
+{\an8}[The brand's philosophy really matters]
+
+1055
+00:51:43,700 --> 00:51:45,880
+The other thing is managing the designers.
+
+1056
+00:51:45,900 --> 00:51:53,080
+As you said, the brand's own values are strongly against copying.
+
+1057
+00:51:53,100 --> 00:51:56,680
+If that ever happened, it would ruin our brand's reputation.
+
+1058
+00:51:56,700 --> 00:52:02,080
+So later on, when it comes to management
+and building the whole structure,
+
+1059
+00:52:01,000 --> 00:52:07,500
+{\an8}[Avoiding the risk of copying]
+
+1060
+00:52:02,100 --> 00:52:07,200
+as long as we're aware of this early on, I think it can be done well.
+
+1061
+00:52:08,700 --> 00:52:11,280
+Xie Zhen: I feel we're working very hard to smooth that over.
+
+1062
+00:52:11,300 --> 00:52:13,680
+Zhao Fengnan: Not really, I don't think.
+Mr Liu: It's fine.
+
+1063
+00:52:13,700 --> 00:52:18,280
+You ended up so cheerful about the
+cause of death that it made me feel...
+
+1064
+00:52:18,300 --> 00:52:21,680
+Zhao Fengnan: The further you go in this
+direction, the more careful you have to be.
+
+1065
+00:52:21,700 --> 00:52:25,680
+Only by being careful can you end up the best.
+
+1066
+00:52:25,000 --> 00:52:28,000
+{\an8}[Approval]
+
+1067
+00:52:25,700 --> 00:52:30,480
+Mr Liu: Good. OK, thank you. Thank you for coming.
+
+1068
+00:52:30,500 --> 00:52:31,800
+Zhao Fengnan: OK.
+
+1069
+00:52:34,100 --> 00:52:35,480
+Shen Zihao: We're already a long way behind.
+
+1070
+00:52:35,500 --> 00:52:38,480
+To catch up, we have to find a way to work more efficiently.
+
+1071
+00:52:38,500 --> 00:52:41,480
+And save all the time we can. Then we can still turn it around.
+
+1072
+00:52:41,500 --> 00:52:43,094
+Su Junxin: I've thought of a way.
+
+1073
+00:52:43,700 --> 00:52:44,680
+We can use Qichacha.
+
+1074
+00:52:44,700 --> 00:52:47,480
+Look, I can find their company information right now,
+
+1075
+00:52:47,500 --> 00:52:49,680
+the founders, change history, shareholdings,
+
+1076
+00:52:49,700 --> 00:52:50,880
+and their investments.
+
+1077
+00:52:50,900 --> 00:52:54,280
+Shen Zihao: You can even see the company's legal and business risks.
+
+1078
+00:52:54,300 --> 00:52:56,080
+Su Junxin: That's what's so great about Qichacha.
+
+1079
+00:52:55,000 --> 00:52:59,500
+{\an8}[With this tool in hand, shine at work]
+
+1080
+00:52:56,100 --> 00:53:00,480
+With its help, we'll easily make up the time we've lost.
+
+1081
+00:53:00,500 --> 00:53:02,680
+Shen Zihao: All right, I'll do the research reports,
+
+1082
+00:53:02,700 --> 00:53:05,880
+and you use Qichacha to put the company information together quickly.
+
+1083
+00:53:05,900 --> 00:53:07,680
+Su Junxin: No problem. Let's do our best, OK?
+
+1084
+00:53:07,700 --> 00:53:10,200
+Let's do it!
+
+1085
+00:53:09,000 --> 00:53:12,000
+{\an8}[Shen Zihao and Su Junxin set off to meet the founder]
+
+1086
+00:53:11,100 --> 00:53:14,480
+I think that, anyway, we've got plenty of time.
+
+1087
+00:53:14,500 --> 00:53:19,280
+So first of all, today we show them
+
+1088
+00:53:19,000 --> 00:53:22,000
+{\an8}[Clear thinking]
+
+1089
+00:53:19,300 --> 00:53:23,129
+that we understand this industry, and that we believe in it.
+
+1090
+00:53:25,000 --> 00:53:28,000
+{\an8}[No pressure at all]
+
+1091
+00:53:27,100 --> 00:53:28,680
+And think about dinner tonight.
+
+1092
+00:53:28,700 --> 00:53:30,480
+Chen Ming: Already thinking about dinner!
+
+1093
+00:53:30,500 --> 00:53:32,480
+Shen Zihao: I don't usually eat at night.
+
+1094
+00:53:32,500 --> 00:53:34,880
+Su Junxin: Don't say that! How can you work without eating?
+
+1095
+00:53:34,900 --> 00:53:36,080
+Pan Wangzhi: Here to see Mr Tuan?
+
+1096
+00:53:36,100 --> 00:53:37,280
+Shen Zihao: Yes.
+
+1097
+00:53:37,300 --> 00:53:38,680
+Pan Wangzhi: This way, please.
+
+1098
+00:53:38,700 --> 00:53:40,080
+Shen Zihao: I'm Shen Zihao.
+
+1099
+00:53:39,000 --> 00:53:43,000
+{\an8}[Meeting place: reception area, company auditorium]
+
+1100
+00:53:40,100 --> 00:53:41,000
+Mr Tuan: Hello.
+
+1101
+00:53:41,700 --> 00:53:42,600
+Su Junxin: Junxin.
+
+1102
+00:53:43,200 --> 00:53:46,000
+{\an8}[Mr Tuan, CEO of a robotic process automation company]
+
+1103
+00:53:43,700 --> 00:53:47,080
+Pan Wangzhi: Would you two like to introduce yourselves first?
+Shen Zihao: OK.
+
+1104
+00:53:47,100 --> 00:53:50,480
+I'm Shen Zihao. I graduated in mathematics
+from University College London,
+
+1105
+00:53:50,500 --> 00:53:53,600
+where I studied pure and applied maths.
+
+1106
+00:53:54,300 --> 00:53:55,280
+Su Junxin: And I'm Junxin.
+
+1107
+00:53:55,300 --> 00:53:59,280
+I did my degree at Nanyang Technological University,
+in electrical and electronic engineering.
+
+1108
+00:53:59,000 --> 00:54:02,000
+{\an8}[Young and talented]
+
+1109
+00:53:59,300 --> 00:54:00,880
+Chen Ming: A perfect match.
+
+1110
+00:54:00,900 --> 00:54:02,800
+Pan Wangzhi: Two talented young men.
+
+1111
+00:54:04,500 --> 00:54:06,680
+Shen Zihao: The reason we both chose your company
+
+1112
+00:54:06,700 --> 00:54:09,824
+is that our backgrounds are a fairly good match.
+
+1113
+00:54:09,000 --> 00:54:12,000
+{\an8}[Three science men]
+
+1114
+00:54:10,100 --> 00:54:15,341
+We'd also like to hear about the ideas and
+experience behind starting your business.
+
+1115
+00:54:16,100 --> 00:54:16,600
+Mr Tuan: OK.
+
+1116
+00:54:18,500 --> 00:54:21,880
+We were probably the first company in China to do RPA.
+
+1117
+00:54:21,900 --> 00:54:25,080
+Mr Tuan: China has now become an ageing society.
+Shen Zihao: Right.
+
+1118
+00:54:23,000 --> 00:54:31,500
+{\an8}[SOCIETY TODAY: an ageing population, and young people unwilling to do repetitive work]
+
+1119
+00:54:25,100 --> 00:54:27,480
+Mr Tuan: And people born since 1990, finance graduates especially,
+
+1120
+00:54:27,500 --> 00:54:31,480
+would rather switch careers than do this step-by-step work.
+
+1121
+00:54:31,500 --> 00:54:33,880
+So when we were making this product,
+
+1122
+00:54:33,900 --> 00:54:38,080
+we wanted to make robotic process
+automation something anyone could use,
+
+1123
+00:54:35,000 --> 00:54:45,500
+{\an8}[RPA: software robots that work with other systems to carry out all kinds of repetitive tasks]
+
+1124
+00:54:38,100 --> 00:54:42,480
+to free every office worker from repetitive daily work
+
+1125
+00:54:42,500 --> 00:54:44,480
+so they could do something more worthwhile.
+
+1126
+00:54:44,500 --> 00:54:46,094
+That's our philosophy.
+
+1127
+00:54:46,700 --> 00:54:50,080
+Other companies' approach is basically to do it with code,
+
+1128
+00:54:49,000 --> 00:54:52,500
+{\an8}[Other companies: done with code]
+
+1129
+00:54:50,100 --> 00:54:52,080
+and that can't meet the needs of ordinary users.
+
+1130
+00:54:52,100 --> 00:54:55,080
+I once read that only 2% of people in the world can code.
+
+1131
+00:54:55,100 --> 00:54:58,080
+I want the other 98% to be able to use it as well.
+
+1132
+00:54:58,100 --> 00:55:00,000
+So we aim for zero code.
+
+1133
+00:54:59,000 --> 00:55:02,500
+{\an8}[Zero code?]
+
+1134
+00:55:03,100 --> 00:55:05,480
+Mr Tuan: Why don't I show you our product first?
+Su Junxin: Yes, let's see it.
+
+1135
+00:55:05,500 --> 00:55:06,880
+Shen Zihao: If you have it here, great.
+
+1136
+00:55:06,900 --> 00:55:10,480
+Mr Tuan: Here's how to do it with zero code.
+Su Junxin: I see.
+
+1137
+00:55:10,500 --> 00:55:16,080
+Mr Tuan: You can do it by recording.
+As I operate, it records every step I take.
+
+1138
+00:55:16,100 --> 00:55:17,880
+Su Junxin: Like recording your screen.
+
+1139
+00:55:17,900 --> 00:55:18,880
+Mr Tuan: Yes.
+
+1140
+00:55:18,900 --> 00:55:21,080
+Next, I have it write into a spreadsheet.
+
+1141
+00:55:19,000 --> 00:55:22,000
+{\an8}[Laying out the path]
+
+1142
+00:55:21,100 --> 00:55:24,871
+The whole process is like putting building blocks together.
+
+1143
+00:55:25,300 --> 00:55:28,480
+Then all I need to do here
+
+1144
+00:55:28,500 --> 00:55:30,880
+is have it write to the worksheet...
+
+1145
+00:55:30,900 --> 00:55:32,280
+and that's done.
+
+1146
+00:55:32,300 --> 00:55:33,800
+Now I'll run it.
+
+1147
+00:55:35,000 --> 00:55:39,500
+{\an8}[Robotic process automation demo]
+
+1148
+00:55:37,500 --> 00:55:40,480
+I just design a route for it. Two minutes is all it takes.
+
+1149
+00:55:40,500 --> 00:55:44,280
+We often call this kind of automation a "digital employee".
+
+1150
+00:55:44,300 --> 00:55:45,280
+It has advantages.
+
+1151
+00:55:45,300 --> 00:55:48,680
+First, it costs a fifth of what a person does.
+
+1152
+00:55:47,000 --> 00:55:52,000
+{\an8}[RPA costs less]
+
+1153
+00:55:48,700 --> 00:55:51,880
+But one digital employee can do the work of 10 to 15 people,
+
+1154
+00:55:51,900 --> 00:55:53,680
+with 100% accuracy.
+
+1155
+00:55:53,000 --> 00:55:57,500
+{\an8}[100% accuracy, no privacy risks]
+
+1156
+00:55:53,700 --> 00:55:56,080
+It has no moods and makes no mistakes,
+
+1157
+00:55:56,100 --> 00:55:58,280
+and there are no privacy or security issues.
+
+1158
+00:55:58,300 --> 00:56:00,080
+Su Junxin: Right.
+
+1159
+00:56:00,100 --> 00:56:01,680
+Shen Zihao: It saves on labour costs.
+
+1160
+00:56:01,700 --> 00:56:03,680
+Su Junxin: OK. We only got the material a short while ago,
+
+1161
+00:56:03,700 --> 00:56:06,680
+but we did do some basic reading on robotic process automation.
+
+1162
+00:56:06,700 --> 00:56:08,235
+So I have a question.
+
+1163
+00:56:09,900 --> 00:56:14,680
+The leading companies abroad may use code, aimed at technical people,
+
+1164
+00:56:14,700 --> 00:56:17,680
+while ours is drag-and-drop, built from modules,
+
+1165
+00:56:17,700 --> 00:56:20,480
+so everyone can use it, business staff included, right?
+
+1166
+00:56:20,500 --> 00:56:23,480
+They started in this industry ten years before us.
+
+1167
+00:56:23,500 --> 00:56:27,280
+Did they never think of doing this? Why did it never occur to them?
+
+1168
+00:56:27,000 --> 00:56:31,500
+{\an8}[He's hit the sore spot]
+
+1169
+00:56:27,300 --> 00:56:31,000
+Mr Tuan: OK. Well...
+
+1170
+00:56:35,500 --> 00:56:36,680
+Have they thought of it?
+
+1171
+00:56:36,700 --> 00:56:38,280
+Su Junxin: They have?
+
+1172
+00:56:38,300 --> 00:56:42,480
+Mr Tuan: From their new version, I can see
+they're trying to do something similar.
+
+1173
+00:56:42,500 --> 00:56:47,000
+In zero code, though, we're at least four or five years ahead of them.
+
+1174
+00:56:50,900 --> 00:56:52,080
+Su Junxin: Mr Tuan, do you ever worry
+
+1175
+00:56:52,100 --> 00:56:54,280
+that in future, if this thing really catches on,
+
+1176
+00:56:54,300 --> 00:56:59,480
+then in the Chinese market, as you roll
+out the licences, there'll be piracy?
+
+1177
+00:56:59,000 --> 00:57:02,000
+{\an8}[Piracy?]
+
+1178
+00:56:59,500 --> 00:57:03,480
+Or, as often happens in a company,
+
+1179
+00:57:03,500 --> 00:57:05,680
+they buy one licence and then everyone uses it,
+
+1180
+00:57:05,700 --> 00:57:09,706
+so your revenue per customer drops. Would you worry about that?
+
+1181
+00:57:09,000 --> 00:57:12,000
+{\an8}[Hesitating]
+
+1182
+00:57:10,500 --> 00:57:12,400
+Mr Tuan: I think...
+
+1183
+00:57:13,100 --> 00:57:15,282
+Chen Zhuoxuan: He only asks headache questions.
+
+1184
+00:57:15,900 --> 00:57:17,080
+Chen Ming: And it's a deadly question.
+
+1185
+00:57:17,100 --> 00:57:20,900
+Ma Dong: I get the feeling Mr Tuan doesn't
+even want to talk to him any more.
+
+1186
+00:57:22,900 --> 00:57:28,080
+Mr Tuan: The business environment in China is
+much better than it was all those years ago.
+
+1187
+00:57:28,100 --> 00:57:31,680
+And basically, with proper companies, we don't usually worry much.
+
+1188
+00:57:31,700 --> 00:57:32,080
+Su Junxin: Not much?
+
+1189
+00:57:32,100 --> 00:57:36,880
+Mr Tuan: Because big companies especially wouldn't
+use a pirated copy if you gave them one. Right.
+
+1190
+00:57:36,900 --> 00:57:41,080
+The customers who really pay us should be businesses.
+
+1191
+00:57:41,100 --> 00:57:42,480
+And businesses won't pirate.
+
+1192
+00:57:42,500 --> 00:57:46,624
+Those who do pirate aren't our target customers anyway, are they?
+
+1193
+00:57:51,900 --> 00:57:53,880
+Su Junxin: One more question. No offence meant.
+
+1194
+00:57:53,000 --> 00:57:56,000
+{\an8}[Is that rude?]
+
+1195
+00:57:53,900 --> 00:57:59,280
+If a team, a fairly elite sort of team, were to develop this software,
+
+1196
+00:57:59,000 --> 00:58:01,400
+{\an8}[Question after question]
+
+1197
+00:57:59,300 --> 00:58:02,012
+how long do you think it would take them?
+
+1198
+00:58:01,600 --> 00:58:04,000
+{\an8}[Hesitating]
+
+1199
+00:58:02,500 --> 00:58:04,400
+Chen Zhuoxuan: Stop talking, now!
+
+1200
+00:58:10,100 --> 00:58:14,480
+Mr Tuan: When you want to make a product, it isn't about headcount.
+
+1201
+00:58:14,500 --> 00:58:19,080
+We used to approach a lot of partners, many of them quite big.
+
+1202
+00:58:19,100 --> 00:58:22,480
+After our talk they'd say, "Great, we'll build one ourselves."
+
+1203
+00:58:21,000 --> 00:58:24,000
+{\an8}[And the result?]
+
+1204
+00:58:22,500 --> 00:58:26,153
+Two or three years later, not one of them had managed it.
+
+1205
+00:58:30,500 --> 00:58:32,680
+Everyone has their speciality.
+
+1206
+00:58:32,700 --> 00:58:37,480
+In fact, China has never been short of software engineers.
+
+1207
+00:58:37,500 --> 00:58:38,880
+It lacks good product managers.
+
+1208
+00:58:38,900 --> 00:58:43,280
+What we do is give robots back the work that really suits robots,
+
+1209
+00:58:41,000 --> 00:58:47,500
+{\an8}[He stresses the company's philosophy again]
+
+1210
+00:58:43,300 --> 00:58:45,080
+and let people do human work.
+
+1211
+00:58:45,100 --> 00:58:47,280
+Making people do mechanical work never made sense.
+
+1212
+00:58:47,300 --> 00:58:48,200
+Su Junxin: Right.
+
+1213
+00:58:47,700 --> 00:58:49,400
+{\an8}[Agreed]
+
+1214
+00:58:49,600 --> 00:58:52,000
+{\an8}[Any more questions?]
+
+1215
+00:58:55,700 --> 00:58:57,080
+Do you have any more questions?
+
+1216
+00:58:57,100 --> 00:58:58,080
+Shen Zihao: Not for now.
+
+1217
+00:58:58,100 --> 00:59:00,480
+Su Junxin: OK, great.
+
+1218
+00:59:00,500 --> 00:59:02,480
+Shen Zihao: Thank you both so much.
+
+1219
+00:59:02,500 --> 00:59:06,976
+Let's leave it here for today.
+If anything comes up, we'll be in touch.
+
+1220
+00:59:13,000 --> 00:59:16,000
+{\an8}[Lin Zijian, Yimulan: why are they here?]
+
+1221
+00:59:16,100 --> 00:59:19,280
+Yimulan: Zijian, neither of those two
+meetings went all that well, I think.
+
+1222
+00:59:19,300 --> 00:59:21,680
+Shall we go and talk to the robotics company too?
+
+1223
+00:59:21,700 --> 00:59:23,080
+Lin Zijian: I think that'd be good.
+
+1224
+00:59:23,000 --> 00:59:27,500
+{\an8}[On the phone to Ms Qin Qin]
+
+1225
+00:59:23,100 --> 00:59:24,880
+Qin Qin: Yimulan, you wanted me?
+
+1226
+00:59:24,900 --> 00:59:30,880
+Yimulan: Yes. We've just finished meeting both our founders.
+
+1227
+00:59:30,900 --> 00:59:36,880
+We were wondering if we could also go
+back and meet the RPA company's founder.
+
+1228
+00:59:31,000 --> 00:59:36,000
+{\an8}[They feel their first two meetings went badly, so they're trying for the RPA company]
+
+1229
+00:59:36,900 --> 00:59:39,680
+Qin Qin: According to the rules, I probably can't say yes,
+
+1230
+00:59:39,700 --> 00:59:42,880
+because the founders' time is limited.
+
+1231
+00:59:42,900 --> 00:59:46,480
+But you can ask Mr Tuan what he thinks.
+
+1232
+00:59:46,500 --> 00:59:48,280
+I'll respect his wishes.
+
+1233
+00:59:48,300 --> 00:59:49,894
+Yimulan: OK. Thank you, Ms Qin.
+
+1234
+00:59:49,000 --> 00:59:53,500
+{\an8}[They call Mr Tuan right away]
+
+1235
+00:59:53,900 --> 00:59:56,080
+Hello, Mr Tuan.
+
+1236
+00:59:56,100 --> 01:00:01,600
+Hello. Could we arrange a short interview with you now?
+
+1237
+01:00:05,100 --> 01:00:06,080
+Mr Tuan: You can.
+
+1238
+01:00:06,100 --> 01:00:09,694
+Yimulan: Great. Could we meet in the meeting room at the company?
+
+1239
+01:00:07,000 --> 01:00:13,000
+{\an8}[Mr Tuan agrees to meet]
+
+1240
+01:00:10,500 --> 01:00:11,480
+Mr Tuan: OK, sure.
+
+1241
+01:00:11,500 --> 01:00:14,000
+Yimulan: Great. Goodbye.
+
+1242
+01:00:17,000 --> 01:00:21,500
+{\an8}[Will the two of them seize this chance?]
+
+1243
+01:00:18,500 --> 01:00:21,080
+Lin Zijian: Hello, Mr Tuan.
+Yimulan: Yimulan.
+
+1244
+01:00:21,100 --> 01:00:22,680
+Lin Zijian: Lin Zijian.
+
+1245
+01:00:22,700 --> 01:00:23,706
+Mr Tuan: Have a seat.
+
+1246
+01:00:27,000 --> 01:00:30,000
+{\an8}[Two more young lads]
+
+1247
+01:00:31,000 --> 01:00:34,000
+{\an8}[Let's see what you two can ask]
+
+1248
+01:00:34,100 --> 01:00:37,400
+Lin Zijian: I see this is one of your company's products?
+
+1249
+01:00:38,300 --> 01:00:38,680
+Mr Tuan: Yes.
+
+1250
+01:00:38,700 --> 01:00:43,280
+This is actually a product we're about to launch for consumers.
+
+1251
+01:00:43,300 --> 01:00:47,400
+Yimulan: From what we saw, you currently focus mainly on businesses.
+
+1252
+01:00:47,000 --> 01:00:50,000
+{\an8}[Remembering what just happened]
+
+1253
+01:00:50,900 --> 01:00:54,280
+But you just said you want to launch something for consumers.
+
+1254
+01:00:54,300 --> 01:00:56,600
+What's the thinking behind that?
+
+1255
+01:00:58,100 --> 01:00:59,480
+Mr Tuan: OK.
+
+1256
+01:00:59,500 --> 01:01:00,480
+Indeed...
+
+1257
+01:01:00,500 --> 01:01:03,624
+Li Hao: Mr Tuan's in the mood to talk now. Look at that!
+
+1258
+01:01:05,100 --> 01:01:09,200
+Mr Tuan: Our idea is for everyone to have one of these.
+
+1259
+01:01:09,000 --> 01:01:12,000
+{\an8}[So that's how it is]
+
+1260
+01:01:10,300 --> 01:01:14,280
+The business side is quite specialised,
+so it's hard to have a big impact.
+
+1261
+01:01:14,300 --> 01:01:17,480
+The consumer side may not actually be about making money.
+
+1262
+01:01:17,500 --> 01:01:19,680
+It's more about promoting ourselves in the market.
+
+1263
+01:01:19,700 --> 01:01:21,080
+Yimulan: I see.
+
+1264
+01:01:21,100 --> 01:01:24,080
+And looking at the supply chain, or costs,
+
+1265
+01:01:23,000 --> 01:01:27,500
+{\an8}[Learning about the company's operating costs]
+
+1266
+01:01:24,100 --> 01:01:27,880
+do you outsource, or have your own factory, or...?
+
+1267
+01:01:27,900 --> 01:01:31,280
+Mr Tuan: Our front line works in three ways.
+
+1268
+01:01:31,300 --> 01:01:34,880
+In one, the customer buys the software and does it themselves.
+
+1269
+01:01:34,900 --> 01:01:38,080
+Yimulan: I see.
+Mr Tuan: That's already about 30% of our customers.
+
+1270
+01:01:38,100 --> 01:01:40,680
+For us, this one has the highest profit margin.
+
+1271
+01:01:40,700 --> 01:01:43,480
+In the second, the customer hires us to implement it,
+
+1272
+01:01:43,500 --> 01:01:47,080
+and we charge them an implementation fee. That's the second kind.
+
+1273
+01:01:47,100 --> 01:01:51,880
+In the third, we can have our agents implement it for them.
+
+1274
+01:01:51,000 --> 01:01:54,500
+{\an8}[Learning where the company stands now]
+
+1275
+01:01:51,900 --> 01:01:53,280
+Lin Zijian: The demand is...
+
+1276
+01:01:53,300 --> 01:01:55,680
+Mr Tuan: We're a company built on product and technology.
+
+1277
+01:01:55,700 --> 01:01:58,880
+In the early days, over 80% of us were in research and development.
+
+1278
+01:01:58,900 --> 01:02:02,880
+But our marketing is a bit weaker than other companies'.
+
+1279
+01:02:02,900 --> 01:02:04,680
+Lin Zijian: How many people do you have now?
+
+1280
+01:02:04,700 --> 01:02:06,280
+Mr Tuan: There are 11 or so now.
+
+1281
+01:02:06,300 --> 01:02:10,071
+By the end of this year I hope to grow that to at least 50.
+
+1282
+01:02:11,300 --> 01:02:13,080
+Yimulan: That's about all the questions I have.
+
+1283
+01:02:13,100 --> 01:02:14,880
+Lin Zijian: Me too.
+
+1284
+01:02:14,900 --> 01:02:19,280
+Yimulan: So, do you have any questions for us?
+
+1285
+01:02:17,000 --> 01:02:20,000
+{\an8}[Keen to answer the client's questions]
+
+1286
+01:02:19,300 --> 01:02:20,680
+Mr Tuan: OK.
+
+1287
+01:02:20,700 --> 01:02:22,680
+You studied humanities, right?
+
+1288
+01:02:22,700 --> 01:02:25,680
+Yimulan: No, I studied finance. I suppose finance counts as business.
+
+1289
+01:02:25,700 --> 01:02:27,280
+Mr Tuan: Finance is business, yes. And you?
+
+1290
+01:02:27,300 --> 01:02:29,280
+Lin Zijian: I did finance and business too.
+
+1291
+01:02:29,300 --> 01:02:33,480
+Mr Tuan: So, when it comes to RPA in the finance sector,
+
+1292
+01:02:33,500 --> 01:02:36,800
+what opportunities and prospects do you see for it?
+
+1293
+01:02:35,000 --> 01:02:38,000
+{\an8}[An improvised answer]
+
+1294
+01:02:37,700 --> 01:02:40,680
+Yimulan: First, I think, there's reporting,
+
+1295
+01:02:40,700 --> 01:02:44,080
+HR processes, finance processes,
+
+1296
+01:02:44,100 --> 01:02:48,400
+and things like paying wages. A lot of that can be done by computer.
+
+1297
+01:02:49,300 --> 01:02:51,280
+Lin Zijian: And not only finance. In every industry,
+
+1298
+01:02:51,300 --> 01:02:54,880
+the main battleground now is digital transformation.
+
+1299
+01:02:54,900 --> 01:02:59,480
+Mr Tuan: Because what we provide is what we call a "digital employee"
+
+1300
+01:02:59,500 --> 01:03:01,880
+to help companies cut costs and work better.
+
+1301
+01:03:01,900 --> 01:03:05,280
+I often talk about two words: disrupt and rebuild.
+
+1302
+01:03:05,300 --> 01:03:08,880
+Mr Tuan: This is really disruptive innovation.
+Yimulan: Yes.
+
+1303
+01:03:08,900 --> 01:03:13,680
+Mr Tuan: It will overturn a lot of people's
+lives, a lot of industries, a lot of jobs.
+
+1304
+01:03:13,700 --> 01:03:16,480
+Once this exists, a lot of jobs may disappear.
+
+1305
+01:03:16,500 --> 01:03:17,880
+Lin Zijian: Right.
+
+1306
+01:03:17,900 --> 01:03:21,680
+Mr Tuan: Most companies today can't find enough people. Isn't that so?
+
+1307
+01:03:21,700 --> 01:03:23,280
+And many work a lot of overtime.
+
+1308
+01:03:23,300 --> 01:03:29,880
+If I free people up, the same number of staff can create more value.
+
+1309
+01:03:29,900 --> 01:03:31,553
+What's wrong with that?
+
+1310
+01:03:33,700 --> 01:03:35,080
+Lin Zijian: Especially, really,
+
+1311
+01:03:35,100 --> 01:03:38,880
+if your competitors have gone digital
+and you haven't, you'll be eliminated.
+
+1312
+01:03:38,900 --> 01:03:41,280
+Mr Tuan: Right.
+Lin Zijian: So it pushes you to transform.
+
+1313
+01:03:41,300 --> 01:03:42,680
+Mr Tuan: Right.
+
+1314
+01:03:42,700 --> 01:03:48,080
+Yimulan: In terms of ease of use, the company really does stand out.
+
+1315
+01:03:48,100 --> 01:03:50,080
+And you really think about businesses' needs.
+
+1316
+01:03:50,100 --> 01:03:51,280
+Mr Tuan: Yes.
+
+1317
+01:03:51,300 --> 01:03:56,718
+Yimulan: So I think if you start from the customer's
+point of view, every problem solves itself.
+
+1318
+01:03:57,000 --> 01:04:00,000
+{\an8}[Sincere]
+
+1319
+01:03:57,100 --> 01:04:01,480
+We'd be very happy to help you win this chance at investment.
+
+1320
+01:04:01,500 --> 01:04:06,080
+And if possible, of course, we'd like to
+go on and talk in more depth with you.
+
+1321
+01:04:06,100 --> 01:04:08,080
+Yimulan: Thank you, Mr Tuan.
+Mr Tuan: OK, thank you.
+
+1322
+01:04:08,100 --> 01:04:10,200
+Yimulan: We'll head off now, then.
+
+1323
+01:04:09,000 --> 01:04:13,500
+{\an8}[The meetings are over. Which group will be sidelined?]
+
+1324
+01:04:14,100 --> 01:04:18,800
+Ma Dong: If we were the founders,
+which of these investors would we go with?
+
+1325
+01:04:21,100 --> 01:04:23,880
+Chen Zhuoxuan: Well, I don't think Xiao Su's group did very well.
+
+1326
+01:04:23,900 --> 01:04:28,880
+As a founder, he's already brought his company this far.
+
+1327
+01:04:28,900 --> 01:04:33,600
+Anything an intern can think of, I ought to have thought of already.
+
+1328
+01:04:34,700 --> 01:04:36,080
+Chen Ming: He was a bit too confident.
+Chen Zhuoxuan: Yes.
+
+1329
+01:04:36,100 --> 01:04:39,080
+Chen Ming: His confidence was off the charts.
+Chen Zhuoxuan: Yes, it did feel a bit like that.
+
+1330
+01:04:39,000 --> 01:04:42,000
+{\an8}[I disagree]
+
+1331
+01:04:39,100 --> 01:04:40,080
+Ren Jialun: But it was practical.
+
+1332
+01:04:40,100 --> 01:04:43,680
+If you only ran into those problems later on,
+
+1333
+01:04:43,700 --> 01:04:47,080
+without having seen them coming, wouldn't that be worse?
+
+1334
+01:04:47,100 --> 01:04:52,480
+Hu Lan: The fact is, an investment manager
+has to ask about anything they don't know.
+
+1335
+01:04:52,500 --> 01:04:56,880
+Because at the decision meeting, the bosses
+will ask you the very same questions.
+
+1336
+01:04:56,900 --> 01:04:58,080
+Ma Dong: Right.
+
+1337
+01:04:58,100 --> 01:05:00,080
+Chen Ming: Xiao Su and Yimulan met the robotics company
+
+1338
+01:05:00,100 --> 01:05:02,480
+with two completely different strategies.
+
+1339
+01:05:02,500 --> 01:05:04,080
+The first was fault-finding.
+
+1340
+01:05:03,000 --> 01:05:07,000
+{\an8}[Shen Zihao & Su Junxin: the fault-finding strategy]
+
+1341
+01:05:04,100 --> 01:05:07,341
+"I can spot your problems, so look how good I am."
+
+1342
+01:05:07,200 --> 01:05:11,500
+{\an8}[Lin Zijian & Yimulan: the resonance strategy]
+
+1343
+01:05:07,700 --> 01:05:09,480
+The second was more about resonance.
+
+1344
+01:05:09,500 --> 01:05:14,388
+"I understand what you want to do,
+I can see your prospects." Full of empathy.
+
+1345
+01:05:14,900 --> 01:05:18,480
+So if I were the boss of that robotics company,
+I'd probably choose Yimulan's team,
+
+1346
+01:05:18,500 --> 01:05:21,880
+then sort out all Su Junxin's questions to prepare for the next round.
+
+1347
+01:05:21,900 --> 01:05:23,800
+Chen Zhuoxuan: Yes.
+
+1348
+01:05:23,000 --> 01:05:25,200
+{\an8}[Clever me]
+
+1349
+01:05:24,900 --> 01:05:28,680
+Ma Dong: Lin Yinggu's group never lost sight of their own goal:
+
+1350
+01:05:25,400 --> 01:05:28,500
+{\an8}[Special praise: Han Binwei and Lin Yinggu]
+
+1351
+01:05:28,700 --> 01:05:31,080
+"I'm talking to you to close this deal.
+
+1352
+01:05:31,100 --> 01:05:32,880
+I ask questions, you answer.
+
+1353
+01:05:32,900 --> 01:05:35,680
+And I'm very polite to you and leave a nice impression."
+
+1354
+01:05:35,700 --> 01:05:39,400
+The later groups were very easily led off course,
+
+1355
+01:05:40,100 --> 01:05:41,880
+and forgot what they'd come for.
+
+1356
+01:05:41,900 --> 01:05:47,680
+Xiao Su, for instance. He asked those
+questions to make you think he's brilliant.
+
+1357
+01:05:47,700 --> 01:05:52,480
+But that wasn't what he originally came for.
+His goal should have been to close the deal.
+
+1358
+01:05:52,500 --> 01:05:53,480
+Hu Lan: Right.
+
+1359
+01:05:53,500 --> 01:05:55,480
+Chen Ming: Xiao Su really did say, "I'm brilliant."
+
+1360
+01:05:55,500 --> 01:05:57,080
+And Yimulan said, "You're brilliant."
+
+1361
+01:05:57,100 --> 01:05:59,280
+Ma Dong: Yes, exactly.
+
+1362
+01:05:59,300 --> 01:06:04,541
+Chen Ming: But they both forgot we're not here
+to see who's brilliant. We have a goal to reach.
+
+1363
+01:06:05,300 --> 01:06:10,080
+So Yinggu and Han Binwei are what you'd call
+professional: the most efficient route to the goal.
+
+1364
+01:06:10,100 --> 01:06:10,480
+Ma Dong: Yes.
+
+1365
+01:06:10,500 --> 01:06:14,080
+Chen Ming: And Han Binwei and Yinggu
+complement each other so efficiently.
+
+1366
+01:06:14,100 --> 01:06:16,080
+I've noticed that, as a pair,
+
+1367
+01:06:16,100 --> 01:06:19,280
+one builds rapport, the other raises the professional level.
+
+1368
+01:06:19,300 --> 01:06:21,659
+I find it a formidable combination.
+
+1369
+01:06:22,700 --> 01:06:26,080
+Ma Dong: Shall we predict which group no
+founder chooses, and has to sit this round out?
+
+1370
+01:06:23,000 --> 01:06:29,500
+{\an8}[RULES: guess which group will be sidelined. A correct guess wins the panel 10 Shining Coins]
+
+1371
+01:06:26,100 --> 01:06:28,080
+Li Hao: OK.
+Ren Jialun: Which group?
+
+1372
+01:06:28,100 --> 01:06:30,880
+Chen Zhuoxuan: What about the two girls?
+Ma Dong: Let's think about it.
+
+1373
+01:06:30,900 --> 01:06:32,480
+You think Lin Yinggu and Han Binwei...
+
+1374
+01:06:32,500 --> 01:06:33,480
+Li Hao: Safe.
+
+1375
+01:06:33,500 --> 01:06:36,080
+Ma Dong: The question is which they'll choose: pets or clothes?
+
+1376
+01:06:35,000 --> 01:06:39,500
+{\an8}[Prediction: Han Binwei and Lin Yinggu get the clothing project]
+
+1377
+01:06:36,100 --> 01:06:39,880
+Chen Zhuoxuan: Clothes, I think.
+Xiao Han's more into clothes, isn't she?
+
+1378
+01:06:39,900 --> 01:06:41,680
+Li Hao: Clothes must be in the bag.
+
+1379
+01:06:41,700 --> 01:06:43,880
+Chen Ming: Yes, she'd all but joined the clothing company.
+
+1380
+01:06:43,900 --> 01:06:48,880
+Li Hao: With the pets, I think what Fengnan said was spot on.
+
+1381
+01:06:45,000 --> 01:06:52,000
+{\an8}[Prediction: Xie Zhen and Zhao Fengnan get the pet project]
+
+1382
+01:06:48,900 --> 01:06:50,480
+Chen Zhuoxuan: It was.
+
+1383
+01:06:50,500 --> 01:06:53,153
+Li Hao: So that only leaves the right-hand side.
+
+1384
+01:06:54,300 --> 01:06:56,280
+Ma Dong: I think what happened there was really strange.
+
+1385
+01:06:56,300 --> 01:07:01,880
+If Yimulan's group hadn't met the
+robotics founder, there'd be no suspense.
+
+1386
+01:07:01,900 --> 01:07:07,080
+But now that they have, Xiao Su's group might well be sitting out.
+
+1387
+01:07:07,000 --> 01:07:11,000
+{\an8}[Prediction: Shen Zihao and Su Junxin are sidelined]
+
+1388
+01:07:07,100 --> 01:07:08,880
+Chen Zhuoxuan: I think so too. It'll be Xiao Su's group.
+
+1389
+01:07:08,900 --> 01:07:10,494
+I think it's possible.
+
+1390
+01:07:11,100 --> 01:07:14,080
+When he agreed to meet, it showed he was hoping for something.
+
+1391
+01:07:14,100 --> 01:07:16,080
+Chen Ming: Exactly.
+Chen Zhuoxuan: Because the last group fell short.
+
+1392
+01:07:16,100 --> 01:07:16,880
+Chen Ming: Not good enough.
+
+1393
+01:07:16,900 --> 01:07:21,680
+To that RPA boss, they were an unexpected pleasant surprise.
+
+1394
+01:07:21,700 --> 01:07:24,480
+That kind of expectation is a plus in itself.
+
+1395
+01:07:24,500 --> 01:07:28,880
+However they did after that, in his heart
+he'd already put a soft-focus filter on them.
+
+1396
+01:07:28,900 --> 01:07:31,280
+"These two lads are great. They get me.
+
+1397
+01:07:31,300 --> 01:07:33,800
+Look, they know why I'm doing this."
+
+1398
+01:07:35,500 --> 01:07:38,080
+Ren Jialun: Of course I don't want Xiao Su's group sitting out.
+
+1399
+01:07:38,100 --> 01:07:40,280
+Chen Zhuoxuan: Xiao Su is Jialun's favourite.
+
+1400
+01:07:40,300 --> 01:07:42,080
+Ren Jialun: Yes. Leaving aside that last meeting,
+
+1401
+01:07:42,100 --> 01:07:44,480
+Yimulan's pair really didn't do particularly well.
+
+1402
+01:07:44,500 --> 01:07:47,080
+Ma Dong: Their only chance is the robotics project.
+
+1403
+01:07:47,100 --> 01:07:50,600
+Chen Ming: Yes.
+Ma Dong: Because their other meetings weren't ideal.
+
+1404
+01:07:51,300 --> 01:07:55,680
+If Yimulan's pair get chosen by the robots,
+then Xiao Su really is sitting out.
+
+1405
+01:07:55,700 --> 01:07:59,080
+Chen Ming: That would be the little
+brothers taking down the big brothers.
+
+1406
+01:07:59,000 --> 01:08:02,000
+{\an8}[The little brothers strike back]
+
+1407
+01:07:59,100 --> 01:08:01,880
+Ma Dong: Two big brothers sidelined, and two little brothers...
+
+1408
+01:08:01,900 --> 01:08:03,400
+Chen Ming: move up.
+
+1409
+01:08:04,700 --> 01:08:06,880
+Ma Dong: Let's bet, then. Who's it going to be?
+
+1410
+01:08:06,900 --> 01:08:08,280
+Chen Ming: I'll bet on the little brothers.
+
+1411
+01:08:08,300 --> 01:08:10,080
+Ma Dong: To be sidelined?
+
+1412
+01:08:10,100 --> 01:08:14,480
+Chen Ming: No, to get picked.
+Ma Dong: Then it's Xiao Su and Shen Zihao who sit out.
+
+1413
+01:08:14,500 --> 01:08:16,480
+Chen Zhuoxuan: Me too.
+Chen Ming: They really were a bit too casual.
+
+1414
+01:08:16,500 --> 01:08:18,880
+Beforehand, they were discussing where to eat.
+
+1415
+01:08:18,900 --> 01:08:20,080
+Chen Zhuoxuan: Yes.
+
+1416
+01:08:20,100 --> 01:08:22,880
+Ma Dong: And Hao?
+Li Hao: I'm fine. I trust her, so I'll go with her.
+
+1417
+01:08:21,000 --> 01:08:24,000
+{\an8}[Follow Zhuoxuan and the Shining Coins are ours]
+
+1418
+01:08:22,900 --> 01:08:27,800
+Chen Ming: Right, he's with Zhuoxuan.
+Ma Dong: So shall we put the grey one on Su Junxin's group?
+
+1419
+01:08:29,900 --> 01:08:31,480
+Chen Zhuoxuan: But they're really strong.
+
+1420
+01:08:31,500 --> 01:08:34,280
+Chen Ming: They've over 20 Shining Coins between them. Sidelined?!
+
+1421
+01:08:34,300 --> 01:08:36,129
+Li Hao: Put it here in the middle.
+
+1422
+01:08:35,000 --> 01:08:37,800
+{\an8}[SIDELINED: Su Junxin and Shen Zihao?]
+
+1423
+01:08:37,700 --> 01:08:43,380
+Ma Dong: Now for the ZhangLe Reveal Moment. Let's
+see who's sitting out, and whether we guessed right.
+
+1424
+01:08:43,400 --> 01:08:49,780
+Narrator: Follow the show's official Weibo to
+watch episodes and chat about its shining stories.
+
+1425
+01:08:49,800 --> 01:08:56,400
+You can also join in on the show's hashtag
+page and win a workplace treasure book.
+
+1426
+01:09:01,000 --> 01:09:06,000
+{\an8}[Qin Qin: Founders will call you before 19:30. If you get no call, come to my office]
+
+1427
+01:09:07,000 --> 01:09:10,000
+{\an8}[Everyone waits for a call]
+
+1428
+01:09:07,500 --> 01:09:09,400
+Chen Ming: Here comes the suspense.
+
+1429
+01:09:10,900 --> 01:09:12,082
+Zhao Fengnan: I'm so nervous.
+
+1430
+01:09:14,300 --> 01:09:17,500
+Shen Zihao: What's there to be nervous about? I'm not nervous at all.
+
+1431
+01:09:15,000 --> 01:09:18,000
+{\an8}[Such a good attitude]
+
+1432
+01:09:17,900 --> 01:09:21,080
+Lin Yinggu: You two are too cocky.
+You dared to put down just one company!
+
+1433
+01:09:21,100 --> 01:09:23,518
+Did you think it was yours by right?
+
+1434
+01:09:24,500 --> 01:09:27,880
+Zhao Fengnan: Didn't those two go and see the third company as well?
+
+1435
+01:09:27,000 --> 01:09:30,000
+{\an8}[The smile has gone]
+
+1436
+01:09:27,900 --> 01:09:29,494
+Chen Zhuoxuan: Suddenly he's worried.
+
+1437
+01:09:30,300 --> 01:09:32,306
+Xie Zhen: Why hasn't anyone called yet?
+
+1438
+01:09:34,100 --> 01:09:35,480
+Su Junxin: I'm ready to answer my phone.
+
+1439
+01:09:35,500 --> 01:09:38,080
+Chen Ming: Xiao Su's confidence really is off the charts.
+
+1440
+01:09:38,100 --> 01:09:39,282
+Chen Zhuoxuan: Very confident.
+
+1441
+01:09:43,000 --> 01:09:46,000
+{\an8}[It's calling already?]
+
+1442
+01:09:49,000 --> 01:09:52,000
+{\an8}[All excited for nothing]
+
+1443
+01:09:53,000 --> 01:09:55,400
+{\an8}[Whose phone is it? Why is no one answering?]
+
+1444
+01:09:55,600 --> 01:09:59,500
+{\an8}[Could it be... mine?]
+
+1445
+01:10:03,500 --> 01:10:05,682
+Han Binwei: Hello, Bell. [Mr Liu's nickname]
+
+1446
+01:10:05,000 --> 01:10:07,400
+{\an8}[It's us! It really is us!]
+
+1447
+01:10:07,600 --> 01:10:10,500
+{\an8}[A call from the clothing company?]
+
+1448
+01:10:12,300 --> 01:10:14,953
+Mr Liu: I really enjoyed talking with you today.
+
+1449
+01:10:13,000 --> 01:10:15,300
+{\an8}[Joy on her face]
+
+1450
+01:10:15,500 --> 01:10:18,000
+{\an8}[In the bag, in the bag]
+
+1451
+01:10:17,700 --> 01:10:19,800
+Chen Ming: Lin Yinggu can't hide his joy.
+
+1452
+01:10:19,000 --> 01:10:22,000
+{\an8}[Can't quite keep calm]
+
+1453
+01:10:22,300 --> 01:10:23,680
+Han Binwei: Great.
+Mr Liu: We could talk some more.
+
+1454
+01:10:23,000 --> 01:10:27,500
+{\an8}[They've won over the clothing company's founder]
+
+1455
+01:10:23,700 --> 01:10:28,280
+Han Binwei: Of course, no problem.
+Shall we arrange the exact time later?
+
+1456
+01:10:28,300 --> 01:10:31,280
+Mr Liu: Yes, let's sort that out offline later, OK?
+
+1457
+01:10:29,000 --> 01:10:32,000
+{\an8}[Impressive]
+
+1458
+01:10:31,300 --> 01:10:33,880
+Han Binwei: No problem. Thank you, Bell.
+Mr Liu: OK.
+
+1459
+01:10:33,900 --> 01:10:35,080
+Han Binwei: Great, thank you.
+
+1460
+01:10:35,100 --> 01:10:38,880
+Mr Liu: OK, that's settled.
+Han Binwei: OK, see you tomorrow, then. Bye-bye.
+
+1461
+01:10:38,900 --> 01:10:41,280
+Yimulan: Which company, Sister?
+Han Binwei: Bell's.
+
+1462
+01:10:41,300 --> 01:10:42,306
+Zhao Fengnan: The clothes.
+
+1463
+01:10:43,000 --> 01:10:46,000
+{\an8}[Mr Liu of the clothing company has chosen]
+
+1464
+01:10:44,900 --> 01:10:46,880
+Chen Ming: The clothing brand. Nicely done!
+
+1465
+01:10:46,900 --> 01:10:49,480
+Qin Qin: Hello, is that Mr Liu?
+
+1466
+01:10:47,000 --> 01:10:57,000
+{\an8}[Qin Qin's follow-up call]
+
+1467
+01:10:49,500 --> 01:10:52,480
+Hello, I'm Qin Qin. So, do you have a preference?
+
+1468
+01:10:52,500 --> 01:10:55,506
+Which group would you like to keep talking to?
+
+1469
+01:10:56,700 --> 01:10:58,280
+Mr Liu: We like the first group best.
+
+1470
+01:10:57,200 --> 01:11:03,200
+{\an8}[Chosen: Han Binwei and Lin Yinggu]
+
+1471
+01:10:58,300 --> 01:11:04,280
+What won me over was, first, how closely
+those two follow the brand itself.
+
+1472
+01:11:03,400 --> 01:11:09,000
+{\an8}[They really follow the brand, and they're good all-rounders]
+
+1473
+01:11:04,300 --> 01:11:06,600
+They're really well-rounded.
+
+1474
+01:11:07,500 --> 01:11:08,800
+Qin Qin: I see. OK.
+
+1475
+01:11:09,200 --> 01:11:11,500
+{\an8}[What a relief]
+
+1476
+01:11:13,000 --> 01:11:16,000
+{\an8}[Excellent!]
+
+1477
+01:11:15,500 --> 01:11:20,480
+Han Binwei: At first I felt that what
+I want to do was so far out of reach.
+
+1478
+01:11:20,500 --> 01:11:23,800
+But now it doesn't seem quite so far out of reach.
+
+1479
+01:11:24,100 --> 01:11:26,080
+Zhao Fengnan: You mean the actual work?
+
+1480
+01:11:26,100 --> 01:11:28,680
+Han Binwei: Yes, because I want to do brand investment.
+
+1481
+01:11:28,700 --> 01:11:32,280
+It's very like what I did today, and maybe the due diligence too.
+
+1482
+01:11:32,300 --> 01:11:35,480
+But I used to think it was impossible.
+
+1483
+01:11:35,500 --> 01:11:40,212
+What makes me happy is that it's made
+me feel it's not so far out of reach.
+
+1484
+01:11:41,300 --> 01:11:42,424
+Zhao Fengnan: You can do it!
+
+1485
+01:11:43,000 --> 01:11:47,300
+{\an8}[It's an internship of hard work]
+
+1486
+01:11:43,100 --> 01:11:45,200
+Han Binwei: So I'm really pretty happy.
+
+1487
+01:11:47,500 --> 01:11:51,300
+{\an8}[What burns is youthful passion]
+
+1488
+01:11:51,500 --> 01:11:55,400
+{\an8}[What's won is a dream come true]
+
+1489
+01:12:00,700 --> 01:12:01,800
+Zhao Fengnan: Hello.
+
+1490
+01:12:02,300 --> 01:12:05,012
+Shen Zihao: They really are coming one after another.
+
+1491
+01:12:05,700 --> 01:12:07,588
+Chen Zhuoxuan: He's getting a bit anxious.
+
+1492
+01:12:10,900 --> 01:12:12,000
+Zhao Fengnan: Hello.
+
+1493
+01:12:13,000 --> 01:12:16,000
+{\an8}[A call from the pet supplies company]
+
+1494
+01:12:14,100 --> 01:12:16,280
+Mr Ma: Let's meet in Shanghai tomorrow. I've chosen you two.
+
+1495
+01:12:16,300 --> 01:12:21,400
+Chen Ming: She put it on speaker specially. Talk about pressure!
+
+1496
+01:12:21,900 --> 01:12:24,080
+Zhao Fengnan: Great, thank you! Thank you so much for trusting us.
+
+1497
+01:12:24,100 --> 01:12:25,880
+See you in Shanghai tomorrow, then.
+
+1498
+01:12:25,900 --> 01:12:26,880
+Mr Ma: OK, see you tomorrow.
+
+1499
+01:12:26,000 --> 01:12:29,000
+{\an8}[Mr Ma of the pet supplies company chooses Xie Zhen and Zhao Fengnan]
+
+1500
+01:12:26,900 --> 01:12:27,906
+Zhao Fengnan: OK, goodbye.
+
+1501
+01:12:29,200 --> 01:12:36,000
+{\an8}[Qin Qin's follow-up call]
+
+1502
+01:12:29,300 --> 01:12:31,080
+Qin Qin: Hello, is that Mr Ma?
+
+1503
+01:12:31,100 --> 01:12:34,880
+Mr Ma: Hello, Ms Qin.
+Qin Qin: Hello. Which group suited you best?
+
+1504
+01:12:34,900 --> 01:12:36,671
+Mr Ma: The third group was best.
+
+1505
+01:12:36,200 --> 01:12:39,000
+{\an8}[First pick: Han Binwei and Lin Yinggu]
+
+1506
+01:12:37,100 --> 01:12:38,680
+Qin Qin: Lin Yinggu and his partner are good.
+
+1507
+01:12:38,700 --> 01:12:43,680
+If those two have already been picked
+by another founder and there's a clash,
+
+1508
+01:12:43,700 --> 01:12:48,200
+who else would you let follow up on the investment?
+
+1509
+01:12:49,100 --> 01:12:50,280
+Mr Ma: The two girls, I suppose.
+
+1510
+01:12:50,000 --> 01:12:53,000
+{\an8}[Then Xie Zhen and Zhao Fengnan]
+
+1511
+01:12:50,300 --> 01:12:52,680
+Qin Qin: Where would you like to see them improve?
+
+1512
+01:12:52,700 --> 01:12:56,080
+Mr Ma: I'm a bit worried they may not work together that well.
+
+1513
+01:12:54,000 --> 01:13:02,500
+{\an8}[Their teamwork could be better]
+
+1514
+01:12:56,100 --> 01:13:03,400
+They didn't seem able to answer questions together,
+talk with me together, very smoothly.
+
+1515
+01:13:04,100 --> 01:13:05,080
+Qin Qin: I understand.
+
+1516
+01:13:05,100 --> 01:13:10,200
+The third group didn't have that problem,
+but the two girls do a bit. I see.
+
+1517
+01:13:11,100 --> 01:13:12,000
+Xie Zhen: Pets?
+
+1518
+01:13:19,500 --> 01:13:22,400
+Chen Zhuoxuan: They're all ready for it.
+
+1519
+01:13:22,000 --> 01:13:25,000
+{\an8}[Always ready]
+
+1520
+01:13:27,500 --> 01:13:29,800
+Han Binwei: What about the little brothers?
+
+1521
+01:13:30,900 --> 01:13:33,000
+Yimulan: Everything's still unknown.
+
+1522
+01:13:33,500 --> 01:13:35,859
+Li Hao: The answer is about to be revealed.
+
+1523
+01:13:36,000 --> 01:13:39,000
+{\an8}[So which group will be sidelined?]
+
+1524
+01:13:39,500 --> 01:13:42,000
+Shen Zihao: Hello, Mr Tuan.
+
+1525
+01:13:40,000 --> 01:13:43,000
+{\an8}[He chose them?]
+
+1526
+01:13:43,100 --> 01:13:46,600
+Yes. I'm so glad you've chosen us.
+
+1527
+01:13:47,100 --> 01:13:50,480
+You didn't have much choice, I suppose. Never mind.
+
+1528
+01:13:50,500 --> 01:13:52,200
+Ren Jialun: He's joking, right?
+
+1529
+01:13:56,500 --> 01:13:59,200
+Yimulan: Hello, Mr Tuan. Hello.
+
+1530
+01:14:02,700 --> 01:14:04,706
+I understand. OK, no problem.
+
+1531
+01:14:07,700 --> 01:14:08,588
+Chen Zhuoxuan: Awkward...
+
+1532
+01:14:09,900 --> 01:14:11,600
+Chen Ming: Xiao Su...
+
+1533
+01:14:13,500 --> 01:14:15,976
+Yimulan: OK, see you tomorrow afternoon, then.
+
+1534
+01:14:18,100 --> 01:14:21,680
+Lin Yinggu: You shouldn't get too full of yourself, you know.
+Chen Ming: And he's telling them off!
+
+1535
+01:14:21,700 --> 01:14:23,080
+Chen Zhuoxuan: Lin Yinggu.
+
+1536
+01:14:23,100 --> 01:14:27,200
+Yimulan: OK, thank you, Mr Tuan. Goodbye.
+
+1537
+01:14:24,000 --> 01:14:30,000
+{\an8}[Mr Tuan of the RPA company chooses Lin Zijian and Yimulan]
+
+1538
+01:14:45,700 --> 01:14:47,882
+Chen Zhuoxuan: Didn't see that coming, did you?
+
+1539
+01:14:48,500 --> 01:14:50,200
+Li Hao: Look at Xiao Su's face.
+
+1540
+01:14:51,500 --> 01:14:53,976
+He even looks as if he's been played.
+
+1541
+01:14:54,300 --> 01:14:56,600
+Hu Lan: He's still funny, though, Xiao Su.
+
+1542
+01:15:00,300 --> 01:15:01,880
+Lin Zijian: Sorry.
+
+1543
+01:15:01,900 --> 01:15:04,000
+Su Junxin: What are you sorry to me for?
+
+1544
+01:15:07,500 --> 01:15:10,480
+Shen Zihao: Junxin, we need to go and see Ms Qin. Let's go now.
+
+1545
+01:15:10,500 --> 01:15:11,400
+Su Junxin: Let's go.
+
+1546
+01:15:17,500 --> 01:15:18,271
+Qin Qin: Come in.
+
+1547
+01:15:23,500 --> 01:15:26,153
+I really didn't expect it to be you two.
+
+1548
+01:15:26,900 --> 01:15:29,788
+He said you hadn't done any market research.
+
+1549
+01:15:30,000 --> 01:15:34,000
+{\an8}[Qin Qin's follow-up call]
+
+1550
+01:15:30,700 --> 01:15:32,480
+Mr Tuan, it's Qin Qin.
+
+1551
+01:15:32,500 --> 01:15:34,880
+Mr Tuan: Go ahead.
+Qin Qin: Who did you like?
+
+1552
+01:15:34,200 --> 01:15:38,500
+{\an8}[Chosen: Lin Zijian and Yimulan]
+
+1553
+01:15:34,900 --> 01:15:37,000
+Mr Tuan: Lin Zijian.
+
+1554
+01:15:38,500 --> 01:15:43,080
+Qin Qin: So you didn't much like Su Junxin and Shen Zihao's team?
+
+1555
+01:15:43,100 --> 01:15:46,280
+Mr Tuan: From what I saw, they hadn't done the research.
+
+1556
+01:15:44,000 --> 01:15:48,500
+{\an8}[Why Shen Zihao and Su Junxin were sidelined: not well prepared]
+
+1557
+01:15:46,300 --> 01:15:49,080
+They weren't as well prepared as the others.
+
+1558
+01:15:49,100 --> 01:15:54,480
+Qin Qin: So you think Lin Zijian's group was quite well prepared?
+
+1559
+01:15:52,000 --> 01:15:58,500
+{\an8}[Why Lin Zijian and Yimulan were chosen: better prepared]
+
+1560
+01:15:54,500 --> 01:15:56,800
+Mr Tuan: Yes, better prepared than them.
+
+1561
+01:15:57,300 --> 01:15:58,200
+Qin Qin: OK.
+
+1562
+01:15:59,300 --> 01:16:03,280
+He said the second group had done their market research.
+
+1563
+01:16:03,300 --> 01:16:06,080
+They'd read the business plan. They'd read the material.
+
+1564
+01:16:06,100 --> 01:16:08,080
+Su Junxin: I read it all too, it's just...
+
+1565
+01:16:08,100 --> 01:16:09,880
+Qin Qin: He said you'd prepared a lot of questions.
+
+1566
+01:16:09,900 --> 01:16:12,880
+Su Junxin: They started in this industry ten years before us.
+
+1567
+01:16:12,900 --> 01:16:17,141
+Did they never think of doing this? Why did it never occur to them?
+
+1568
+01:16:17,500 --> 01:16:20,080
+Do you worry about piracy and so on?
+
+1569
+01:16:20,100 --> 01:16:21,480
+One more question.
+
+1570
+01:16:21,500 --> 01:16:25,388
+How long do you think it would take to develop this software?
+
+1571
+01:16:26,700 --> 01:16:30,080
+Qin Qin: With all this competition,
+do you think he can even sleep at night?
+
+1572
+01:16:30,100 --> 01:16:34,080
+He built this business himself, and you
+ask him that the first time you meet?
+
+1573
+01:16:34,100 --> 01:16:37,224
+Don't you think it'd put him off talking to you?
+
+1574
+01:16:38,700 --> 01:16:40,280
+Su Junxin: He seemed happy to talk.
+
+1575
+01:16:40,300 --> 01:16:41,480
+Qin Qin: No.
+
+1576
+01:16:41,500 --> 01:16:45,480
+He must have been thinking, "I don't want to tell him any more."
+
+1577
+01:16:45,500 --> 01:16:48,880
+Chen Zhuoxuan: They still haven't realised what they did wrong.
+
+1578
+01:16:48,900 --> 01:16:53,680
+Qin Qin: He's actually very straightforward with people.
+Su Junxin: Yes.
+
+1579
+01:16:53,700 --> 01:16:56,280
+Qin Qin: If he likes you, he'll want to work with you.
+
+1580
+01:16:56,300 --> 01:16:59,080
+But how do you get him to like you?
+
+1581
+01:16:59,100 --> 01:17:02,400
+Those questions you asked were too sharp, you know?
+
+1582
+01:17:02,700 --> 01:17:08,200
+When you first meet a founder,
+the first thing to do is win their trust.
+
+1583
+01:17:08,900 --> 01:17:13,480
+Shen Zihao: To be honest, if we'd known
+others would be coming along after us,
+
+1584
+01:17:13,500 --> 01:17:15,080
+we might have started by chatting...
+
+1585
+01:17:15,100 --> 01:17:17,600
+Qin Qin: So you were too careless.
+
+1586
+01:17:16,000 --> 01:17:19,000
+{\an8}[Too careless]
+
+1587
+01:17:20,100 --> 01:17:21,080
+Conceited.
+
+1588
+01:17:21,100 --> 01:17:22,480
+You made two mistakes today.
+
+1589
+01:17:22,000 --> 01:17:28,500
+{\an8}[1. Conceited / 2. Playing the nice guys / 3. Overconfidence]
+
+1590
+01:17:22,500 --> 01:17:24,880
+One, you were conceited. Two, you played nice guys.
+
+1591
+01:17:24,900 --> 01:17:27,680
+And overconfidence cost you the city. [as in "Three Kingdoms"]
+
+1592
+01:17:27,700 --> 01:17:32,280
+You never worked out the rules of this game in the first place,
+
+1593
+01:17:32,300 --> 01:17:37,280
+and you rashly gave your own right to choose away to someone else.
+
+1594
+01:17:37,300 --> 01:17:39,680
+Now only you two are sidelined, no one else.
+
+1595
+01:17:39,700 --> 01:17:45,200
+So whatever you do, I think you need care and patience.
+
+1596
+01:17:42,000 --> 01:17:47,000
+{\an8}[Ms Qin's advice: be careful and patient]
+
+1597
+01:17:45,700 --> 01:17:49,680
+Su Junxin: I still... Let me admit my mistake first. I got it wrong.
+
+1598
+01:17:49,700 --> 01:17:56,480
+Today I thought my task was purely due diligence, asking questions.
+
+1599
+01:17:50,000 --> 01:17:54,500
+{\an8}[He admits he misjudged his role]
+
+1600
+01:17:56,500 --> 01:17:58,600
+Let me call Mr Tuan again.
+
+1601
+01:17:59,100 --> 01:18:01,880
+Qin Qin: That's no use now. He's already chosen Lin Zijian.
+
+1602
+01:18:01,900 --> 01:18:04,680
+Su Junxin: So we can't call Mr Tuan again?
+
+1603
+01:18:04,000 --> 01:18:07,000
+{\an8}[Accept reality]
+
+1604
+01:18:04,700 --> 01:18:07,000
+Qin Qin: It's no use. It's settled.
+
+1605
+01:18:07,900 --> 01:18:11,080
+Right, I won't waste any more words on you.
+
+1606
+01:18:11,100 --> 01:18:14,224
+There are three projects. Choose one yourselves.
+
+1607
+01:18:12,000 --> 01:18:18,500
+{\an8}[Choose one reserve company: one last chance]
+
+1608
+01:18:14,500 --> 01:18:17,080
+Then call the founder and see if they agree.
+
+1609
+01:18:17,100 --> 01:18:20,880
+At your current level, these three reserve
+projects will be quite a challenge.
+
+1610
+01:18:20,900 --> 01:18:23,280
+But you can try to win one.
+
+1611
+01:18:23,300 --> 01:18:25,480
+Shen Zihao: Then I'll get the material on the three companies.
+
+1612
+01:18:25,500 --> 01:18:29,280
+Qin Qin: Yes, read it first, then pick who to call.
+
+1613
+01:18:29,300 --> 01:18:30,480
+All right? OK?
+
+1614
+01:18:30,500 --> 01:18:33,080
+Su Junxin: OK. No problem.
+
+1615
+01:18:33,100 --> 01:18:35,680
+Qin Qin: You need to reflect on this problem.
+
+1616
+01:18:35,700 --> 01:18:40,412
+The form doesn't matter. What matters
+most is the substance and the result.
+
+1617
+01:18:41,900 --> 01:18:43,800
+Right, wait for my email.
+
+1618
+01:18:46,900 --> 01:18:50,080
+Shen Zihao: I'm so angry!
+
+1619
+01:18:50,100 --> 01:18:52,680
+Chen Zhuoxuan: Who can they blame for that?
+
+1620
+01:18:52,700 --> 01:18:55,680
+Shen Zihao: Let's choose quickly. We might get an appointment today.
+
+1621
+01:18:55,700 --> 01:18:59,280
+Ma Dong: I think they were right about
+overconfidence costing them the city.
+
+1622
+01:18:59,300 --> 01:19:00,080
+Chen Ming: Absolutely.
+
+1623
+01:19:00,100 --> 01:19:03,880
+Ma Dong: When Xiao Su and Shen Zihao
+decided it was the robotics company
+
+1624
+01:19:03,900 --> 01:19:07,880
+and they didn't even need a second choice as a backup,
+
+1625
+01:19:07,900 --> 01:19:11,800
+from that moment, something was bound to go wrong.
+
+1626
+01:19:12,700 --> 01:19:13,680
+Chen Ming: And it went on.
+
+1627
+01:19:13,700 --> 01:19:17,280
+Before going in, they discussed dinner.
+Before the calls, he put his phone right there,
+
+1628
+01:19:17,300 --> 01:19:19,880
+as if to say, "My call's coming any moment. Just you watch."
+
+1629
+01:19:19,900 --> 01:19:22,280
+Ma Dong: I think life is a wonderful thing.
+
+1630
+01:19:22,300 --> 01:19:27,000
+It never turns up in front of you the way you imagined it.
+
+1631
+01:19:27,700 --> 01:19:30,880
+Chen Ming: From the first, I think,
+Xiao Su gives us all a certain feeling.
+
+1632
+01:19:30,900 --> 01:19:35,880
+He has a tiny touch, hard to put your finger on, of arrogance.
+
+1633
+01:19:35,900 --> 01:19:40,480
+After he's spoken, he'll often tilt his
+head back and lift his chin, like this.
+
+1634
+01:19:40,500 --> 01:19:42,880
+It's unconscious. He feels, "I'm really good.
+
+1635
+01:19:42,900 --> 01:19:46,080
+I know my stuff, I'm excellent, so just listen to me here."
+
+1636
+01:19:46,100 --> 01:19:48,280
+Hu Lan: He's quick to reflect, and quick to admit he's wrong.
+
+1637
+01:19:48,300 --> 01:19:50,880
+Hu Lan: But now and then it still slips out.
+Chen Ming: Yes.
+
+1638
+01:19:50,900 --> 01:19:51,880
+Hu Lan: That thing.
+
+1639
+01:19:51,900 --> 01:19:54,480
+What he said to the staff when he went into that shop...
+
+1640
+01:19:54,500 --> 01:19:55,480
+It was so obvious.
+
+1641
+01:19:55,500 --> 01:19:57,480
+Chen Ming: Same thing.
+Hu Lan: Right, showing off again.
+
+1642
+01:19:57,500 --> 01:20:00,680
+He's so clever and so good. You can't expect him
+
+1643
+01:20:00,700 --> 01:20:04,880
+to be so mature at his age that he's completely smooth...
+
+1644
+01:20:04,900 --> 01:20:06,280
+Chen Ming: That'd be asking too much.
+
+1645
+01:20:06,300 --> 01:20:14,280
+Ma Dong: Right. In another couple of years, life will
+have hit him hard enough to teach him everything.
+
+1646
+01:20:14,300 --> 01:20:16,680
+Do you need a plan B at work?
+
+1647
+01:20:16,700 --> 01:20:19,280
+Li Hao: It depends on the person. I do, anyway.
+
+1648
+01:20:19,300 --> 01:20:20,280
+Ma Dong: You do?
+
+1649
+01:20:20,300 --> 01:20:21,480
+Li Hao: Of course you have to. Yes.
+
+1650
+01:20:21,500 --> 01:20:25,800
+You need to know where your last line of retreat is.
+
+1651
+01:20:26,500 --> 01:20:27,480
+Ren Jialun: You definitely need one.
+
+1652
+01:20:27,500 --> 01:20:29,680
+If this job disappears, or you can't do it any more,
+
+1653
+01:20:29,700 --> 01:20:31,680
+you have to have thought about what to do next.
+
+1654
+01:20:31,700 --> 01:20:34,680
+You can't stop and then go, "Now what do I do?"
+
+1655
+01:20:34,700 --> 01:20:37,680
+Thinking it up on the spot isn't my style, right?
+
+1656
+01:20:37,700 --> 01:20:40,800
+Every day now I have plan A, B, C, D, E, F, G.
+
+1657
+01:20:42,900 --> 01:20:44,080
+Chen Ming: The alphabet plan.
+
+1658
+01:20:44,100 --> 01:20:48,080
+Ren Jialun: Yes, because until you're on set,
+you don't know how you'll play the scene,
+
+1659
+01:20:48,100 --> 01:20:49,480
+or what will happen today.
+
+1660
+01:20:49,500 --> 01:20:52,400
+So you always have a pile of options ready.
+
+1661
+01:20:54,300 --> 01:20:55,280
+Chen Ming: I think...
+Li Hao: Need one?
+
+1662
+01:20:55,300 --> 01:20:56,680
+Chen Ming: You do, yes.
+Li Hao: You must.
+
+1663
+01:20:56,700 --> 01:21:00,880
+Chen Ming: It's what gives you the
+confidence to go for plan A so freely.
+
+1664
+01:21:00,900 --> 01:21:02,680
+Ma Dong: Yes.
+Chen Ming: And that's really important.
+
+1665
+01:21:02,700 --> 01:21:07,080
+When I know plan B is there, I have more room to manoeuvre.
+
+1666
+01:21:07,100 --> 01:21:08,880
+Without one, staking it all on one throw,
+
+1667
+01:21:08,900 --> 01:21:11,080
+either you try so hard that you lose your form,
+
+1668
+01:21:11,100 --> 01:21:14,280
+or you get careless, thinking "It's bound to be mine",
+
+1669
+01:21:14,300 --> 01:21:17,080
+and, like just now, get so pleased with yourself that you lose it.
+
+1670
+01:21:17,100 --> 01:21:20,694
+People shouldn't do things with their backs to the wall.
+
+1671
+01:21:21,100 --> 01:21:22,800
+Either way, it's hard.
+
+1672
+01:21:24,300 --> 01:21:26,880
+Hu Lan: Now for the Qichacha Shining Analysis Moment!
+
+1673
+01:21:26,900 --> 01:21:29,280
+Look up companies on Qichacha and power up your career!
+
+1674
+01:21:29,300 --> 01:21:30,680
+Let's analyse together
+
+1675
+01:21:30,700 --> 01:21:32,680
+who we should give our Shining Coins to.
+
+1676
+01:21:32,700 --> 01:21:34,480
+Ma Dong: Come on, then. We all guessed right.
+
+1677
+01:21:33,800 --> 01:21:36,800
+{\an8}[RULES: the panel guessed right, so it has 10 Shining Coins this episode]
+
+1678
+01:21:34,500 --> 01:21:37,280
+Li Hao: Ten coins!
+
+1679
+01:21:37,300 --> 01:21:41,280
+Ma Dong: Su Junxin has 19, Lin Yinggu 15, Shen Zihao 10,
+
+1680
+01:21:41,300 --> 01:21:43,780
+Zhao Fengnan six, Han Binwei four,
+
+1681
+01:21:43,800 --> 01:21:47,600
+and Lin Zijian, Yimulan and Xie Zhen three each.
+
+1682
+01:21:48,700 --> 01:21:49,880
+So who do we give them to?
+
+1683
+01:21:49,900 --> 01:21:54,494
+Li Hao: How many more times do we vote
+this season? This is already episode nine.
+
+1684
+01:21:55,300 --> 01:21:58,880
+Ma Dong: Right.
+Li Hao: We need to make sure we get two of the top three right.
+
+1685
+01:21:58,900 --> 01:22:01,680
+Ma Dong: The best odds.
+Li Hao: So we can't spread the coins too thin.
+
+1686
+01:22:01,700 --> 01:22:03,880
+Before, maybe, we voted episode by episode.
+
+1687
+01:22:03,900 --> 01:22:05,880
+But from now on, with so few left...
+
+1688
+01:22:05,900 --> 01:22:08,280
+Ma Dong: We have to be strategic and concentrate them.
+
+1689
+01:22:08,300 --> 01:22:11,080
+Let's start with Jialun and go anticlockwise.
+
+1690
+01:22:11,100 --> 01:22:14,880
+Ren Jialun: Whatever happens, for me
+it's still Su Junxin and Lin Yinggu.
+
+1691
+01:22:14,900 --> 01:22:18,400
+Yes, those are the two I want to protect to the end.
+
+1692
+01:22:18,000 --> 01:22:22,500
+{\an8}[Su Junxin +1, Lin Yinggu +1]
+
+1693
+01:22:19,300 --> 01:22:21,953
+Yes, one each for Junxin and Lin Yinggu.
+
+1694
+01:22:22,300 --> 01:22:25,880
+Ma Dong: Hu Lan.
+Hu Lan: I'll go with Lin Yinggu and Han Binwei.
+
+1695
+01:22:25,900 --> 01:22:30,480
+Those two were outstanding this episode. They crushed it.
+
+1696
+01:22:28,000 --> 01:22:32,500
+{\an8}[Lin Yinggu +1, Han Binwei +1]
+
+1697
+01:22:30,500 --> 01:22:33,800
+Li Hao: Lin Yinggu and Han Binwei.
+
+1698
+01:22:34,300 --> 01:22:35,600
+Ma Dong: Chen Ming.
+
+1699
+01:22:36,700 --> 01:22:38,080
+Chen Ming: Here's what I'm thinking.
+
+1700
+01:22:38,100 --> 01:22:41,880
+By our ranking, Lin Yinggu and Su Junxin should be fairly safe now.
+
+1701
+01:22:41,900 --> 01:22:45,880
+So I want our number three
+
+1702
+01:22:45,900 --> 01:22:50,880
+to match as closely as possible the
+mentors' overall ranking for the season.
+
+1703
+01:22:50,900 --> 01:22:52,680
+Li Hao: To be close to it.
+
+1704
+01:22:52,700 --> 01:22:57,680
+Chen Ming: Of those who are left, I'd vote for Zhao Fengnan.
+
+1705
+01:22:57,700 --> 01:23:01,480
+Comparatively... Right now Shen Zihao
+and Zhao Fengnan are ahead of the rest.
+
+1706
+01:23:01,500 --> 01:23:05,080
+But overall, Shen Zihao still has slightly more weak points.
+
+1707
+01:23:05,100 --> 01:23:08,880
+And Zhao Fengnan, later on, has shown
+such growth, such power to fight back,
+
+1708
+01:23:08,900 --> 01:23:12,480
+such quick learning, that she's really impressed me.
+
+1709
+01:23:12,500 --> 01:23:14,682
+So my vote goes to Zhao Fengnan.
+
+1710
+01:23:15,100 --> 01:23:18,680
+Chen Ming: But that's perhaps just my own way of judging it.
+Ma Dong: You're only giving one?
+
+1711
+01:23:18,700 --> 01:23:20,480
+Chen Ming: Yes. How many do I have? One or two?
+
+1712
+01:23:20,500 --> 01:23:23,280
+Li Hao: Two.
+Chen Ming: If it's two, I'll give them both to her.
+
+1713
+01:23:22,000 --> 01:23:26,500
+{\an8}[Zhao Fengnan +2]
+
+1714
+01:23:23,300 --> 01:23:25,080
+Ma Dong: Both to Zhao Fengnan.
+Li Hao: All to Zhao Fengnan.
+
+1715
+01:23:25,100 --> 01:23:29,080
+Chen Ming: Yes, to be sure she has a good chance of the top three.
+
+1716
+01:23:29,100 --> 01:23:30,280
+Ma Dong: Zhuoxuan.
+
+1717
+01:23:30,300 --> 01:23:33,280
+Chen Zhuoxuan: Lin Yinggu for me. He's really strong.
+
+1718
+01:23:33,300 --> 01:23:34,680
+Ma Dong: How many?
+
+1719
+01:23:34,700 --> 01:23:35,880
+Chen Zhuoxuan: Just one from me.
+
+1720
+01:23:35,900 --> 01:23:38,480
+Li Hao: Just one. OK, Lin Yinggu.
+
+1721
+01:23:38,000 --> 01:23:40,500
+{\an8}[Lin Yinggu +1]
+
+1722
+01:23:38,500 --> 01:23:40,880
+Ma Dong: Hao, your turn. You have two.
+
+1723
+01:23:40,900 --> 01:23:43,480
+Li Hao: I'll use one. I think...
+
+1724
+01:23:43,500 --> 01:23:47,880
+Chen Ming's logic is actually right.
+
+1725
+01:23:47,900 --> 01:23:50,435
+So let's encourage Zhao Fengnan today.
+
+1726
+01:23:48,000 --> 01:23:51,000
+{\an8}[Zhao Fengnan +1]
+
+1727
+01:23:50,900 --> 01:23:54,680
+Ma Dong: So for us, first and second place are clear,
+
+1728
+01:23:54,700 --> 01:24:00,280
+and ideally third and fourth would be tied. Is that right?
+
+1729
+01:24:00,300 --> 01:24:03,880
+Then, for the top three, whichever way it goes...
+
+1730
+01:24:03,900 --> 01:24:05,680
+Chen Ming: We've got a share.
+
+1731
+01:24:05,700 --> 01:24:09,280
+What sort of cunning thousand-year-old fox are you, Mr Ma?
+
+1732
+01:24:09,300 --> 01:24:11,880
+Ma Dong: So Zhao Fengnan's on nine now.
+
+1733
+01:24:11,900 --> 01:24:16,480
+I'll give her one, to make it ten, the same as Shen Zihao.
+
+1734
+01:24:16,500 --> 01:24:18,080
+Chen Zhuoxuan: A tie.
+Ma Dong: Now they're tied.
+
+1735
+01:24:18,100 --> 01:24:20,480
+Chen Ming: So the top three's stuck there. It depends how things go.
+
+1736
+01:24:20,500 --> 01:24:23,880
+Ma Dong: And I can't give one to Shen
+Zihao, or it'd be out of balance again.
+
+1737
+01:24:23,900 --> 01:24:24,480
+Li Hao: Lower down, then.
+
+1738
+01:24:24,500 --> 01:24:29,200
+Ma Dong: The other one goes to Lin Yinggu. He really did do well.
+
+1739
+01:24:29,900 --> 01:24:31,480
+Li Hao: Safely at the front, Lin Yinggu.
+
+1740
+01:24:31,500 --> 01:24:35,880
+Chen Ming: Masterful, Mr Ma!
+Li Hao: Lin Yinggu and Su Junxin...
+
+1741
+01:24:35,900 --> 01:24:36,280
+Ma Dong: Right.
+
+1742
+01:24:36,300 --> 01:24:39,880
+Li Hao: As for which of the two has more coins,
+I guess that depends on the next episode.
+
+1743
+01:24:39,900 --> 01:24:41,080
+Ma Dong: Yes, it does.
+
+1744
+01:24:41,100 --> 01:24:43,280
+Li Hao: Then we'll vote for the one we each believe is...
+
+1745
+01:24:43,300 --> 01:24:45,880
+Chen Ming: The champion.
+Li Hao: The most capable, the strongest.
+
+1746
+01:24:45,900 --> 01:24:48,376
+Ma Dong: Come on, let's see what happens next.
+
+1747
+01:24:53,900 --> 01:24:56,200
+Shen Zihao: I don't know the third one at all.
+
+1748
+01:24:54,000 --> 01:24:59,000
+{\an8}[RESERVES: an MCN agency / an original designer-toy brand / a 3D display technology company]
+
+1749
+01:24:56,500 --> 01:24:58,080
+Su Junxin: We need to read it first.
+
+1750
+01:24:58,100 --> 01:25:01,280
+Shen Zihao: I'll warm them up first, then you ask some questions.
+
+1751
+01:25:01,300 --> 01:25:02,880
+Su Junxin: Who are you calling first?
+
+1752
+01:25:02,900 --> 01:25:04,200
+Shen Zihao: The MCN.
+
+1753
+01:25:08,000 --> 01:25:13,000
+{\an8}[MCN (multi-channel network): a new way of running the influencer economy]
+
+1754
+01:25:08,300 --> 01:25:10,880
+Hey, do you know about MCNs? Do you?
+
+1755
+01:25:10,900 --> 01:25:12,880
+I really don't know a thing.
+
+1756
+01:25:12,900 --> 01:25:14,880
+Su Junxin: You don't have to. We'll listen to them.
+
+1757
+01:25:14,900 --> 01:25:17,280
+Just call them, and we'll listen.
+
+1758
+01:25:17,300 --> 01:25:19,400
+Make the call. You call first.
+
+1759
+01:25:20,000 --> 01:25:23,000
+{\an8}[Calling the MCN agency]
+
+1760
+01:25:24,900 --> 01:25:25,480
+Shen Zihao: Mr Wang?
+
+1761
+01:25:25,500 --> 01:25:28,480
+We're interns from the securities firm.
+I hope we're not disturbing you.
+
+1762
+01:25:28,500 --> 01:25:31,080
+Mr Wang: So are you investors?
+
+1763
+01:25:31,100 --> 01:25:32,280
+Shen Zihao: Yes.
+
+1764
+01:25:32,300 --> 01:25:38,200
+We're at the project approval stage,
+so we'd like to learn about your project.
+
+1765
+01:25:38,900 --> 01:25:43,280
+Mr Wang: Then let me ask the simplest
+question. Do you know what an MCN is?
+
+1766
+01:25:40,000 --> 01:25:44,500
+{\an8}[The question had to come]
+
+1767
+01:25:43,300 --> 01:25:45,280
+Shen Zihao: An MCN, as we understand it,
+
+1768
+01:25:45,300 --> 01:25:48,280
+is an online incubation platform, and...
+
+1769
+01:25:48,300 --> 01:25:50,424
+Ma Dong: He's looking it up on the spot!
+
+1770
+01:25:51,700 --> 01:25:54,680
+Shen Zihao: It's a short-video organisation.
+
+1771
+01:25:54,700 --> 01:25:56,280
+Mr Wang: And what does it stand for?
+
+1772
+01:25:56,300 --> 01:25:59,280
+Shen Zihao: "Multi-Channel Network".
+
+1773
+01:25:59,300 --> 01:26:01,480
+Mr Wang: OK, good.
+
+1774
+01:26:00,000 --> 01:26:04,500
+{\an8}[Phew]
+
+1775
+01:26:01,500 --> 01:26:06,680
+Then let me give you a rough idea of my company.
+
+1776
+01:26:06,700 --> 01:26:07,080
+Shen Zihao: OK.
+
+1777
+01:26:07,100 --> 01:26:11,880
+Mr Wang: What we're known for is being good at creating hits.
+
+1778
+01:26:08,000 --> 01:26:11,000
+{\an8}[WHAT THEY DO: create hits]
+
+1779
+01:26:11,900 --> 01:26:17,400
+In the short-video industry, which direction
+do you think is right for the future?
+
+1780
+01:26:19,900 --> 01:26:20,880
+Shen Zihao: On that point,
+
+1781
+01:26:20,900 --> 01:26:25,680
+we think it may be expanding and promoting across all channels.
+
+1782
+01:26:25,700 --> 01:26:30,647
+And discovering the new trends of the
+times is something that'll be needed too.
+
+1783
+01:26:31,100 --> 01:26:35,600
+Mr Wang: That may not be a very good prediction of the future.
+
+1784
+01:26:36,000 --> 01:26:39,000
+{\an8}[Over to you]
+
+1785
+01:26:36,500 --> 01:26:37,280
+Su Junxin: Mr Wang, actually...
+
+1786
+01:26:37,300 --> 01:26:41,880
+I'll introduce myself first. I'm his
+colleague, another intern. I'm Xiao Su.
+
+1787
+01:26:41,900 --> 01:26:46,800
+I wonder if there could be more sparks
+with things like live-stream selling?
+
+1788
+01:26:47,500 --> 01:26:49,280
+Mr Wang: You're not wrong.
+
+1789
+01:26:49,300 --> 01:26:52,880
+But what you're describing has already happened. It's in the past.
+
+1790
+01:26:52,900 --> 01:26:55,800
+I don't think that's where it's going.
+
+1791
+01:26:56,000 --> 01:26:59,000
+{\an8}[What now?]
+
+1792
+01:27:02,500 --> 01:27:03,200
+Lin Yinggu: What?
+
+1793
+01:27:04,300 --> 01:27:07,200
+Yimulan: Do you know any companies? Help him out!
+
+1794
+01:27:08,000 --> 01:27:11,000
+{\an8}[Go and rescue him]
+
+1795
+01:27:10,500 --> 01:27:12,859
+Lin Yinggu: Arrange a time for tomorrow, right?
+
+1796
+01:27:13,500 --> 01:27:18,480
+Mr Wang: The industries where we grow value fastest are these two.
+
+1797
+01:27:18,000 --> 01:27:23,000
+{\an8}[Growing fastest: 1. Products for older people / 2. Traditional Chinese medicine]
+
+1798
+01:27:18,500 --> 01:27:20,480
+One is products for older people.
+
+1799
+01:27:20,500 --> 01:27:22,280
+The other is traditional Chinese medicine.
+
+1800
+01:27:22,300 --> 01:27:30,480
+When very traditional industries like these
+join with us, their value shoots up the most.
+
+1801
+01:27:28,000 --> 01:27:30,300
+{\an8}[Traditional industry + short video = most value added]
+
+1802
+01:27:30,500 --> 01:27:33,680
+So tell me, what are your strengths?
+
+1803
+01:27:30,500 --> 01:27:33,000
+{\an8}[What do you bring to traditional industries?]
+
+1804
+01:27:33,700 --> 01:27:35,080
+Shen Zihao: I see.
+
+1805
+01:27:34,000 --> 01:27:38,500
+{\an8}[Still searching]
+
+1806
+01:27:35,100 --> 01:27:39,880
+Yes, we've actually done some investing in traditional industries too.
+
+1807
+01:27:39,900 --> 01:27:45,280
+For example, we've done, um... what was it called again?
+
+1808
+01:27:45,300 --> 01:27:47,280
+Chen Ming: He looks left and right. Nobody can help him.
+
+1809
+01:27:46,000 --> 01:27:48,300
+{\an8}[Online search: top MCN agencies]
+
+1810
+01:27:47,300 --> 01:27:51,800
+Shen Zihao: Yes, for example, the funeral industry and so on.
+
+1811
+01:27:48,500 --> 01:27:51,000
+{\an8}[Not the answer I need]
+
+1812
+01:27:52,300 --> 01:27:55,788
+Chen Ming: Funerals?!
+Shen Zihao: The funeral industry and that kind of thing.
+
+1813
+01:27:57,700 --> 01:28:02,800
+Chen Ming: They do Chinese medicine and
+you do funerals. Who'd dare work with you?
+
+1814
+01:28:03,700 --> 01:28:04,880
+Mr Wang: What, the funeral industry?
+
+1815
+01:28:04,900 --> 01:28:11,800
+Shen Zihao: We're involved in a great many
+industries that other people might see as not so...
+
+1816
+01:28:12,700 --> 01:28:15,200
+well, not so trendy.
+
+1817
+01:28:16,300 --> 01:28:20,600
+I think offering an all-round service is one of our strengths too.
+
+1818
+01:28:21,700 --> 01:28:24,880
+Mr Wang: Look, having talked with you,
+
+1819
+01:28:24,900 --> 01:28:31,680
+I feel you may not really understand short video that well yet.
+
+1820
+01:28:31,700 --> 01:28:35,480
+So I might wait a bit, or keep looking.
+
+1821
+01:28:34,000 --> 01:28:37,000
+{\an8}[Politely turned down]
+
+1822
+01:28:35,500 --> 01:28:36,880
+OK. Goodbye.
+
+1823
+01:28:36,900 --> 01:28:38,480
+Shen Zihao: OK, goodbye, Mr Wang.
+
+1824
+01:28:38,500 --> 01:28:40,447
+Li Hao: That was very polite of him.
+
+1825
+01:28:40,700 --> 01:28:42,600
+Su Junxin: What were you thinking?
+
+1826
+01:28:44,300 --> 01:28:47,680
+Shen Zihao: My mind went blank.
+Yimulan: You could've said tech and media. Or fintech.
+
+1827
+01:28:47,700 --> 01:28:48,680
+Shen Zihao: He wanted a niche one.
+
+1828
+01:28:48,700 --> 01:28:53,680
+Yimulan: Then say chips, for example.
+Or say it's not convenient at the moment.
+
+1829
+01:28:52,000 --> 01:28:55,000
+{\an8}[Advice from all sides]
+
+1830
+01:28:53,700 --> 01:28:58,480
+Yes, say you can only give him the name of
+the industry, not the specific company.
+
+1831
+01:28:56,000 --> 01:29:00,200
+{\an8}[It's my fault, I was too impulsive]
+
+1832
+01:28:58,500 --> 01:29:01,329
+Chen Ming: Now the lads have all thought of an answer!
+
+1833
+01:29:00,400 --> 01:29:06,200
+{\an8}[The price of impulse: no meeting with the MCN agency]
+
+1834
+01:29:04,300 --> 01:29:05,880
+Li Hao: Successfully lost him.
+
+1835
+01:29:05,900 --> 01:29:07,259
+Chen Ming: This is priceless.
+
+1836
+01:29:06,400 --> 01:29:12,500
+{\an8}[Calling the 3D display technology company]
+
+1837
+01:29:14,900 --> 01:29:18,080
+Mr Mo: Hello?
+Shen Zihao: Hello, Mr Mo. I hope I'm not disturbing you.
+
+1838
+01:29:18,100 --> 01:29:21,680
+Mr Mo: No.
+Shen Zihao: Good. Hello, it's like this.
+
+1839
+01:29:21,700 --> 01:29:26,680
+We've learned about your private equity
+project, and we're quite interested in it.
+
+1840
+01:29:26,700 --> 01:29:28,480
+Mr Mo: Do you know much about our project?
+
+1841
+01:29:28,500 --> 01:29:30,280
+Shen Zihao: Yes, a little. Let me go first.
+
+1842
+01:29:30,300 --> 01:29:33,280
+From our analysis, we think that in future,
+
+1843
+01:29:33,300 --> 01:29:37,880
+in the advertising industry, this could become a really big highlight.
+
+1844
+01:29:37,900 --> 01:29:42,280
+Mr Mo: What kind of help do you usually
+bring to the projects you invest in?
+
+1845
+01:29:42,300 --> 01:29:45,080
+Shen Zihao: Well, as a top-three securities firm,
+
+1846
+01:29:45,100 --> 01:29:50,480
+our biggest strength is how we bring
+together technology and "Internet Plus".
+
+1847
+01:29:46,000 --> 01:29:50,500
+{\an8}[The firm has a clear advantage]
+
+1848
+01:29:50,500 --> 01:29:54,680
+Su Junxin: We want to grow together with good technology companies.
+
+1849
+01:29:52,000 --> 01:29:55,000
+{\an8}[They believe in growing together with companies]
+
+1850
+01:29:54,700 --> 01:29:58,400
+Shen Zihao: Because we do have a much bigger team.
+
+1851
+01:29:56,000 --> 01:29:59,000
+{\an8}[A big team with real strength]
+
+1852
+01:30:00,100 --> 01:30:01,280
+Mr Mo: OK, I see.
+
+1853
+01:30:01,300 --> 01:30:04,080
+Su Junxin: I took a special look at your background, Mr Mo.
+
+1854
+01:30:04,100 --> 01:30:10,080
+I think your CV may be quite similar to mine,
+
+1855
+01:30:10,100 --> 01:30:12,480
+because I'm from an engineering background too.
+
+1856
+01:30:12,500 --> 01:30:17,080
+So it's not only about working with you,
+but also learning from you along the way.
+
+1857
+01:30:17,100 --> 01:30:21,800
+Mr Mo: I'm really very grateful for the sincerity you've both shown.
+
+1858
+01:30:24,000 --> 01:30:27,500
+{\an8}[Will Mr Mo agree to keep talking?]
+
+1859
+01:30:27,300 --> 01:30:29,880
+Li Hao: They run an MCN! Why talk to them about funerals?
+
+1860
+01:30:29,900 --> 01:30:30,880
+Chen Ming: The season's highlight!
+
+1861
+01:30:30,900 --> 01:30:33,080
+They'd told those two clearly, "What we mainly do is,
+
+1862
+01:30:33,100 --> 01:30:35,680
+first, older people, and second, Chinese medicine."
+
+1863
+01:30:35,700 --> 01:30:37,480
+Yes. So the focus is really on health.
+
+1864
+01:30:37,500 --> 01:30:39,680
+"And you? What help can you offer?"
+
+1865
+01:30:39,700 --> 01:30:42,280
+"The funeral industry!" What's that supposed to mean?
+
+1866
+01:30:42,300 --> 01:30:43,880
+Ma Dong: Well, that's an end-to-end service.
+
+1867
+01:30:43,900 --> 01:30:46,280
+Chen Ming: Yes! End-to-end? It's a dead end!
+
+1868
+01:30:46,300 --> 01:30:47,480
+No one would need the medicine!
+
+1869
+01:30:47,500 --> 01:30:51,080
+Hu Lan: I don't think they value the
+opportunity, or respect it. Really.
+
+1870
+01:30:51,100 --> 01:30:52,280
+Chen Ming: The first one, certainly.
+
+1871
+01:30:52,300 --> 01:30:53,480
+Hu Lan: And before that too.
+
+1872
+01:30:53,500 --> 01:30:55,680
+They could have picked two, and they picked one.
+
+1873
+01:30:55,700 --> 01:30:58,480
+Then, without really understanding it, they phoned straight up.
+
+1874
+01:30:58,500 --> 01:31:00,280
+That's a very big problem.
+
+1875
+01:31:00,300 --> 01:31:03,380
+Chen Ming: They were clearly pretending
+to know, and got overconfident.
+
+1876
+01:31:03,400 --> 01:31:06,900
+Narrator: "The Shining One" will be right back.
+
+1877
+01:31:09,200 --> 01:31:11,900
+"The Shining One" continues.
+
+1878
+01:31:13,200 --> 01:31:17,600
+Open the ZhangLe Fortune Path app for more exclusive content.
+
+1879
+01:31:19,900 --> 01:31:22,680
+Ma Dong: These two brothers... I'm actually quite curious.
+
+1880
+01:31:22,700 --> 01:31:27,280
+Hu Lan: Yes.
+Ma Dong: Will they manage to win over a new founder?
+
+1881
+01:31:27,300 --> 01:31:30,580
+Let's look forward to finding out in the next episode.
+
+1882
+01:31:30,600 --> 01:31:42,000
+Narrator: Thanks to OGAWA massage chairs, Tropicana 100%,
+the Qichacha app and Wynn Macau for their generous support.
+
+1883
+01:31:45,200 --> 01:32:00,400
+[Channel promos: Lizhi News, Sina News,
+QQ Browser, Kandian, Xinhuanet apps]
+
+1884
+01:32:00,800 --> 01:32:41,600
+[Channel promos: news, video, music and careers apps]
+
+1885
+01:32:46,000 --> 01:32:49,000
+{\an8}[#Specialist or slash: which earns more respect?#]
+
+1886
+01:32:48,100 --> 01:32:49,680
+Ren Jialun: What does "slash" mean?
+
+1887
+01:32:49,700 --> 01:32:51,280
+Li Hao: One speciality, many skills.
+
+1888
+01:32:51,300 --> 01:32:53,080
+Chen Ming: "Slash" is for introducing a person
+
+1889
+01:32:53,100 --> 01:32:56,480
+with a string of titles: this slash that.
+
+1890
+01:32:54,000 --> 01:32:57,000
+{\an8}[So that's what it is]
+
+1891
+01:32:56,500 --> 01:32:58,680
+Li Hao: You do so many things, you're a "slash youth" too.
+
+1892
+01:32:58,700 --> 01:33:01,880
+Ma Dong: You're an actor, an athlete,
+
+1893
+01:33:01,900 --> 01:33:04,400
+a singer, a shop owner...
+
+1894
+01:33:04,900 --> 01:33:05,880
+Ren Jialun: Why do I do those?
+
+1895
+01:33:05,900 --> 01:33:11,880
+It's just wanting to add a bit on top of my wages,
+so I went looking for other directions.
+
+1896
+01:33:08,000 --> 01:33:11,000
+{\an8}[Hard-working youth]
+
+1897
+01:33:11,900 --> 01:33:15,100
+Ma Dong: And after that, there's another slash: money-lover.
+
+1898
+01:33:15,500 --> 01:33:17,880
+Ren Jialun: Being a "slash" can be the prelude to mastering something.
+
+1899
+01:33:17,900 --> 01:33:20,680
+Whatever line of work you choose, it's a chance to train yourself.
+
+1900
+01:33:20,700 --> 01:33:23,080
+Giving up after you've really tried isn't running away.
+
+1901
+01:33:23,100 --> 01:33:25,080
+It's giving yourself more possibilities.
+
+1902
+01:33:25,100 --> 01:33:29,000
+Sincerity is the key. Just like Tropicana 100%.
+
+1903
+01:33:28,000 --> 01:33:31,000
+{\an8}[#How do you choose between opportunities?#]
+
+1904
+01:33:31,900 --> 01:33:32,880
+Such a big question.
+
+1905
+01:33:32,900 --> 01:33:35,480
+Chen Ming: If you were Lin Yinggu and Su Junxin came to you and said,
+
+1906
+01:33:35,500 --> 01:33:39,280
+"Your side has stronger people. Could we
+balance out the topics?" Would you...
+
+1907
+01:33:39,300 --> 01:33:40,280
+Ren Jialun: Put like that...
+
+1908
+01:33:40,300 --> 01:33:42,280
+If I really were a strong player
+
+1909
+01:33:42,300 --> 01:33:46,280
+and the other side asked me to swap debate topics, or whatever,
+
+1910
+01:33:46,300 --> 01:33:47,280
+I'd say anything's fine.
+
+1911
+01:33:47,300 --> 01:33:50,080
+I wouldn't care, because I'm strong. Either one will do.
+
+1912
+01:33:50,100 --> 01:33:51,480
+Give me either, I can take it.
+
+1913
+01:33:51,500 --> 01:33:54,080
+But the moment he insisted on keeping China-chic,
+
+1914
+01:33:54,100 --> 01:33:58,680
+I felt he wasn't the strong player I'd recognise.
+
+1915
+01:33:58,700 --> 01:34:02,353
+Because to me, a truly strong player can take any option.
+
+1916
+01:34:00,000 --> 01:34:04,500
+{\an8}[The truly strong don't crush everything; they can't be crushed by anything]
+
+1917
+01:34:02,900 --> 01:34:05,280
+Even if you choose your strength, I can still beat you.
+
+1918
+01:34:05,300 --> 01:34:09,280
+Li Hao: So if it had been you there,
+you wouldn't have chosen the way he did.
+
+1919
+01:34:09,300 --> 01:34:10,880
+Ren Jialun: I don't think I'd have insisted.
+
+1920
+01:34:10,900 --> 01:34:14,480
+Whatever the situation, I probably wouldn't insist straight away.
+
+1921
+01:34:14,500 --> 01:34:18,080
+We could at least sit down and talk about why you want to swap.
+
+1922
+01:34:18,100 --> 01:34:20,280
+Ma Dong: Right.
+Ren Jialun: "Why swap? Give me a reason."
+
+1923
+01:34:20,300 --> 01:34:23,680
+If it's good, I accept.
+
+1924
+01:34:23,700 --> 01:34:25,680
+If I'm not convinced, I won't swap.
+
+1925
+01:34:25,700 --> 01:34:27,280
+Li Hao: You wouldn't just shut them down.
+
+1926
+01:34:27,300 --> 01:34:32,080
+Ren Jialun: No, I wouldn't. I wouldn't
+make a decision like that so firmly.
+
+1927
+01:34:32,100 --> 01:34:33,680
+I can be firm about other decisions.
+
+1928
+01:34:33,700 --> 01:34:38,200
+Ma Dong: The tip I'd give these kids is: don't rush your decisions.
+
+1929
+01:34:38,500 --> 01:34:42,680
+At least put yourself in the other
+person's shoes. Why are they asking?
+
+1930
+01:34:42,700 --> 01:34:45,080
+Don't be in a hurry to take a stand.
+
+1931
+01:34:45,100 --> 01:34:47,280
+It may not change the final result.
+
+1932
+01:34:47,300 --> 01:34:49,880
+But hear out their position, and see it from their side.
+
+1933
+01:34:49,900 --> 01:34:51,480
+Ren Jialun: Tomorrow, you might be the one asking.
+
+1934
+01:34:50,000 --> 01:34:53,000
+{\an8}[See it from someone else's side and you may find a different view]
+
+1935
+01:34:51,500 --> 01:34:52,680
+Ma Dong: Yes, that's right.
+
+1936
+01:34:52,700 --> 01:34:55,680
+Chen Zhuoxuan: Actually, I think, for Lin Yinggu,
+
+1937
+01:34:55,700 --> 01:34:58,080
+he knows what he wants, so that's what he'll do.
+
+1938
+01:34:58,100 --> 01:35:02,480
+It has nothing to do with whether you
+come begging or showing weakness.
+
+1939
+01:35:02,500 --> 01:35:06,480
+If anything, if you showed weakness, I'd want to give it up even less.
+
+1940
+01:35:06,500 --> 01:35:08,680
+Chen Ming: What I see in Lin Yinggu is individual rationality.
+
+1941
+01:35:08,700 --> 01:35:11,480
+So when it comes to short-term goals, he's really cool.
+
+1942
+01:35:11,500 --> 01:35:15,680
+But once he needs to unite others, or needs
+a lot of people to get something done,
+
+1943
+01:35:15,700 --> 01:35:17,880
+his weaknesses may start to show.
+
+1944
+01:35:17,900 --> 01:35:20,880
+Yi Lijing: I actually disagree.
+I think if it's someone like Lin Yinggu,
+
+1945
+01:35:20,900 --> 01:35:25,080
+he's already so strong that everyone's
+drawn to him and wants to be on his team.
+
+1946
+01:35:25,100 --> 01:35:28,480
+He no longer needs to please you to get you on his side.
+
+1947
+01:35:28,500 --> 01:35:31,280
+Chen Ming: But when people have to
+rally round him because he's so strong,
+
+1948
+01:35:31,300 --> 01:35:34,280
+that kind of group is bound together by interest.
+
+1949
+01:35:34,300 --> 01:35:39,080
+It doesn't hold together like a group built on emotional connection.
+
+1950
+01:35:39,100 --> 01:35:42,480
+Once someone stronger comes along, it's quite likely to fall apart.
+
+1951
+01:35:42,500 --> 01:35:44,680
+But with emotional connection, it may go further.
+
+1952
+01:35:44,700 --> 01:35:48,080
+Yi Lijing: I still don't agree. Because
+someone like Lin Yinggu is bound to grow.
+
+1953
+01:35:48,100 --> 01:35:51,080
+If we're in the workplace, what everyone talks about is ability.
+
+1954
+01:35:51,100 --> 01:35:52,480
+Then of course I look at ability.
+
+1955
+01:35:52,500 --> 01:35:55,880
+If someone's more capable, you push yourself to match them.
+
+1956
+01:35:55,900 --> 01:36:00,435
+Ma Dong: Ms Yi, I hereby formally invite
+you onto the debate show "U Can U Bibi".
+
+1957
+01:36:02,300 --> 01:36:06,247
+You're sure to get a chance to go head to head with Chen Ming.
+
+1958
+01:36:08,100 --> 01:36:10,080
+Ren Jialun: I think life is about constantly trying things.
+
+1959
+01:36:10,100 --> 01:36:13,880
+Know how to let go and how to pick things up,
+and you'll find what suits you more easily.
+
+1960
+01:36:13,900 --> 01:36:16,480
+Whatever you've achieved, however old you are,
+
+1961
+01:36:16,500 --> 01:36:19,680
+you can sincerely face what your heart
+longs for and chase your dreams.
+
+1962
+01:36:19,700 --> 01:36:21,480
+Just as I choose Tropicana 100%.
+
+1963
+01:36:21,500 --> 01:36:24,940
+12 real oranges in every bottle.
+
